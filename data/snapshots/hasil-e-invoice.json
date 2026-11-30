@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-11-27T08:41:03.549Z",
+  "fetched_at": "2026-11-30T00:40:06.172Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -1832,6 +1832,31 @@
           "image": true
         },
         {
+          "label": "Carousel 2 - Praisi Maklumat 5",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/BM-Carousel-2-Praisi-Maklumat-5.jpg",
+          "image": true
+        },
+        {
+          "label": "Carousel 2 - Praisi Maklumat 4",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/BM-Carousel-2-Praisi-Maklumat-4.jpg",
+          "image": true
+        },
+        {
+          "label": "Carousel 2 - Praisi Maklumat 3",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/BM-Carousel-2-Praisi-Maklumat-3.jpg",
+          "image": true
+        },
+        {
+          "label": "Carousel 2 - Praisi Maklumat 2",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/BM-Carousel-2-Praisi-Maklumat-2.jpg",
+          "image": true
+        },
+        {
+          "label": "Carousel 2 - Praisi Maklumat 1",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/BM-Carousel-2-Praisi-Maklumat-1.jpg",
+          "image": true
+        },
+        {
           "label": "Info e-Invois - Mohon e-Invois Untuk Mudahkan Simpan Rekod Secara Digital",
           "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Mohon-e-Invois-Untuk-Mudahkan-Simpan-Rekod-Secara-Digital-BM.jpg",
           "image": true
@@ -2236,6 +2261,10 @@
         {
           "label": "Bil. 25/2026 Webinar e-Invois Anjuran HASiL Sarawak Bil. 25/2026 17 Disember 2026 (Khamis) 9:00 am – 11:30 am Ms. Teams Tarikh tutup: 15 Disember 2026",
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-sarawak-bil-25-2026/"
+        },
+        {
+          "label": "Bil. 26/2026 Taklimat e-Invois @ CIK Bil. 26/2026 16 Disember 2026 (Rabu) 9:30 am – 12:30 pm Bilik Cendana, Tingkat 11, Blok 8, CIK, Kompleks Bangunan Kerajaan Jalan TAH, KL Tarikh tutup: 11 Disember 2026",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-cik-bil-26-2026/"
         },
         {
           "label": "Bil. 62/2026 Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 62/2026 16 Disember 2026 (Rabu) 9:30 am – 1:00 pm Bilik Mesyuarat, Tingkat 2, Wisma HASiL Bukit Mertajam, Pulau Pinang Tarikh tutup: 14 Disember 2026",
@@ -3765,16 +3794,20 @@
         "Webinar e-Invois Anjuran HASiL Sarawak Bil. 25/2026",
         "9:00 am – 11:30 am",
         "Tarikh tutup: 15 Disember 2026",
+        "Bil. 26/2026",
+        "Taklimat e-Invois @ CIK Bil. 26/2026",
+        "16 Disember 2026 (Rabu)",
+        "9:30 am – 12:30 pm",
+        "Bilik Cendana, Tingkat 11, Blok 8, CIK, Kompleks Bangunan Kerajaan Jalan TAH, KL",
+        "Tarikh tutup: 11 Disember 2026",
         "Bil. 62/2026",
         "Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 62/2026",
-        "16 Disember 2026 (Rabu)",
         "9:30 am – 1:00 pm",
         "Bilik Mesyuarat, Tingkat 2, Wisma HASiL Bukit Mertajam, Pulau Pinang",
         "Tarikh tutup: 14 Disember 2026",
         "Taklimat e-Invois @ CIK Bil. 25/2026",
         "15 Disember 2026 (Selasa)",
         "9:30 am - 12:30 pm",
-        "Bilik Cendana, Tingkat 11, Blok 8, CIK, Kompleks Bangunan Kerajaan Jalan TAH, KL",
         "Tarikh tutup: 10 Disember 2026",
         "Bil. 39/2026",
         "Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 39/2026",
@@ -3881,7 +3914,6 @@
         "10:00am - 12:00pm",
         "Bilik Komputer, Menara HASiL Kluang, Johor",
         "Taklimat (Webinar) e-Invois @ CIK Bil. 24/2026",
-        "9:30 am – 12:30 pm",
         "Tarikh tutup: N/A",
         "Bil. 58/2026",
         "Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 58/2026",
@@ -3896,7 +3928,6 @@
         "Bil. 13/2026",
         "Taklimat e-Invois @ Selangor (Shah Alam) Bil. 13/2026",
         "17 November 2026 (Selasa)",
-        "Bil. 26/2026",
         "Taklimat e-Invois Anjuran HASiL Perak (Kuala Kangsar) Bil. 26/2026",
         "HASiL Satelit Kuala Kangsar, Jalan Daeng Selili, Kuala Kangsar, Perak",
         "Bil. 63/2026",
