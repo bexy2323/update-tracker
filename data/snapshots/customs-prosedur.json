@@ -1,7 +1,7 @@
 {
   "check_id": "customs-prosedur",
   "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum",
-  "fetched_at": "2026-11-30T00:46:47.593Z",
+  "fetched_at": "2026-11-30T08:47:02.891Z",
   "pages": [
     {
       "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum",
@@ -3068,7 +3068,15 @@
           "href": "https://www.customs.gov.my/images/06-prosedur/zon-bebas/perintah/PUA103-perintah-zon-bebas-pengecualian-barangpindaan-2023.pdf"
         },
         {
-          "label": "Penetapan Tarikh Permulaan Kuat Kuasa Kawasan yang diisytiharkan Pemberitahuan Zon Bebas (Kawasan Yang Diisytiharkan) 2009 [Pelabuhan Barat)​ -",
+          "label": "Zon-Perdagangan-Bebas-FCZ",
+          "href": "https://www.customs.gov.my/images/06-prosedur/zon-bebas/pemberitahuan/Senarai-Zon-Perdagangan-Bebas-FCZ-Di-Malaysia-26112026.pdf"
+        },
+        {
+          "label": "Zon-Perindustrian-Bebas-FIZ",
+          "href": "https://www.customs.gov.my/images/06-prosedur/zon-bebas/pemberitahuan/Senarai-Zon-Perindustrian-Bebas-FIZ-Di-Malaysia-26112026.pdf"
+        },
+        {
+          "label": "Penetapan Tarikh Permulaan Kuat KuasaKawasan yang diisytiharkanPemberitahuan Zon Bebas (Kawasan Yang Diisytiharkan) 2009 [Pelabuhan Barat)​ -",
           "href": "https://www.customs.gov.my/images/06-prosedur/zon-bebas/pemberitahuan/akta-zon-bebas-1990-pemberitahuan-zon-bebaskawasan-yg-diisytiharkanpindaan-2009.pdf"
         },
         {
@@ -3116,7 +3124,7 @@
           "href": "https://www.customs.gov.my/images/06-prosedur/zon-bebas/pemberitahuan/PUB32-2025.pdf"
         },
         {
-          "label": "Pindaan Jadual Pertama ​Pelabuhan Barat, Pulau Indah​ Pindaan 2/2009",
+          "label": "Pindaan Jadual Pertama​Pelabuhan Barat, Pulau Indah​ Pindaan 2/2009",
           "href": "https://www.customs.gov.my/images/06-prosedur/zon-bebas/pemberitahuan/akta-zon-bebas-1990-pemberitahuan-zon-bebaspindaan-2009.pdf"
         },
         {
@@ -3646,7 +3654,7 @@
         "Penguatkuasaan",
         "Teknologi Maklumat",
         "Pekeliling Kewangan",
-        "Terakhir Dikemaskini: 05 Januari 2026",
+        "Terakhir Dikemaskini: 30 November 2026",
         "Akta",
         "Peraturan",
         "Perintah",
@@ -6386,6 +6394,10 @@
           "href": "https://www.customs.gov.my/images/06-prosedur/perkhidmatan-teknik/ketetapan-kastam/SENARAI-PARAMETER-ANALISIS-YANG-TIDAK-DITAWARKAN-OLEH-JABATAN-KIMIA-MALAYSIA.pdf"
         },
         {
+          "label": "Permohonan-Ketetapan-Kastam-Penilaian",
+          "href": "https://www.customs.gov.my/images/06-prosedur/perkhidmatan-teknik/ketetapan-kastam/Senarai-Semak-Permohonan-Ketetapan-Kastam-Penilaian.pdf"
+        },
+        {
           "label": "1. ​Lampiran 1 - Panduan Kuantiti Sampel Untuk Pensampelan",
           "href": "https://www.customs.gov.my/images/06-prosedur/perkhidmatan-teknik/nkb-cadangan-kod-tarif/LAMPIRAN-1-PANDUAN-KUANTITI-SAMPEL-UNTUK-PENSAMPELAN.pdf"
         },
@@ -6889,7 +6901,7 @@
         "Penguatkuasaan",
         "Teknologi Maklumat",
         "Pekeliling Kewangan",
-        "Terakhir Dikemaskini: 05 Januari 2026",
+        "Terakhir Dikemaskini: 30 November 2026",
         "Permohonan Ketetapan Kastam",
         "Bil Tajuk Muat Turun",
         "1. Borang Permohonan",
@@ -6897,6 +6909,7 @@
         "3. Senarai Semak Permohonan Dan Garis Panduan Permohonan Klasifikasi Barangan Mengikut Komoditi​​​​​",
         "4. Kuantiti Sampel Untuk Analisis Pakar",
         "5. Senarai Parameter Analisis Yang Tidak Ditawarkan Oleh Jabatan Kimia Malaysia",
+        "6. Senarai Semak Permohonan Baru Dan Pembaharuan Ketetapan Kastam (Penilaian)",
         "Sila ambil maklum bahawa para pelanggan digalakkan untuk membuat pembayaran secara tanpa tunai (cashless) melalui Kad Debit untuk pembayaran fi permohonan Ketetapan Kastam di kaunter pembayaran di Stesen Negeri atau di Ibu Pejabat.​",
         "NKB & Cadangan Kod Tarif",
         "eKKB"

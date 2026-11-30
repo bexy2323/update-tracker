@@ -1,7 +1,7 @@
 {
   "check_id": "mof-news",
   "url": "https://www.mof.gov.my/portal/en/news",
-  "fetched_at": "2026-11-30T00:45:19.886Z",
+  "fetched_at": "2026-11-30T08:45:36.761Z",
   "pages": [
     {
       "url": "https://www.mof.gov.my/portal/en/news",
@@ -22,6 +22,18 @@
         {
           "label": "fas fa-sitemap",
           "href": "https://www.mof.gov.my/portal/en/site-map"
+        },
+        {
+          "label": "National Annual Corporate Report Awards (Nacra) 2026 Awards Presentation Ceremony",
+          "href": "https://www.mof.gov.my/portal/en/news/speech/national-annual-corporate-report-awards-nacra-2026-awards-presentation-ceremony"
+        },
+        {
+          "label": "ASEAN+3 Finance & Central Bank Deputies’ Meeting Photos 26 November 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/photos/asean-3-finance-central-bank-deputies-meeting"
+        },
+        {
+          "label": "ASEAN+3 Finance & Central Bank Deputies’ Meeting",
+          "href": "https://www.mof.gov.my/portal/en/news/photos/asean-3-finance-central-bank-deputies-meeting"
         },
         {
           "label": "Govt Urges PLCs To Adopt RM3,400 Living Wage Benchmark — Amir Hamzah Press Citations 26 November 2026",
@@ -54,22 +66,6 @@
         {
           "label": "Fuel Prices Drop 25 Sen For Nov 26-Dec 2 Period",
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/fuel-prices-drop-25-sen-for-nov-26-dec-2-period"
-        },
-        {
-          "label": "Amir Hamzah Focuses On Fulfilling Mandate Until End Of Senator Term On Dec 11 Press Citations 23 November 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/amir-hamzah-focuses-on-fulfilling-mandate-until-end-of-senator-term-on-dec-11"
-        },
-        {
-          "label": "Amir Hamzah Focuses On Fulfilling Mandate Until End Of Senator Term On Dec 11",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/amir-hamzah-focuses-on-fulfilling-mandate-until-end-of-senator-term-on-dec-11"
-        },
-        {
-          "label": "Govt Intiatives Protect The People From Global Economic Shocks -- Liew Press Citations 23 November 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/govt-intiatives-protect-the-people-from-global-economic-shocks-liew"
-        },
-        {
-          "label": "Govt Intiatives Protect The People From Global Economic Shocks -- Liew",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/govt-intiatives-protect-the-people-from-global-economic-shocks-liew"
         },
         {
           "label": "Press Release",
@@ -182,20 +178,19 @@
         "fas fa-sitemap",
         "Site Map",
         "NEWS & MEDIA",
+        "National Annual Corporate Report Awards (Nacra) 2026 Awards Presentation Ceremony",
+        "Speech",
+        "26 November 2026",
+        "ASEAN+3 Finance & Central Bank Deputies’ Meeting",
+        "Photos",
         "Govt Urges PLCs To Adopt RM3,400 Living Wage Benchmark — Amir Hamzah",
         "Press Citations",
-        "26 November 2026",
         "Budget 2027 Approval Marks Key Step In Improving People’s Lives - Anwar",
         "Dewan Rakyat Passes Budget 2027",
         "Fuel Prices Drop 25 Sen For Nov 26-Dec 2 Period",
         "25 November 2026",
-        "Amir Hamzah Focuses On Fulfilling Mandate Until End Of Senator Term On Dec 11",
-        "23 November 2026",
-        "Govt Intiatives Protect The People From Global Economic Shocks -- Liew",
         "Press Release",
-        "Photos",
         "Videos",
-        "Speech",
         "ASEAN 2025",
         "Home",
         "Ministry's Profile",

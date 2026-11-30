@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-11-30T00:44:54.089Z",
+  "fetched_at": "2026-11-30T08:45:11.094Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -34,6 +34,46 @@
         {
           "label": "Today 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov 24 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "P.U. (A) 397/2026 - FIRE SERVICES (AMENDMENT OF SECOND SCHEDULE) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgMzk3LzIwMjZ8ZDA1NzY2ZmQyMTNiMmQxMWQ5MmUyNzhiNWQ3MDAwOTk2ZWYzNzcwZTU3NDc2MGEzYmM1MzQ3NzBmNGJkOWY4ZQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 484/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDg0LzIwMjZ8MjhkNzNjYWFlNDdjYzQ0ZDM3YTM4NzZmMWUzNGE3Yzg3NjYyNTIwZTNjNGQ0YzU1NzI1MDZkM2E1ZjI4ZDBmOA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 485/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDg1LzIwMjZ8ZTI4NmYzYWJiNDdhZGNmMWI0ZDNlZDNjNDI1YmI4ZmEyNmJjODE5YWJmMDFjNTQ1ZWJjM2JkOWRhYWE0NjQzOQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 486/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDg2LzIwMjZ8OTZkZWRkOGU2MjcwZjZhNzZlM2JjNmJhNzA4MDhiZTljNmM5YWU3YzAxOGRjMGQ5YWQ2NWE5ZTlhZTc1ZjcyMg%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 487/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDg3LzIwMjZ8YzhkZjI2YmY3MTJmOWJlZmQzZThjMzQzODQzMjM2Yjc0YzFjMDdiYmZjNWJhZWI5ZGVhOTQzYjBlZTdjNDVhMQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 488/2026 - TEMPORARY EXERCISE OF MINISTERIAL FUNCTIONS",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDg4LzIwMjZ8MTQ0YTJlYjUzZTI2YWU0MTcxNzFhZjcyMzY3ZTQzMjJmOTllMzJhMWVjOTVmNTJmNTFiMTUzNDg2NzkxOTJhNA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 489/2026 - TEMPORARY EXERCISE OF MINISTERIAL FUNCTIONS",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDg5LzIwMjZ8MjJlMGFmMmE4NGQ2ZjA0MTg0NDJhMWIzYTJiMjU5MzA0NGQwYTYwZDk0NTIwZjFlZDliM2JhNzkxZjVkMzgyOA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 490/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDkwLzIwMjZ8NGFjMTdmN2JlOGJjOThjOTg5ZWYzYTAwM2NlZWRmNTVkNTQxNWI3YjEyODVkMzNiNTFjNjEwZmUxYjBjMDNkNg%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 491/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDkxLzIwMjZ8YTRhNTc0ODg5ZGNjMGQ0YTcyNzIwZjU3MTlhNzEyZTY2MWM4ZjllZWJlYzVkMzYzOTA4ZmI0MWFlNmIzN2M3NA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 492/2026 - PRESCRIPTION UNDER SECTION 6",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDkyLzIwMjZ8ZTRhOTAxZWY5YzA2MDkwNzMzNDA3YmE0OTI2YWFmOWNjMjgzZWQzMjAzNzQ4MTc0NDk0MzA4ZDI4MGY3YTgyYQ%3D%3D"
         },
         {
           "label": "888 - SOCIAL WORK PROFESSION ACT 2026",
@@ -132,6 +172,10 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
+          "label": "FIRE SERVICES (AMENDMENT OF SECOND SCHEDULE) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgMzk3LzIwMjZ8NmZkYjIyZjZiMDlkNDZmOTYyNzNiODUyNDM5ZTQ1M2MzYjMzN2RiZTk1YjNhOGVlNmJjODBkMGI2NWRhNjIxNg%3D%3D"
+        },
+        {
           "label": "FEDERAL STATUTE LAW REVISION (FINANCIAL LEGISLATION) (STATES OF MALAYA) (REPEAL) ORDER 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgMzk2LzIwMjZ8NWY3ZmJiZjUxNTA5MWRlZjA4MDNiNjdhMmY4OWVkNzk3ZTdlYjExOTJmZTUwODRiZWIzNGYxNzQ4NzZhMjIzNw%3D%3D"
         },
@@ -140,27 +184,23 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgMzk1LzIwMjZ8ZjA5YjUyNTI0OGVlMTU4YTA4OTA3MjNmMjcxN2Q4ZjQ0OGQyMWM0M2E1MWU3MTZjNzEzMGI0MzU2M2I3MDRhNA%3D%3D"
         },
         {
-          "label": "INTERNATIONAL ORGANIZATIONS (PRIVILEGES AND IMMUNITIES) (DRUGS FOR NEGLECTED DISEASES INITIATIVE) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgMzk0LzIwMjZ8ZjVhYTVhN2IwMjA5OTFmYmZkMGI0NWNjYzdkM2EzZmJhMTdjM2JiMTBlZTgzZjc5YmQ4ZDM2ZGZiYmJmZmQ0OA%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 396/2026 - FEDERAL STATUTE LAW REVISION (FINANCIAL LEGISLATION) (STATES OF MALAYA) (REPEAL) ORDER 2026 P.U. (A) 395/2026 - FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SABAH) ORDER 2026 CORRIGENDUM P.U. (A) 394/2026 - INTERNATIONAL ORGANIZATIONS (PRIVILEGES AND IMMUNITIES) (DRUGS FOR NEGLECTED DISEASES INITIATIVE) REGULATIONS 2026 See All...",
+          "label": "P.U. (A) 397/2026 - FIRE SERVICES (AMENDMENT OF SECOND SCHEDULE) ORDER 2026 P.U. (A) 396/2026 - FEDERAL STATUTE LAW REVISION (FINANCIAL LEGISLATION) (STATES OF MALAYA) (REPEAL) ORDER 2026 P.U. (A) 395/2026 - FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SABAH) ORDER 2026 CORRIGENDUM See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
+          "label": "PRESCRIPTION UNDER SECTION 6",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDkyLzIwMjZ8MWU4NjZkZWY3ZmViZDFhODg4NjJhZmQ3MmIzMDFjNWU3MzVmNTJkNTQwNmRkZDI0MzQ1ODcyOTVmODRmNTI0MQ%3D%3D"
+        },
+        {
           "label": "APPOINTMENT OF DATE OF COMING INTO OPERATION",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDgzLzIwMjZ8NjNiZWU5Y2JlMmJmMDY2N2MyZWVjZDQwNDFiYzdlYWFhOGE0YjQ1YzljOTA2YzQ3ZjRhZGEwZjM4MmNlOGQ4ZA%3D%3D"
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDkxLzIwMjZ8ZWM2ZGFhNjkzYTcyYjM5ZWIwMzhjMTJlODk5MzhhOThkNDdlYzBhMDk4NTFiYTg2MTJkMmMxNDdmMTZlNGY5Ng%3D%3D"
         },
         {
-          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDgyLzIwMjZ8MmFmNjNkNjM5MTU2ZDVjYzA1YWI4N2VjYmQ5Njc0ZjNlOTE4NWRmNzk5YTE3MjJjMmI0NGIzYjg2ZmVjODI5YQ%3D%3D"
+          "label": "APPOINTMENT OF DATE OF COMING INTO OPERATION",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDkwLzIwMjZ8OWJmMTM1ZjhkMjA1YzFkZDA1M2E4NmE0NWE0MGJhMDMzMjU0Mjk5MzVmOTJjY2I3MzUwMDZhYWQ2YWZmMDhjZA%3D%3D"
         },
         {
-          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDgxLzIwMjZ8OTUzOTdkYmQzZjA4NWU2YmU5MjhiNTEwOTY2OTA2NDcwMWFmMjA2NTc5NjA0NWZmMmExZGIwYWM5ZWQ0ODViMQ%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 483/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION P.U. (B) 482/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 481/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
+          "label": "P.U. (B) 492/2026 - PRESCRIPTION UNDER SECTION 6 P.U. (B) 491/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION P.U. (B) 490/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -177,16 +217,26 @@
         "26 Nov",
         "25 Nov",
         "24 Nov",
+        "P.U. (A)",
+        "P.U. (A) 397/2026 - FIRE SERVICES (AMENDMENT OF SECOND SCHEDULE) ORDER 2026",
+        "P.U. (B)",
+        "P.U. (B) 484/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 485/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 486/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 487/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 488/2026 - TEMPORARY EXERCISE OF MINISTERIAL FUNCTIONS",
+        "P.U. (B) 489/2026 - TEMPORARY EXERCISE OF MINISTERIAL FUNCTIONS",
+        "P.U. (B) 490/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
+        "P.U. (B) 491/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
+        "P.U. (B) 492/2026 - PRESCRIPTION UNDER SECTION 6",
         "There is no record to display",
         "Principal Act",
         "888 - SOCIAL WORK PROFESSION ACT 2026",
         "Amendment Act",
         "A1802 - CONTROL OF PADI AND RICE (AMENDMENT) ACT 2026",
-        "P.U. (A)",
         "P.U. (A) 394/2026 - INTERNATIONAL ORGANIZATIONS (PRIVILEGES AND IMMUNITIES) (DRUGS FOR NEGLECTED DISEASES INITIATIVE) REGULATIONS 2026",
         "P.U. (A) 395/2026 - FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SABAH) ORDER 2026 CORRIGENDUM",
         "P.U. (A) 396/2026 - FEDERAL STATUTE LAW REVISION (FINANCIAL LEGISLATION) (STATES OF MALAYA) (REPEAL) ORDER 2026",
-        "P.U. (B)",
         "P.U. (B) 476/2026 - NOTICE TO THIRD PARTIES",
         "P.U. (B) 477/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 478/2026 - APPOINTMENT OF NOTARIES PUBLIC",

@@ -1,0 +1,445 @@
+{
+  "run_id": "2026-11-30_1639",
+  "started_at": "2026-11-30T08:39:20.012Z",
+  "timezone": "Asia/Kuala_Lumpur",
+  "changed": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-announcements-media",
+      "section": "Home > Kenyataan Media & Pengumuman (Media Statements & Announcements)",
+      "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+          "label": "Media Release 30 Nov 2026 KONSESI PENGECUALIAN PENALTI CP500 BAGI TAHUN TAKSIRAN 2026 KEKAL BERKUAT KUASA CYBERJAYA, 30 NOVEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) ingin memaklumkan bahawa konsesi pengecualian penalti bagi bayaran ansuran CP500 untuk individu yang menerima pendapatan penggajian, sebagaimana yang diumumkan pada 5 Januari 2026, kekal berkuat kuasa bagi Tahun Taksiran",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIyNQ%3D%3D"
+        }
+      ],
+      "removed_items": [],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-legislation",
+      "section": "Legislation (everything)",
+      "url": "https://www.hasil.gov.my/en/perundangan/akta/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Appendix 3 (445.87 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-3-senarai-alpa-alp-ajk-bagi-badan-atau-tabung-wakaf-07072026.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (375.83 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/guidelines-on-tax-treatment-of-hybrid-instrument.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (486.10 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20230622-guidelines-on-tax-treatment-for-rd-pita.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (135.87 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20230620-guidelines-for-tax-treatment-on-lease-expenses-for-special-assets-under-pita.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (319.09 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/guidelines-on-tax-treatment-for-dormant-labuan-entity-20221111.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (updated on 5.12.2025) (228.25 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/guidelines-tax-treatment-on-digital-currency-transaction.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (654.70 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/GP_RND_29122021_2.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (638.08 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/GP_RND_13082020_2.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (709.54 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/GP_S44_6_2.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (320.22 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/GUIDELINE_DRP_03042019.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (126.98 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/GPRI_BI.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (252.14 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/GUIDELINES_TAX_REDUCTION.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Addendum_CP58 (83.13 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/addendum_borang_CP58.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Notification : This Guidelines has been replaced with the Public Ruling No. 04/2013 dated 15/04/2013. Refer year 2013 (6.73 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/PENGUMUMAN_KU4_2013_DAN_GARIS_PANDUAN_BERKAITAN_ACA.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (124.08 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/CERTIFICATIONBODIES_21052018.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (37.68 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/guideline_REITs.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (652.41 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Guidelines_Section446.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (38.75 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Guideline_POEHE.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (614.29 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Guidelines_section150.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines on Advance Ruling (198.91 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Guidelines_Advance_Ruling_10062016.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/bajet/",
+          "label": "Compilation Questions & Answers Transfer Pricing & Tax Corporate Governance Seminar 2026 (22 July 2026) – Topic 1: Demystifying The Arm’s Length Principle Requirements (510.78 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Compilation-Questions-And-Answers_Transfer-Pricing-Tax-Corporate-Governance-Seminar-2026-22-July-2026-Topic-1-Demystifying-The-Arms-Length-Principle-Requirements-1.pdf"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Procedure for the Application and Approval of Extensions of Time for the Online Submission of Tax Return Forms (e-Lanjutan Masa) (Available in Malay Only) (309.23 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/gpo-bil-4-tahun-2025-prosedur-permohonan-dan-kelulusan-lanjutan-masa-pengemukaan-borang-nyata-secara-dalam-talian-e-lanjutan-masa.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Lampiran 3 (445.87 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-3-senarai-alpa-alp-ajk-bagi-badan-atau-tabung-wakaf-07072026.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (375.83 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/garis-panduan-layanan-cukai-bagi-instrumen-hibrid.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (486.10 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20230622-garis-panduan-layanan-cukai-bagi-rd-apcp.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (135.87 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20230620-garis-panduan-layanan-cukai-ke-atas-perbelanjaan-pajakan-bagi-aset-khas-di-bawah-apcp.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (319.09 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/garis-panduan-berhubung-layanan-cukai-bagi-entiti-labuan-dorman.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (updated on 5.12.2025 (228.25 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/garis-panduan-layanan-cukai-ke-atas-transaksi-mata-wang-digital.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (654.70 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/GP_RND_29122021_1.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (638.08 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/GP_RND_13082020_1.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (709.54 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/GP_S44_6_1.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (320.22 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/GP_PRP_03042019.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (126.98 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/GPRI_BM.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (252.14 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/GARIS_PANDUAN_PENGURANGAN.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Addendum CP58 (83.13 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/addendum_borang_CP58.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Notification : This Guidelines has been replaced with the Public Ruling No. 04/2013 dated 15/04/2013. Refer year 2013",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/PENGUMUMAN_KU4_2013_DAN_GARIS_PANDUAN_BERKAITAN_ACA.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (124.08 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/SENARAIAKREDITASI_21052018.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (37.68 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/AmanahPelaburanHartaTanah_GARISPANDUAN_REIT.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (652.41 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads//PermohonanUntukKelulusanDiBawahSeksyen44_6_BM.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (38.75 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/PotongandiBawahKaedahKaedahCukaiPendapatan_GARISPANDUAN.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (614.29 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/GarisPanduan_Seksyen150.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines on Advance Ruling (198.91 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Guidelines_Advance_Ruling_10062016-1.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/bajet/",
+          "label": "Compilation Questions & Answers Transfer Pricing & Tax Corporate Governance Seminar 2026 (22 July 2026) – Topic 1: Demystifying The Arm’s Length Principle Requirements (360.32 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Compilation-Questions-And-Answers_Transfer-Pricing-Tax-Corporate-Governance-Seminar-2026-22-July-2026-Topic-1-Demystifying-The-Arms-Length-Principle-Requirements.pdf"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-transfer-pricing",
+      "section": "Transfer Pricing",
+      "url": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/",
+          "label": "Compilation Questions And Answers_Transfer Pricing Tax Corporate Governance Seminar 2026 (22 July 2026)_Topic 1 – Demystifying The Arms Length Principle Requirements (510.78 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Compilation-Questions-And-Answers_Transfer-Pricing-Tax-Corporate-Governance-Seminar-2026-22-July-2026-Topic-1-Demystifying-The-Arms-Length-Principle-Requirements-1.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/",
+          "label": "Compilation Questions And Answers_Transfer Pricing Tax Corporate Governance Seminar 2026 (22 July 2026)_Topic 2 – Managing Transfer Pricing Audit Risks (321.09 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Compilation-Questions-And-Answers_Transfer-Pricing-Tax-Corporate-Governance-Seminar-2026-22-July-2026-Topic-2-Managing-Transfer-Pricing-Audit-Risks-1.pdf"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/",
+          "label": "Compilation of Questions and Answers Transfer Pricing & Tax Corporate Governance Seminar 2026 22 July 2026 – Topic 1 : Demystifying The Arm’s Length Principle (ALP) Requirements (360.32 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Compilation-QAA_TP-TCG-Seminar-2026_22092026-Topic-1-Demystifying-The-Arms-Length-Principle-Requirements.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/",
+          "label": "Compilation of Questions and Answers Transfer Pricing & Tax Corporate Governance Seminar 2026 22 July 2026 – Topic 2 : Managing Transfer Pricing Audit Risks (314.39 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Compilation-QAA_TP-TCG-Seminar-2026_22092026-Topic-2-Managing-Transfer-Pricing-Audit-Risks.pdf"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-prosedur",
+      "section": "Prosedur (left bar, Ketetapan Umum to Pekeliling Kewangan)",
+      "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum",
+      "new_items": [
+        {
+          "page": "https://www.customs.gov.my/ms/prosedur/perkastaman/zon-bebas",
+          "label": "Zon-Perdagangan-Bebas-FCZ",
+          "href": "https://www.customs.gov.my/images/06-prosedur/zon-bebas/pemberitahuan/Senarai-Zon-Perdagangan-Bebas-FCZ-Di-Malaysia-26112026.pdf"
+        },
+        {
+          "page": "https://www.customs.gov.my/ms/prosedur/perkastaman/zon-bebas",
+          "label": "Zon-Perindustrian-Bebas-FIZ",
+          "href": "https://www.customs.gov.my/images/06-prosedur/zon-bebas/pemberitahuan/Senarai-Zon-Perindustrian-Bebas-FIZ-Di-Malaysia-26112026.pdf"
+        },
+        {
+          "page": "https://www.customs.gov.my/ms/prosedur/perkhidmatan-teknik/ketetapan-kastam",
+          "label": "Permohonan-Ketetapan-Kastam-Penilaian",
+          "href": "https://www.customs.gov.my/images/06-prosedur/perkhidmatan-teknik/ketetapan-kastam/Senarai-Semak-Permohonan-Ketetapan-Kastam-Penilaian.pdf"
+        }
+      ],
+      "removed_items": [],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    }
+  ],
+  "unchanged": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-e-invoice",
+      "section": "Pautan Popular > E-Invois",
+      "url": "https://www.hasil.gov.my/en/e-invois/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-myinvois-epos",
+      "section": "Pautan Popular > MyInvois e-POS",
+      "url": "https://www.hasil.gov.my/en/myinvoisepos/mengenai-myinvois-e-pos/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-return-form-filing-programme",
+      "section": "Forms > Return Form Filing Programme",
+      "url": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-download-forms",
+      "section": "Forms > Download Forms (years listed per form category)",
+      "url": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-individu/"
+    },
+    {
+      "source": "Laws of Malaysia (AGC)",
+      "check_id": "lom-latest",
+      "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+      "url": "https://lom.agc.gov.my/index.php"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-latest-announcements",
+      "section": "Pengumuman Terkini (Latest Announcements)",
+      "url": "https://mysst.customs.gov.my/"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-announcements",
+      "section": "All announcements",
+      "url": "https://mysst.customs.gov.my/announcements/"
+    },
+    {
+      "source": "Ministry of Finance",
+      "check_id": "mof-news",
+      "section": "News (tax-relevant only)",
+      "url": "https://www.mof.gov.my/portal/en/news"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-pengumuman",
+      "section": "Pengumuman (Announcements)",
+      "url": "https://customs.gov.my/ms/arkib/pengumuman"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-berita-media",
+      "section": "Berita dan Media (News and Media)",
+      "url": "https://customs.gov.my/ms/arkib/liputan-media"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-dt",
+      "section": "Technical News > Direct Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-it",
+      "section": "Technical News > Indirect Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-indirect-taxation-tc-it/"
+    },
+    {
+      "source": "MySToDS (Service Tax on Digital Services)",
+      "check_id": "mystods-bulletin",
+      "section": "Bulletin Board",
+      "url": "https://mystods.customs.gov.my/"
+    },
+    {
+      "source": "Rosli Dahlan Saravana Partnership (RDS) - Tax Focus",
+      "check_id": "rds-tax-focus",
+      "section": "Tax Focus publications (for the monthly update class)",
+      "url": "https://www.rdslawpartners.com/publications/categories/tax-focus"
+    },
+    {
+      "source": "MDEC - National e-Invoicing",
+      "check_id": "mdec-einvoicing",
+      "section": "New Updates (Peppol-Ready Solution)",
+      "url": "https://mdec.my/national-einvoicing"
+    },
+    {
+      "source": "MyTax portal (HASiL)",
+      "check_id": "mytax-announcements",
+      "section": "Announcement (bottom left of the site)",
+      "url": "https://mytax.hasil.gov.my/"
+    },
+    {
+      "source": "MIDA - Announcements & Media Releases",
+      "check_id": "mida-announcements",
+      "section": "Announcements & media releases (tax-relevant only)",
+      "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/"
+    }
+  ],
+  "baselined": [],
+  "needs_login": [],
+  "manual_check": [
+    {
+      "source": "HRD Corp - Circulars",
+      "check_id": "hrdcorp-circulars",
+      "section": "Circulars",
+      "url": "https://hrdcorp.gov.my/circulars",
+      "reason": ""
+    }
+  ],
+  "errors": [
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-ectim",
+      "section": "eCTIM (titles listed on the public home page; full text needs member sign-in)",
+      "url": "https://www.ctim.org.my/",
+      "error": "HTTP 500"
+    },
+    {
+      "source": "Parliament of Malaysia - Dewan Rakyat bills",
+      "check_id": "parlimen-bills",
+      "section": "Bills (Income Tax Act and Finance Bills only)",
+      "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+      "error": "HTTP 502"
+    }
+  ],
+  "partial": [],
+  "finished_at": "2026-11-30T08:52:45.677Z"
+}
