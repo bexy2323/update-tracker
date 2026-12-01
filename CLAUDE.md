@@ -178,9 +178,12 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
       history, Wayback Machine) and download it.
    2. If it can't be found online, look on the user's Desktop:
       `C:\Users\LimNikSern\OneDrive - YYC Holdings Sdn Bhd\Desktop`. That
-      folder is on the user's computer, so attach it with
-      `list_computer_folders` / `request_computer_folder` and search it for the
-      document.
+      folder is on the user's computer. Only when it is needed, call
+      `list_computer_folders`; if the Desktop folder is listed and online,
+      call `request_computer_folder` for it (this prompts the user to connect)
+      and search it for the document. If it is not listed, or the user does not
+      approve, tell the user the Desktop could not be reached and go to the
+      next step.
    3. If it still can't be found, ask the user to attach the old document. Do
       not compare against a guessed or different document.
    4. **New version:** the latest document found by the check (`link`).
