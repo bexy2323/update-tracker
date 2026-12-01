@@ -1,7 +1,7 @@
 {
   "check_id": "ctim-ectim",
   "url": "https://www.ctim.org.my/",
-  "fetched_at": "2026-11-26T00:46:29.466Z",
+  "fetched_at": "2026-12-01T00:48:20.933Z",
   "pages": [
     {
       "url": "https://www.ctim.org.my/",
@@ -288,6 +288,10 @@
           "href": "https://www.ctim.org.my/membership-application/"
         },
         {
+          "label": "HASiL Media Release - Layanan Duti Setem bagi Purchase Order dan Sebut Harga (29112026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2Ff0cec9d26637bb3d0829fb300301c9d3.pdf"
+        },
+        {
           "label": "Guide to Sales Tax Exemption under Items 5, 6, and 7, Schedule B of the Sales Tax (Persons Exempted from Payment of Tax) Order 2018 (20112026)",
           "href": "https://www.ctim.org.my/download?file=%2F519%2Fbe27ca4949ea972f2ae0654f13ff10d2.pdf"
         },
@@ -296,19 +300,15 @@
           "href": "https://www.ctim.org.my/download?file=%2F14%2F9e9a1a1d0a9243f3e3a455fe0d5d9451.pdf"
         },
         {
-          "label": "Measures for the Collection Administration and Enforcement of Tax Bill 2026 (16112026).pdf",
-          "href": "https://www.ctim.org.my/download?file=%2F44%2F1d362267677b064990bab374d1b86af5.pdf"
-        },
-        {
-          "label": "e-CTIM TECH-IT 46-2026 - Updated Guide on Sales Tax Exemption under Item 58A, Sch A of the Sales Tax (Persons Exempted from Payment of Tax) Order 2018.pdf",
+          "label": "e-CTIM TECH-DT 99-2026 - HASiL Media Release - Stamp Duty Treatment for Purchase Orders and Quotation Documents.pdf",
           "href": "https://www.ctim.org.my/"
         },
         {
-          "label": "e-CTIM TECH-DT 97-2026 - HASiL - Public Ruling No. 5-2026 - Taxation of Resident Individuals Part I - Gifts or Contributions and Allowable Deductions.pdf",
+          "label": "e-CTIM TECH-DT 98-2026 - Functional Improvements to MyInvois Portal-Application.pdf",
           "href": "https://www.ctim.org.my/"
         },
         {
-          "label": "e-CTIM TECH-DT 96-2026 - Finance Bill 2026 and Measures for the Collection, Administration & Enforcement of Tax Bill 2026",
+          "label": "e-CTIM TECH-IT 47-2026 - Customs (Provisional Anti-Dumping Duties) Order 2026 [P.U. (A) 388-2026].pdf",
           "href": "https://www.ctim.org.my/"
         },
         {
@@ -350,22 +350,20 @@
         "Other professional or academic qualifications recognised by CTIM",
         "APPLY",
         "TECHNICAL NEWS",
+        "Technical Developments - Direct Taxation",
+        "HASiL Media Release - Layanan Duti Setem bagi Purchase Order dan Sebut Harga (29112026)",
+        "29 November 2026",
         "SALES TAX 2018",
         "Guide to Sales Tax Exemption under Items 5, 6, and 7, Schedule B of the Sales Tax (Persons Exempted from Payment of Tax) Order 2018 (20112026)",
         "20 November 2026",
-        "Technical Developments - Direct Taxation",
         "HASiL - Info on e-Invoice - Functional Improvements to MyInvois Portal/Application (19112026)",
         "19 November 2026",
-        "Others",
-        "Measures for the Collection Administration and Enforcement of Tax Bill 2026 (16112026).pdf",
-        "16 November 2026",
-        "Measures for the Collection Administration and Enforcement of Tax Bill 2026",
         "eCTIM",
         "e-CTIM",
-        "e-CTIM TECH-IT 46-2026 - Updated Guide on Sales Tax Exemption under Item 58A, Sch A of the Sales Tax (Persons Exempted from Payment of Tax) Order 2018.pdf",
-        "e-CTIM TECH-DT 97-2026 - HASiL - Public Ruling No. 5-2026 - Taxation of Resident Individuals Part I - Gifts or Contributions and Allowable Deductions.pdf",
-        "17 November 2026",
-        "e-CTIM TECH-DT 96-2026 - Finance Bill 2026 and Measures for the Collection, Administration & Enforcement of Tax Bill 2026",
+        "e-CTIM TECH-DT 99-2026 - HASiL Media Release - Stamp Duty Treatment for Purchase Orders and Quotation Documents.pdf",
+        "30 November 2026",
+        "e-CTIM TECH-DT 98-2026 - Functional Improvements to MyInvois Portal-Application.pdf",
+        "e-CTIM TECH-IT 47-2026 - Customs (Provisional Anti-Dumping Duties) Order 2026 [P.U. (A) 388-2026].pdf",
         "CONTACT US LOCATION MAPS PRIVACY POLICY TERMS & CONDITIONS",
         "© 2021 Chartered Tax Institute Of Malaysia. All Rights Reserved."
       ]

@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-legislation",
   "url": "https://www.hasil.gov.my/en/perundangan/akta/",
-  "fetched_at": "2026-11-30T08:45:00.344Z",
+  "fetched_at": "2026-12-01T00:45:47.520Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/perundangan/akta/",
@@ -5480,6 +5480,10 @@
       "title": "Minit Dialog Isu-isu Operasi dan Teknikal",
       "items": [
         {
+          "label": "Dialog Desire Bil. 1/2026 Minutes of the LHDNM Working Group Meeting with the Association of Accountants and Tax Practitioners Download (5.24 MB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Minit-Mesyuarat-Maklum-Balas-DESIRE-Tahun-2026.pdf"
+        },
+        {
           "label": "Dialog Desire Bil. 1/2025 Minutes of the LHDNM Working Group Meeting with the Association of Accountants and Tax Practitioners Download (2.73 MB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/2025-Minit-Mesyuarat-Dan-Maklum-Balas-Dialog-Delivery-Service-of-Inland-Revenue-DESIRE-Tahun-2025.pdf"
         },
@@ -5504,9 +5508,11 @@
         "Skip to content",
         "Legislation",
         "Minutes of Dialogue on Operational and Technical Issues",
-        "Dialog Desire Bil. 1/2025",
+        "Dialog Desire Bil. 1/2026",
         "Minutes of the LHDNM Working Group Meeting with the Association of Accountants and Tax Practitioners",
         "Download",
+        "(5.24 MB)",
+        "Dialog Desire Bil. 1/2025",
         "(2.73 MB)",
         "Dialog Desire Bil. 1/2024",
         "(2.76 MB)",

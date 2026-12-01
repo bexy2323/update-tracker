@@ -1,43 +1,55 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-11-30T08:45:11.094Z",
+  "fetched_at": "2026-12-01T00:45:54.797Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
       "title": "Malaysia Federal Legislation",
       "items": [
         {
-          "label": "Today 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov 24 Nov",
+          "label": "Today 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-1"
         },
         {
-          "label": "Today 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov 24 Nov",
+          "label": "Today 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-2"
         },
         {
-          "label": "Today 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov 24 Nov",
+          "label": "Today 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-3"
         },
         {
-          "label": "Today 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov 24 Nov",
+          "label": "Today 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-4"
         },
         {
-          "label": "Today 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov 24 Nov",
+          "label": "Today 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-5"
         },
         {
-          "label": "Today 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov 24 Nov",
+          "label": "Today 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-6"
         },
         {
-          "label": "Today 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov 24 Nov",
+          "label": "Today 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
         },
         {
           "label": "P.U. (A) 397/2026 - FIRE SERVICES (AMENDMENT OF SECOND SCHEDULE) ORDER 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgMzk3LzIwMjZ8ZDA1NzY2ZmQyMTNiMmQxMWQ5MmUyNzhiNWQ3MDAwOTk2ZWYzNzcwZTU3NDc2MGEzYmM1MzQ3NzBmNGJkOWY4ZQ%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 398/2026 - CONSUMER CREDIT (ISLAMIC FINANCING FACILITY AND ISLAMIC PAWNBROKING FEES) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgMzk4LzIwMjZ8M2ZkNWVjZDdjOTk5MDEzYTdmMDEwNTZlMGY1MjczMmM2ODg5NTAyNjZmN2I1ODAwNjI4MzNiNWI5OTI2OWI1Yw%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 399/2026 - NATIONAL SKILLS DEVELOPMENT (WAIVER OF FEE TO CITIZEN TRAINEE AT MONTFORT BOYS TOWN, SHAH ALAM, SELANGOR) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgMzk5LzIwMjZ8MTM4MGQzMmY1ZmU1MGIxYTc3MTZiZmM0Mjg2MzkwNDVhZDZmNjJlZTQ2MDk0NTUyZWYxYjZhOTkwNjdhOTI4Zg%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 400/2026 - NATIONAL ARCHIVES (FEES) (AMENDMENT) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDAwLzIwMjZ8NWI5NDM3NWI3OGQ4Y2M5Zjg4MjE1MDI1ZDQ1ODQ0YjZkNzFkYjg3MTNiNTQ5YTQzOGIwZmI5MzUzNDE2Y2JjZA%3D%3D"
         },
         {
           "label": "P.U. (B) 484/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -74,6 +86,18 @@
         {
           "label": "P.U. (B) 492/2026 - PRESCRIPTION UNDER SECTION 6",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDkyLzIwMjZ8ZTRhOTAxZWY5YzA2MDkwNzMzNDA3YmE0OTI2YWFmOWNjMjgzZWQzMjAzNzQ4MTc0NDk0MzA4ZDI4MGY3YTgyYQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 493/2026 - PRESCRIPTION UNDER SECTION 6",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDkzLzIwMjZ8MzY4OWVlY2FlYTg4Y2Q1MzAwZjI4ZTRlNTNhNzY5ZDkzMmViZTI1YWMxYTU1ODEyNjQzNWRjZmVhMzYyMDlhNA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 494/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDk0LzIwMjZ8ZWFmODcwYTRmNzI1Njc2YTJkY2EzNzRlZWVjN2YzN2EwMGNlMDgzZjVjNWZhOTg4YmQwY2EzNDAxYWVmNTgyZQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 495/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDk1LzIwMjZ8ODYwYWJkNmQ3ZDgyNGFkM2ZiOWQzNmE4MTg2ZmViZDdmMzUxMmUzNDZlNjAyZDZhMTUzOWQ5NWJhOGJkNzAwNg%3D%3D"
         },
         {
           "label": "888 - SOCIAL WORK PROFESSION ACT 2026",
@@ -136,10 +160,6 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDc1LzIwMjZ8YmM5MzhkZjg2ZDZkZDliMTE2ZTYzZDZlYTQ0YzlkMTgyMWFkYTNjM2Y0ZTNkYWEyNmY4YTQwM2VjOWVhNDNlOQ%3D%3D"
         },
         {
-          "label": "P.U. (B) 473/2026 - APPOINTMENT AND REVOCATION OF APPOINTMENT OF DEPUTY DIRECTORS GENERAL OF THE BOARD",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDczLzIwMjZ8YzlmZTc0YmI4Mzk1YmNkYTEyZjdlYmZiNjVmYzk5M2JkNTFhNmE2ZjQ4YmEwOTUwZTIxMmIyODQ2ZDkzZDY1Ng%3D%3D"
-        },
-        {
           "label": "SOCIAL WORK PROFESSION ACT 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg4fDBmMWVkNjE0MmQwOGI5YTExYzkxYWIwYzYzNWRkMzA1MmI5YTQzNzNmODU0MDkyODZiNmMyMWJjZTY2NDJiY2I%3D"
         },
@@ -172,35 +192,35 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
-          "label": "FIRE SERVICES (AMENDMENT OF SECOND SCHEDULE) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgMzk3LzIwMjZ8NmZkYjIyZjZiMDlkNDZmOTYyNzNiODUyNDM5ZTQ1M2MzYjMzN2RiZTk1YjNhOGVlNmJjODBkMGI2NWRhNjIxNg%3D%3D"
+          "label": "NATIONAL ARCHIVES (FEES) (AMENDMENT) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDAwLzIwMjZ8ODZlNzlhZWFhMjU4OTlmZDAzYzIyMzdiOTFiMTExMjc5NzgxOTJjODhlM2VhYjQxOTgzM2IyM2FmMTI0MTY3NQ%3D%3D"
         },
         {
-          "label": "FEDERAL STATUTE LAW REVISION (FINANCIAL LEGISLATION) (STATES OF MALAYA) (REPEAL) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgMzk2LzIwMjZ8NWY3ZmJiZjUxNTA5MWRlZjA4MDNiNjdhMmY4OWVkNzk3ZTdlYjExOTJmZTUwODRiZWIzNGYxNzQ4NzZhMjIzNw%3D%3D"
+          "label": "NATIONAL SKILLS DEVELOPMENT (WAIVER OF FEE TO CITIZEN TRAINEE AT MONTFORT BOYS TOWN, SHAH ALAM, SELANGOR) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgMzk5LzIwMjZ8MjUyZWRhYTg4M2Q1ZjdjOGEwNDI3Nzg5YjliZjg0MDE2ODFkZTU5M2YxNGM3NDQyYmE5OGE2YTFkZTRmMGFlMA%3D%3D"
         },
         {
-          "label": "FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SABAH) ORDER 2026 CORRIGENDUM",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgMzk1LzIwMjZ8ZjA5YjUyNTI0OGVlMTU4YTA4OTA3MjNmMjcxN2Q4ZjQ0OGQyMWM0M2E1MWU3MTZjNzEzMGI0MzU2M2I3MDRhNA%3D%3D"
+          "label": "CONSUMER CREDIT (ISLAMIC FINANCING FACILITY AND ISLAMIC PAWNBROKING FEES) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgMzk4LzIwMjZ8ZmMyYmJjNWVkMDc3Mjc5MDhjNmM4NzliMDczOTBmOTM0NGVjZmRkMzBlMmY4NGZjZmZkMmI4YTg4ZGNkY2U4OA%3D%3D"
         },
         {
-          "label": "P.U. (A) 397/2026 - FIRE SERVICES (AMENDMENT OF SECOND SCHEDULE) ORDER 2026 P.U. (A) 396/2026 - FEDERAL STATUTE LAW REVISION (FINANCIAL LEGISLATION) (STATES OF MALAYA) (REPEAL) ORDER 2026 P.U. (A) 395/2026 - FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SABAH) ORDER 2026 CORRIGENDUM See All...",
+          "label": "P.U. (A) 400/2026 - NATIONAL ARCHIVES (FEES) (AMENDMENT) REGULATIONS 2026 P.U. (A) 399/2026 - NATIONAL SKILLS DEVELOPMENT (WAIVER OF FEE TO CITIZEN TRAINEE AT MONTFORT BOYS TOWN, SHAH ALAM, SELANGOR) REGULATIONS 2026 P.U. (A) 398/2026 - CONSUMER CREDIT (ISLAMIC FINANCING FACILITY AND ISLAMIC PAWNBROKING FEES) REGULATIONS 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
+          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDk1LzIwMjZ8N2RlMTZlYmEyODcwZGUxZWRmMjQ4YWU5OTE0OTQxMWM1MjhjMDU3NmEyMDI2ZWIzNWRlMGZlMDFjNWRmNThlMQ%3D%3D"
+        },
+        {
+          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDk0LzIwMjZ8ZTliMGE4ZTBhOGJhZDBkOWE0MzliNjRkYWRkNDc4N2M4NjBmY2E3NDg1NzA1OWYyYWE0NjZiMThkZDJkMGYwZQ%3D%3D"
+        },
+        {
           "label": "PRESCRIPTION UNDER SECTION 6",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDkyLzIwMjZ8MWU4NjZkZWY3ZmViZDFhODg4NjJhZmQ3MmIzMDFjNWU3MzVmNTJkNTQwNmRkZDI0MzQ1ODcyOTVmODRmNTI0MQ%3D%3D"
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDkzLzIwMjZ8ZmZhNzJkMjEyZjBhNWIzNGUzMmU5Mjk3YmYyZmNkNDk5MmU4NzJjNmY5NThhNjhjY2EzMmM5YTFiMjUyYTIyZQ%3D%3D"
         },
         {
-          "label": "APPOINTMENT OF DATE OF COMING INTO OPERATION",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDkxLzIwMjZ8ZWM2ZGFhNjkzYTcyYjM5ZWIwMzhjMTJlODk5MzhhOThkNDdlYzBhMDk4NTFiYTg2MTJkMmMxNDdmMTZlNGY5Ng%3D%3D"
-        },
-        {
-          "label": "APPOINTMENT OF DATE OF COMING INTO OPERATION",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDkwLzIwMjZ8OWJmMTM1ZjhkMjA1YzFkZDA1M2E4NmE0NWE0MGJhMDMzMjU0Mjk5MzVmOTJjY2I3MzUwMDZhYWQ2YWZmMDhjZA%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 492/2026 - PRESCRIPTION UNDER SECTION 6 P.U. (B) 491/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION P.U. (B) 490/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION See All...",
+          "label": "P.U. (B) 495/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 494/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 493/2026 - PRESCRIPTION UNDER SECTION 6 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -211,14 +231,18 @@
       "lines": [
         "What's New",
         "Today",
+        "30 Nov",
         "29 Nov",
         "28 Nov",
         "27 Nov",
         "26 Nov",
         "25 Nov",
-        "24 Nov",
+        "There is no record to display",
         "P.U. (A)",
         "P.U. (A) 397/2026 - FIRE SERVICES (AMENDMENT OF SECOND SCHEDULE) ORDER 2026",
+        "P.U. (A) 398/2026 - CONSUMER CREDIT (ISLAMIC FINANCING FACILITY AND ISLAMIC PAWNBROKING FEES) REGULATIONS 2026",
+        "P.U. (A) 399/2026 - NATIONAL SKILLS DEVELOPMENT (WAIVER OF FEE TO CITIZEN TRAINEE AT MONTFORT BOYS TOWN, SHAH ALAM, SELANGOR) REGULATIONS 2026",
+        "P.U. (A) 400/2026 - NATIONAL ARCHIVES (FEES) (AMENDMENT) REGULATIONS 2026",
         "P.U. (B)",
         "P.U. (B) 484/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 485/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -229,7 +253,9 @@
         "P.U. (B) 490/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
         "P.U. (B) 491/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
         "P.U. (B) 492/2026 - PRESCRIPTION UNDER SECTION 6",
-        "There is no record to display",
+        "P.U. (B) 493/2026 - PRESCRIPTION UNDER SECTION 6",
+        "P.U. (B) 494/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 495/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "Principal Act",
         "888 - SOCIAL WORK PROFESSION ACT 2026",
         "Amendment Act",
@@ -247,7 +273,6 @@
         "P.U. (B) 483/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
         "P.U. (B) 474/2026 - NOTICE TO THIRD PARTIES",
         "P.U. (B) 475/2026 - NOTIFICATION OF VALUE OF CRUDE PETROLEUM OIL UNDER SECTION 12",
-        "P.U. (B) 473/2026 - APPOINTMENT AND REVOCATION OF APPOINTMENT OF DEPUTY DIRECTORS GENERAL OF THE BOARD",
         "Act 888 - SOCIAL WORK PROFESSION ACT 2026",
         "Act 887 - STATISTICS ACT 2026",
         "Act 886 - THE TITULAR SUPERIOR OF THE INSTITUTE OF THE MARIST BROTHERS OF THE SCHOOLS (INCORPORATION) ACT 1958 (Revised—2026)",

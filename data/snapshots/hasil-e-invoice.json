@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-11-30T08:40:29.972Z",
+  "fetched_at": "2026-12-01T00:41:14.575Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -2229,6 +2229,106 @@
         {
           "label": "1-apa-itu-e-invois",
           "href": "https://www.hasil.gov.my/wp-content/uploads/1-apa-itu-e-invois.jpg",
+          "image": true
+        },
+        {
+          "label": "Carousel 2 - Information Prefill 5",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/EN-Carousel-2-Information-Prefill-5.jpg",
+          "image": true
+        },
+        {
+          "label": "Carousel 2 - Information Prefill 4",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/EN-Carousel-2-Information-Prefill-4.jpg",
+          "image": true
+        },
+        {
+          "label": "Carousel 2 - Information Prefill 3",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/EN-Carousel-2-Information-Prefill-3.jpg",
+          "image": true
+        },
+        {
+          "label": "Carousel 2 - Information Prefill 2",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/EN-Carousel-2-Information-Prefill-2.jpg",
+          "image": true
+        },
+        {
+          "label": "Carousel 2 - Information Prefill 1",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/EN-Carousel-2-Information-Prefill-1.jpg",
+          "image": true
+        },
+        {
+          "label": "Info e-Invois - Mohon e-Invois Untuk Mudahkan Simpan Rekod Secara Digital",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Mohon-e-Invois-Untuk-Mudahkan-Simpan-Rekod-Secara-Digital-EN.jpg",
+          "image": true
+        },
+        {
+          "label": "[ENG] Carousel 3 - Request e-Invoice",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/ENG-Carousel-3-Request-e-Invoice.jpg",
+          "image": true
+        },
+        {
+          "label": "[ENG] Carousel 2 - Request e-Invoice",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/ENG-Carousel-2-Request-e-Invoice.jpg",
+          "image": true
+        },
+        {
+          "label": "[ENG] Carousel 1 - Request e-Invoice",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/ENG-Carousel-1-Request-e-Invoice.jpg",
+          "image": true
+        },
+        {
+          "label": "Info e-Invois - Fungsi Pengesahan Biometrik di Aplikasi MyInvois (EN)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Fungsi-Pengesahan-Biometrik-di-Aplikasi-MyInvois-EN.png",
+          "image": true
+        },
+        {
+          "label": "Info e-Invois - Contoh Ketidakpatuhan & Kesilapan Lazim Yang Perlu Diperbetulkan Melalui PKPS e-Invois (EN)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Contoh-Ketidakpatuhan-Kesilapan-Lazim-Yang-Perlu-Diperbetulkan-Melalui-PKPS-e-Invois-EN.png",
+          "image": true
+        },
+        {
+          "label": "Info e-Invois - Pelaksanaan e-Invois Oleh Platform e-dagang Luar Negara (EN)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Pelaksanaan-e-Invois-Oleh-Platform-e-dagang-Luar-Negara-EN.jpg",
+          "image": true
+        },
+        {
+          "label": "Info e-Invois - Input Medan Tarikh Ke Belakang (EN)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Input-Medan-Tarikh-Ke-Belakang-EN.png",
+          "image": true
+        },
+        {
+          "label": "20261001 Info e-Invois - Had Panjang Maksimum Sedia Ada Di Persekitaran Pengujian (EN)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20261001-Info-e-Invois-Had-Panjang-Maksimum-Sedia-Ada-Di-Persekitaran-Pengujian-EN.png",
+          "image": true
+        },
+        {
+          "label": "Info e-Invois - Transaksi lebih RM10,000 wajib e-Invois setiap transaksi (EN)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Transaksi-lebih-RM10000-wajib-e-Invois-setiap-transaksi-EN.jpg",
+          "image": true
+        },
+        {
+          "label": "20260925 Info e-Invois - Pengecualian Pelaksanaan e-Invois RM3 Juta (EN)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260925-Info-e-Invois-Pengecualian-Pelaksanaan-e-Invois-RM3-Juta-EN.png",
+          "image": true
+        },
+        {
+          "label": "20260922 Info e-Invois - Templat Excel Batch Upload (EN)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260922-Info-e-Invois-Templat-Excel-Batch-Upload-EN.png",
+          "image": true
+        },
+        {
+          "label": "Info e-Invois - Soalan Lazim e-Invois Telah Dikemas Kini September 2026 (EN)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Soalan-Lazim-e-Invois-Telah-Dikemas-Kini-September-2026-EN.jpg",
+          "image": true
+        },
+        {
+          "label": "Info e-Invois - Kenaikan Ambang Pengecualian e-Invois Kepada Kurang Daripada RM3 Juta (EN)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Kenaikan-Ambang-Pengecualian-e-Invois-Kepada-Kurang-Daripada-RM3-Juta-EN.jpg",
+          "image": true
+        },
+        {
+          "label": "e-Invoice Implementation Annoucement Notice (EN)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/e-Invoice-Implementation-Annoucement-Notice-EN-1.png",
           "image": true
         }
       ],
