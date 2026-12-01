@@ -162,6 +162,38 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
    each WhatsApp message into the chat. If generation fails for an update,
    say so and mark it `failed`; never invent its content.
 
+9. **Offer a comparison document for each revised document.** For every
+   update that changes an existing source document (an `amendment` or
+   `replacement`: a guideline, framework, checklist, guide, FAQ, form, public
+   ruling, policy, order, and so on), ask the user with AskUserQuestion,
+   after the step 7 summary (and the step 8 question, if any), whether to
+   generate a comparison. Use the same button pattern as step 8: one candidate
+   gets "Generate a comparison for <title>?" with "Generate" and "Skip"; two or
+   more get a `multiSelect` "Which updates need a comparison document?".
+   Never generate a comparison without asking first.
+
+   For each update the user picks:
+   1. **Old version:** the earlier document. Use `replaces_link` if it is a
+      direct link, otherwise look for it as in step 4 (same site, snapshot
+      history, Wayback Machine) and download it.
+   2. If it can't be found online, look on the user's Desktop:
+      `C:\Users\LimNikSern\OneDrive - YYC Holdings Sdn Bhd\Desktop`. That
+      folder is on the user's computer, so attach it with
+      `list_computer_folders` / `request_computer_folder` and search it for the
+      document.
+   3. If it still can't be found, ask the user to attach the old document. Do
+      not compare against a guessed or different document.
+   4. **New version:** the latest document found by the check (`link`).
+   5. Invoke the `anthropic-skills:doc-compare` skill with the old document as
+      the "old version" and the new document as the "new version", and give
+      the user the comparison link it publishes.
+
+   Record the decisions in `data/runs/<run-id>/comparisons.json`, one object
+   per candidate: `{"index": <n>, "title": "...", "decision": "generated |
+   skipped | failed | waiting for old document", "old": "<link or path>",
+   "new": "<link>", "comparison_link": "..."}`, then commit and push as in
+   step 6.
+
 ## Rules
 
 - Never invent an update, a date or a link. If a document can't be opened, say
