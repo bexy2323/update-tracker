@@ -1,0 +1,38 @@
+[
+  {
+    "source": "HASiL (Inland Revenue Board)",
+    "section": "Home > Kenyataan Media & Pengumuman (Media Statements & Announcements)",
+    "title": "HASiL media release: refunds of stamp duty paid on purchase orders and quotations",
+    "publication_date": "01/12/2026",
+    "change_type": "new",
+    "summary": "Following the 29 November release that purchase orders (POs) and quotations issued in the ordinary course of business are not subject to stamp duty, HASiL says duty payers who already paid stamp duty, including any penalty, on such documents can apply for a refund through the e-Duti Setem system, provided the PO or quotation was stamped through the Stamp Duty Self-Assessment System (STSDS) between 1 January 2026 and 28 November 2026 and the duty and any penalty have been paid (Malay only).",
+    "replaces": "",
+    "replaces_link": "",
+    "link": "https://www.hasil.gov.my/wp-content/uploads/20261201_Kenyataan-Media-HASiL-1-Disember-2026_PERMOHONAN-BAYARAN-BALIK-DUTI-SETEM-BAGI-PO.pdf",
+    "tax_a_minute": false
+  },
+  {
+    "source": "HASiL (Inland Revenue Board)",
+    "section": "Transfer Pricing",
+    "title": "Checklist of Minimum Contemporaneous Transfer Pricing Documentation (Minimum CTPD) revised (edited 30/11/2026)",
+    "publication_date": "30/11/2026 (date in the file name)",
+    "change_type": "amendment",
+    "summary": "HASiL revised its Minimum CTPD checklist (English and Malay versions). Under the company information items, the overview of the business no longer has to include a functional analysis of all associated persons (it now asks only for an overview description of their business), and the item requiring a record of forecasts, budgets or other financial estimates for the business as a whole and each division or product has been removed. The remaining items, including contracts and agreements with associated persons and third parties and the pricing policy details, are unchanged apart from punctuation.",
+    "replaces": "Earlier Minimum CTPD checklist (Minimum-CTPD_ENG.pdf / DHPS-Minimum_BM.pdf)",
+    "replaces_link": "https://www.hasil.gov.my/wp-content/uploads/Minimum-CTPD_ENG.pdf",
+    "link": "https://www.hasil.gov.my/wp-content/uploads/Minimum-CTPD_ENG_edited-30112026.pdf",
+    "tax_a_minute": true
+  },
+  {
+    "source": "MyTax portal (HASiL)",
+    "section": "Announcement (bottom left of the site)",
+    "title": "MyTax notice: tax agents must be appointed and authorised online via MyTax from 1 January 2027",
+    "publication_date": "01/12/2026",
+    "change_type": "new",
+    "summary": "New MyTax banners (Malay and English) announce that from 1 January 2027 taxpayers who use a tax agent must appoint the agent and grant electronic filing authorisation online through MyTax. The MyTax appointment function has been available since 2 November 2026 on the terms of the new Form CP55, and since 2 November HASiL has emailed eligible taxpayers an offer to appoint their existing firm and agent who were previously authorised with the manual Form CP55. This confirms the CP55 change reported on 24/11/2026.",
+    "replaces": "",
+    "replaces_link": "",
+    "link": "https://mytax.hasil.gov.my/Api2/api/File/GetFile?bannerId=95",
+    "tax_a_minute": false
+  }
+]

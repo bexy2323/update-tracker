@@ -1,12 +1,16 @@
 {
   "check_id": "hasil-announcements-media",
   "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
-  "fetched_at": "2026-12-01T00:39:56.612Z",
+  "fetched_at": "2026-12-01T05:22:15.686Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
       "title": "Pengumuman & Kenyataan Media",
       "items": [
+        {
+          "label": "Media Release 01 Dec 2026 PERMOHONAN BAYARAN BALIK DUTI SETEM BAGI PURCHASE ORDER DAN SEBUT HARGA YANG TELAH DISETEMKAN CYBERJAYA, 1 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) merujuk kepada Kenyataan Media yang telah dikeluarkan pada 29 November 2026 berhubung layanan duti setem bagi Purchase Order (PO) dan sebut harga untuk pembelian dan penghantaran barangan atau perkhidmatan. ",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIyNg%3D%3D"
+        },
         {
           "label": "Media Release 30 Nov 2026 KONSESI PENGECUALIAN PENALTI CP500 BAGI TAHUN TAKSIRAN 2026 KEKAL BERKUAT KUASA CYBERJAYA, 30 NOVEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) ingin memaklumkan bahawa konsesi pengecualian penalti bagi bayaran ansuran CP500 untuk individu yang menerima pendapatan penggajian, sebagaimana yang diumumkan pada 5 Januari 2026, kekal berkuat kuasa bagi Tahun Taksiran",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIyNQ%3D%3D"
@@ -104,7 +108,7 @@
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMDI%3D"
         },
         {
-          "label": "Media Release 04 Sep 2026 MAKLUMAN PELANTIKAN BAHARU DAN PELANTIKAN SEMULA ANGGOTA LEMBAGA HASIL CYBERJAYA, 4 SEPTEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) ingin memaklumkan bahawa mulai 1 September 2026, YBhg. Dato’ Sri Dr. Haji Sabin bin Samitah, Mayor Bandaraya Kota Kinabalu dilantik sebagai Anggota Lembaga HASiL mewakili negeri Sabah, manakala YBrs. Puan Farahana binti Rabidin, ",
+          "label": "Media Release 04 Sep 2026 Makluman Pelantikan Baharu Dan Pelantikan Semula Anggota Lembaga Hasil CYBERJAYA, 4 SEPTEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) ingin memaklumkan bahawa mulai 1 September 2026, YBhg. Dato’ Sri Dr. Haji Sabin bin Samitah, Mayor Bandaraya Kota Kinabalu dilantik sebagai Anggota Lembaga HASiL mewakili negeri Sabah, manakala YBrs. Puan Farahana binti Rabidin, ",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIxNA%3D%3D"
         },
         {
@@ -419,6 +423,7 @@
       "lines": [
         "Skip to content",
         "2026",
+        "Disember",
         "November",
         "Oktober",
         "September",
@@ -435,6 +440,9 @@
         "All",
         "Search",
         "Media Release",
+        "01 Dec 2026",
+        "PERMOHONAN BAYARAN BALIK DUTI SETEM BAGI PURCHASE ORDER DAN SEBUT HARGA YANG TELAH DISETEMKAN",
+        "CYBERJAYA, 1 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) merujuk kepada Kenyataan Media yang telah dikeluarkan pada 29 November 2026 berhubung layanan duti setem bagi Purchase Order (PO) dan sebut harga untuk pembelian dan penghantaran barangan atau perkhidmatan. Click here to download",
         "30 Nov 2026",
         "KONSESI PENGECUALIAN PENALTI CP500 BAGI TAHUN TAKSIRAN 2026 KEKAL BERKUAT KUASA",
         "CYBERJAYA, 30 NOVEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) ingin memaklumkan bahawa konsesi pengecualian penalti bagi bayaran ansuran CP500 untuk individu yang menerima pendapatan penggajian, sebagaimana yang diumumkan pada 5 Januari 2026, kekal berkuat kuasa bagi Tahun Taksiran (TT) 2026. Click here to download",
@@ -501,9 +509,7 @@
         "HASILIAN RESEARCH SNAPSHOT (HRS) NO. 3/2026",
         "Please be informed that Hasilian Research Snapshot (HRS) No. 3/2026: The Legal And Regulation Framework Of Transfer Pricing In Malaysia can now be downloaded from HASiL Official Portal. Click to download",
         "04 Sep 2026",
-        "Please be informed that Technical Guidelines: Guidelines on Applications for Approval by the Director General of Inland Revenue Under Subsection 44(6) of the Income Tax Act 1967 for Public, Private and Teaching Hospital Welfare Funds can now be downloaded from HASiL Official Portal. Click here to download",
-        "MAKLUMAN PELANTIKAN BAHARU DAN PELANTIKAN SEMULA ANGGOTA LEMBAGA HASIL",
-        "CYBERJAYA, 4 SEPTEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) ingin memaklumkan bahawa mulai 1 September 2026, YBhg. Dato’ Sri Dr. Haji Sabin bin Samitah, Mayor Bandaraya Kota Kinabalu dilantik sebagai Anggota Lembaga HASiL mewakili negeri Sabah, manakala YBrs. Puan Farahana binti Rabidin, Penggubal Undang-Undang Parlimen, Jabatan Peguam Negara dilantik sebagai Anggota Lembaga HASiL…"
+        "Please be informed that Technical Guidelines: Guidelines on Applications for Approval by the Director General of Inland Revenue Under Subsection 44(6) of the Income Tax Act 1967 for Public, Private and Teaching Hospital Welfare Funds can now be downloaded from HASiL Official Portal. Click here to download"
       ]
     }
   ]

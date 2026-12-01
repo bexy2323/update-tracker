@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-transfer-pricing",
   "url": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/",
-  "fetched_at": "2026-12-01T00:45:51.641Z",
+  "fetched_at": "2026-12-01T05:27:50.426Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/",
@@ -52,16 +52,16 @@
           "href": "https://www.hasil.gov.my/wp-content/uploads/DHPS-Penuh_BM.pdf"
         },
         {
-          "label": "Versi Bahasa Malaysia (156.57 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/DHPS-Minimum_BM.pdf"
+          "label": "Versi Bahasa Malaysia (155.47 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/DHPS-Minimum_BM_editd-30112026.pdf"
         },
         {
           "label": "English Version (309.35 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/Full-CTPD_ENG.pdf"
         },
         {
-          "label": "English Version (164.13 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/Minimum-CTPD_ENG.pdf"
+          "label": "English Version (163.07 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Minimum-CTPD_ENG_edited-30112026.pdf"
         },
         {
           "label": "Frequently Asked Questions (FAQs) on Income Tax (Deduction for Expenditure in Relation to Environmental Preservation, Social and Governance) Rules 2025 [P.U.(A) 193/2025] (referred as ESG Rules 2025) relating to expenditures incurred in preparing the Contemporaneous Transfer Pricing Documentation (CTPD) (169.09 KB)",
@@ -159,8 +159,8 @@
         "Explanatory Notes on Minimum Transfer Pricing Documentation Template (565.83 KB)",
         "Checklist of Contemporaneuous Transfer Pricing Documentation (CTPD)",
         "Full CTPD Minimum CTPD",
-        "Versi Bahasa Malaysia (304.09 KB) Versi Bahasa Malaysia (156.57 KB)",
-        "English Version (309.35 KB) English Version (164.13 KB)",
+        "Versi Bahasa Malaysia (304.09 KB) Versi Bahasa Malaysia (155.47 KB)",
+        "English Version (309.35 KB) English Version (163.07 KB)",
         "FAQs",
         "Frequently Asked Questions (FAQs) on Income Tax (Deduction for Expenditure in Relation to Environmental Preservation, Social and Governance) Rules 2025 [P.U.(A) 193/2025] (referred as ESG Rules 2025) relating to expenditures incurred in preparing the",
         "Contemporaneous Transfer Pricing Documentation (CTPD) (169.09 KB)New!",
