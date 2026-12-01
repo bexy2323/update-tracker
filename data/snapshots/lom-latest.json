@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-01T05:27:53.412Z",
+  "fetched_at": "2026-12-01T08:44:53.382Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -42,6 +42,10 @@
         {
           "label": "P.U. (B) 497/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDk3LzIwMjZ8YTAyMjkzNmI4ZTE1YmRlMjM0MDQ1MzU5YjQyMjU1ZGE1Nzc0ZDEzOGJkNDQ1NWRkZDYyY2E5NTkxNGRjYTNhYQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 498/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDk4LzIwMjZ8YjA4NmE4NDMxYmQzZDg3YTUyODhkOTk3YjZlMWIzNGEyYWNmMzI4YWE3MWZmOThhYTM4MTA5OGVmNWRmOTgzOA%3D%3D"
         },
         {
           "label": "P.U. (A) 397/2026 - FIRE SERVICES (AMENDMENT OF SECOND SCHEDULE) ORDER 2026",
@@ -217,6 +221,10 @@
         },
         {
           "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDk4LzIwMjZ8MTFiZmU3NWQ5MDEwNmJiMTI4YTc5MTY1MTA3NWY3NDA2Y2ExYWMwM2ZmZmFlZGE0MzUyM2E3Y2EwNGU0M2NlMw%3D%3D"
+        },
+        {
+          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDk3LzIwMjZ8YTgwMDJjZDczNzFkYTg4N2IxY2VmMDI0OTIyODNjMjU3MDdkNjM0Nzc1NzhhZTI1MjQ5M2I4NDAxOTIzMjU4Yw%3D%3D"
         },
         {
@@ -224,11 +232,7 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDk2LzIwMjZ8Y2VhOWVhMjQ5Zjc5OGY3ZDk2YmExZGE3OTE2MjQzYjY4MjY1ZjVkYTJlODA0N2YyNWQ2ZGY5Zjc1MzEwZmRhMg%3D%3D"
         },
         {
-          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDk1LzIwMjZ8N2RlMTZlYmEyODcwZGUxZWRmMjQ4YWU5OTE0OTQxMWM1MjhjMDU3NmEyMDI2ZWIzNWRlMGZlMDFjNWRmNThlMQ%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 497/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 496/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 495/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
+          "label": "P.U. (B) 498/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 497/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 496/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -248,6 +252,7 @@
         "P.U. (B)",
         "P.U. (B) 496/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 497/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 498/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (A)",
         "P.U. (A) 397/2026 - FIRE SERVICES (AMENDMENT OF SECOND SCHEDULE) ORDER 2026",
         "P.U. (A) 398/2026 - CONSUMER CREDIT (ISLAMIC FINANCING FACILITY AND ISLAMIC PAWNBROKING FEES) REGULATIONS 2026",

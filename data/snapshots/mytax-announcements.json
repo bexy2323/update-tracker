@@ -1,7 +1,7 @@
 {
   "check_id": "mytax-announcements",
   "url": "https://mytax.hasil.gov.my/",
-  "fetched_at": "2026-12-01T05:32:51.140Z",
+  "fetched_at": "2026-12-01T08:50:32.225Z",
   "pages": [
     {
       "url": "https://mytax.hasil.gov.my/",
@@ -51,19 +51,19 @@
         "Panduan Pengguna",
         "e-POS",
         "ENG",
-        "Cerah",
-        "Sila Masukkan Maklumat Anda",
-        "Sila Pilih Jenis Pengenalan",
-        "MyKad/MyPR/MyKAS",
-        "No. Pasport/Dokumen Lain",
-        "Hantar",
-        "Carian TIN",
+        "Light",
+        "Please Enter Your Information",
+        "Please choose ID Type",
+        "MyKad/MyPR/MyKAS No.",
+        "Passport No./Other Document No.",
+        "Submit",
+        "TIN Search",
         "e-Daftar",
         "ByrHASiL",
         "e-TT",
         "Previous",
         "Next",
-        "© 2026 Hak Cipta Terpelihara LHDNM"
+        "© 2026 LHDNM Copyrights"
       ]
     }
   ]
