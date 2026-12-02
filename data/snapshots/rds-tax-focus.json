@@ -1,12 +1,16 @@
 {
   "check_id": "rds-tax-focus",
   "url": "https://www.rdslawpartners.com/publications/categories/tax-focus",
-  "fetched_at": "2026-12-02T05:31:41.024Z",
+  "fetched_at": "2026-12-02T08:49:48.303Z",
   "pages": [
     {
       "url": "https://www.rdslawpartners.com/publications/categories/tax-focus",
       "title": "Tax Focus",
       "items": [
+        {
+          "label": "High Court Allows Taxpayer’s Appeal Against Capital Allowance Clawback",
+          "href": "https://www.rdslawpartners.com/post/high-court-allows-taxpayer-s-appeal-against-capital-allowance-clawback"
+        },
         {
           "label": "Court Of Appeal Rejects Revenue’s Bid To Revive Dissolved Company Over Alleged Understatement Of Income Of Nearly RM 300 Million",
           "href": "https://www.rdslawpartners.com/post/court-of-appeal-rejects-revenue-s-bid-to-revive-dissolved-company-over-alleged-understatement-of-inc"
@@ -38,15 +42,13 @@
         {
           "label": "RDS Legal Insight Vol.23/Q3/2026 - 2",
           "href": "https://www.rdslawpartners.com/post/rds-legal-insight-vol-23-q3-2026-2"
-        },
-        {
-          "label": "Stamp Duty On Employment Documents: What Employers Need To Know In 2026",
-          "href": "https://www.rdslawpartners.com/post/stamp-duty-on-employment-documents-what-employers-need-to-know-in-2026"
         }
       ],
       "lines": [
         "Skip to Main Content",
         "Publications & News",
+        "High Court Allows Taxpayer’s Appeal Against Capital Allowance Clawback",
+        "On 30 November 2026, the High Court allowed the taxpayer’s appeal in Canon Opto (Malaysia) Sdn Bhd v Ketua Pengarah Hasil Dalam Negeri (Civil Appeal No. WA-14-3-02/2023), reversing the decision of the Special Commissioners of Income Tax (SCIT) which had upheld the Revenue’s clawback of capital allowances and the imposition of penalty. The dispute concerned the application of paragraph 71 of Schedule 3 of the Income Tax Act 1967 (ITA) to assets disposed of within two years o",
         "Court Of Appeal Rejects Revenue’s Bid To Revive Dissolved Company Over Alleged Understatement Of Income Of Nearly RM 300 Million",
         "In a significant decision concerning the intersection of tax administration and corporate insolvency law, last Monday, the Court of Appeal in Ketua Pengarah Hasil Dalam Negeri v Suruhanjaya Syarikat Malaysia & Mahabuilders Sdn Bhd & Ors, dismissed an appeal by the Director General of Inland Revenue (DGIR) seeking to revive a dissolved company for the purpose of pursuing additional tax assessments. This decision provides important guidance on the extent to which the DGIR may",
         "Court Of Appeal Allows Tax Deduction For Subordinated Bond Profit And Interest Payments",
@@ -62,9 +64,7 @@
         "SCIT Rules PIDM Expenses Are Tax Deductible For Takaful Operator",
         "The Special Commissioners of Income Tax (SCIT) have recently delivered their decision in EFTB v Ketua Pengarah Hasil Dalam Negeri, concerning the deductibility of Perbadanan Insurans Deposit Malaysia (PIDM) expenses. The decision considers, among others, the interplay between Section 33(1) and Section 60AA of the Income Tax Act 1967 (ITA), as well as the legal effect of the Income Tax (Deduction for Payment of Premium to Malaysia Deposit Insurance Corporation) Rules 2013 (201",
         "RDS Legal Insight Vol.23/Q3/2026 - 2",
-        "RDS Partnership is pleased to publish RDS Legal Insight Q3 of 2026. This quarterly magazine features the following articles by our colleagues 2) When Is a Drink Not a Beverage? High Court Rules on Yakult’s Tariff Classification by S. Saravana Kumar, Amira Azhar & Rita Soong",
-        "Stamp Duty On Employment Documents: What Employers Need To Know In 2026",
-        "Stamp duty on employment contracts has moved from a largely overlooked administrative requirement to an increasingly important compliance issue for Malaysian employers. Recent developments have provided greater clarity on the treatment of employment contracts, including which documents require stamping, the position for contracts executed in different periods, and the treatment of subsequent documents such as promotion, transfer and bonus letters. For businesses with larg"
+        "RDS Partnership is pleased to publish RDS Legal Insight Q3 of 2026. This quarterly magazine features the following articles by our colleagues 2) When Is a Drink Not a Beverage? High Court Rules on Yakult’s Tariff Classification by S. Saravana Kumar, Amira Azhar & Rita Soong"
       ]
     }
   ]

@@ -1,12 +1,16 @@
 {
   "check_id": "hasil-announcements-media",
   "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
-  "fetched_at": "2026-12-02T05:22:39.013Z",
+  "fetched_at": "2026-12-02T08:39:58.189Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
       "title": "Pengumuman & Kenyataan Media",
       "items": [
+        {
+          "label": "Announcement 02 Dec 2026 HASIL NEWS SPECIAL EDITION CELEBRATING 30 YEARS OF HASIL Please be informed that HASiL News Special Edition Celebrating 30 Years of HASiL can now be downloaded from HASiL Official Portal. Click here to download",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMTg%3D"
+        },
         {
           "label": "Media Release 01 Dec 2026 KONVOKESYEN AKADEMI PERCUKAIAN MALAYSIA (APM) KE-8: 699 PEGAWAI HASIL TERIMA PENGIKTIRAFAN PROFESIONAL BANGI, 1 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) terus memperkukuh pembangunan modal insan bagi melahirkan warga kerja yang kompeten, profesional dan berintegriti, selaras dengan keperluan mendepani landskap percukaian yang semakin dinamik serta perke",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIyNw%3D%3D"
@@ -104,7 +108,7 @@
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIxNQ%3D%3D"
         },
         {
-          "label": "Announcement 14 Sep 2026 HASILIAN RESEARCH SNAPSHOT (HRS) NO. 3/2026 Please be informed that Hasilian Research Snapshot (HRS) No. 3/2026: The Legal And Regulation Framework Of Transfer Pricing In Malaysia can now be downloaded from HASiL Official Portal. Click to download",
+          "label": "Announcement 14 Sep 2026 Hasilian Research Snapshot (HRS) No. 3/2026 Please be informed that Hasilian Research Snapshot (HRS) No. 3/2026: The Legal And Regulation Framework Of Transfer Pricing In Malaysia can now be downloaded from HASiL Official Portal. Click to download",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMA%3D%3D"
         },
         {
@@ -443,6 +447,10 @@
         "2024",
         "All",
         "Search",
+        "Announcement",
+        "02 Dec 2026",
+        "HASIL NEWS SPECIAL EDITION CELEBRATING 30 YEARS OF HASIL",
+        "Please be informed that HASiL News Special Edition Celebrating 30 Years of HASiL can now be downloaded from HASiL Official Portal. Click here to download",
         "Media Release",
         "01 Dec 2026",
         "KONVOKESYEN AKADEMI PERCUKAIAN MALAYSIA (APM) KE-8: 699 PEGAWAI HASIL TERIMA PENGIKTIRAFAN PROFESIONAL",
@@ -461,7 +469,6 @@
         "23 Nov 2026",
         "HASIL PERKUKUH KERJASAMA INDUSTRI, PERMUDAH PEMATUHAN CUKAI DAN TINGKAT KEYAKINAN KOMUNITI PERNIAGAAN",
         "CYBERJAYA, 23 NOVEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) terus memperkukuh kecekapan pentadbiran cukai, khususnya urusan bayaran balik lebihan cukai, pelaksanaan e-Invois dan kemudahan pematuhan bagi memastikan persekitaran percukaian negara kekal responsif terhadap keperluan komuniti perniagaan. Click here to download",
-        "Announcement",
         "06 Nov 2026",
         "NOTICE OF TEMPORARY SERVICE DISRUPTION DUE TO SCHEDULED MAINTENANCE",
         "Please be informed that the HASiL Official Portal will experience temporary service disruption due to scheduled maintenance as follows: Start Date/Time : 6 November 2026, Friday / 10.00 p.m End Date/Time : 7 November 2026, Saturday / 12.00 a.m We apologise for any inconvenience caused. Your cooperation and understanding are greatly appreciated. Thank you.",
@@ -510,10 +517,7 @@
         "Please be informed that several HASiL systems will be temporarily unavailable to facilitate system maintenance activities. The system downtime schedule is as follows: HASiL e-Appointment Portal Unavailable from 21 September 2026 (Monday), 10:00 PM Until further notice Tax Evasion Reporting Portal (e-Pelarian Cukai) Unavailable from 21 September 2026 (Monday), 10:00 PM Until further notice Customer…",
         "16 Sep 2026",
         "HASIL PERKASA KESEJAHTERAAN KOMUNITI KAMPUNG BUKIT TERENDAK MELALUI PROGRAM KAMPUNG ANGKAT MADANI",
-        "Lembaga Hasil Dalam Negeri Malaysia (HASiL) terus memperluas manfaat Program Kampung Angkat MADANI (KAM) kepada komuniti Kampung Bukit Terendak, Melaka menerusi penyediaan kemudahan dan inisiatif yang memberi manfaat secara langsung kepada penduduk setempat. Click here to download",
-        "14 Sep 2026",
-        "HASILIAN RESEARCH SNAPSHOT (HRS) NO. 3/2026",
-        "Please be informed that Hasilian Research Snapshot (HRS) No. 3/2026: The Legal And Regulation Framework Of Transfer Pricing In Malaysia can now be downloaded from HASiL Official Portal. Click to download"
+        "Lembaga Hasil Dalam Negeri Malaysia (HASiL) terus memperluas manfaat Program Kampung Angkat MADANI (KAM) kepada komuniti Kampung Bukit Terendak, Melaka menerusi penyediaan kemudahan dan inisiatif yang memberi manfaat secara langsung kepada penduduk setempat. Click here to download"
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "check_id": "ctim-ectim",
   "url": "https://www.ctim.org.my/",
-  "fetched_at": "2026-12-02T05:30:29.012Z",
+  "fetched_at": "2026-12-02T08:48:14.246Z",
   "pages": [
     {
       "url": "https://www.ctim.org.my/",
@@ -300,15 +300,15 @@
           "href": "https://www.ctim.org.my/download?file=%2F14%2Ff0cec9d26637bb3d0829fb300301c9d3.pdf"
         },
         {
+          "label": "e-CTIM TECH-DT 100-2026 - HASiL - Minutes of the DESIRE Dialogue 2026.pdf",
+          "href": "https://www.ctim.org.my/"
+        },
+        {
           "label": "e-CTIM TECH-DT 99-2026 - HASiL Media Release - Stamp Duty Treatment for Purchase Orders and Quotation Documents.pdf",
           "href": "https://www.ctim.org.my/"
         },
         {
           "label": "e-CTIM TECH-DT 98-2026 - Functional Improvements to MyInvois Portal-Application.pdf",
-          "href": "https://www.ctim.org.my/"
-        },
-        {
-          "label": "e-CTIM TECH-IT 47-2026 - Customs (Provisional Anti-Dumping Duties) Order 2026 [P.U. (A) 388-2026].pdf",
           "href": "https://www.ctim.org.my/"
         },
         {
@@ -359,9 +359,10 @@
         "29 November 2026",
         "eCTIM",
         "e-CTIM",
+        "e-CTIM TECH-DT 100-2026 - HASiL - Minutes of the DESIRE Dialogue 2026.pdf",
+        "02 December 2026",
         "e-CTIM TECH-DT 99-2026 - HASiL Media Release - Stamp Duty Treatment for Purchase Orders and Quotation Documents.pdf",
         "e-CTIM TECH-DT 98-2026 - Functional Improvements to MyInvois Portal-Application.pdf",
-        "e-CTIM TECH-IT 47-2026 - Customs (Provisional Anti-Dumping Duties) Order 2026 [P.U. (A) 388-2026].pdf",
         "CONTACT US LOCATION MAPS PRIVACY POLICY TERMS & CONDITIONS",
         "© 2021 Chartered Tax Institute Of Malaysia. All Rights Reserved."
       ]
