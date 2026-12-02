@@ -1,39 +1,47 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-01T08:44:53.382Z",
+  "fetched_at": "2026-12-02T01:28:18.938Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
       "title": "Malaysia Federal Legislation",
       "items": [
         {
-          "label": "Today 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov",
+          "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-1"
         },
         {
-          "label": "Today 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov",
+          "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-2"
         },
         {
-          "label": "Today 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov",
+          "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-3"
         },
         {
-          "label": "Today 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov",
+          "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-4"
         },
         {
-          "label": "Today 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov",
+          "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-5"
         },
         {
-          "label": "Today 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov",
+          "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-6"
         },
         {
-          "label": "Today 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov 25 Nov",
+          "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "P.U. (A) 401/2026 - FEDERAL ROADS (WEST MALAYSIA) (AMENDMENT) (NO. 6) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDAxLzIwMjZ8ZjFhZDBlNDYzODA5NTFkYjY0MDBhYzNiZWI3Y2JiNWQyM2Q5YjQ4N2FiYjhlMDY4MzlkZWQyNDJlMjc4YjlkNg%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 402/2026 - LOCAL SPEED LIMIT (FEDERAL ROADS) (WEST MALAYSIA) (AMENDMENT) (NO. 3) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDAyLzIwMjZ8YjlmMGUyMGM0NzdlYjZlOTA5MTBmYjZmNTIyZmM3YmFiYmJlYTU0ZDBhNmNlYWYxMmIxYzQzOGE0OTM0Y2YyNg%3D%3D"
         },
         {
           "label": "P.U. (B) 496/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -204,19 +212,19 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
+          "label": "LOCAL SPEED LIMIT (FEDERAL ROADS) (WEST MALAYSIA) (AMENDMENT) (NO. 3) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDAyLzIwMjZ8Mjc2YWM3NWU0ZjIwY2E0ODNhYmUzY2JhMjVkYmE4ZWJkMDY0OTE5ODMwMWY4YTk5ZGVmZTkwYjdjN2VjMTA2Mg%3D%3D"
+        },
+        {
+          "label": "FEDERAL ROADS (WEST MALAYSIA) (AMENDMENT) (NO. 6) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDAxLzIwMjZ8NTBjYWNmOWU5MWY2NDgxMWU2MDkyYzk5MTlmMjdjYmVlNDdiZGM0MjRiMDM5Njg1ZWViNzUwNjQ2ZmI4MmI3Yg%3D%3D"
+        },
+        {
           "label": "NATIONAL ARCHIVES (FEES) (AMENDMENT) REGULATIONS 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDAwLzIwMjZ8ODZlNzlhZWFhMjU4OTlmZDAzYzIyMzdiOTFiMTExMjc5NzgxOTJjODhlM2VhYjQxOTgzM2IyM2FmMTI0MTY3NQ%3D%3D"
         },
         {
-          "label": "NATIONAL SKILLS DEVELOPMENT (WAIVER OF FEE TO CITIZEN TRAINEE AT MONTFORT BOYS TOWN, SHAH ALAM, SELANGOR) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgMzk5LzIwMjZ8MjUyZWRhYTg4M2Q1ZjdjOGEwNDI3Nzg5YjliZjg0MDE2ODFkZTU5M2YxNGM3NDQyYmE5OGE2YTFkZTRmMGFlMA%3D%3D"
-        },
-        {
-          "label": "CONSUMER CREDIT (ISLAMIC FINANCING FACILITY AND ISLAMIC PAWNBROKING FEES) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgMzk4LzIwMjZ8ZmMyYmJjNWVkMDc3Mjc5MDhjNmM4NzliMDczOTBmOTM0NGVjZmRkMzBlMmY4NGZjZmZkMmI4YTg4ZGNkY2U4OA%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 400/2026 - NATIONAL ARCHIVES (FEES) (AMENDMENT) REGULATIONS 2026 P.U. (A) 399/2026 - NATIONAL SKILLS DEVELOPMENT (WAIVER OF FEE TO CITIZEN TRAINEE AT MONTFORT BOYS TOWN, SHAH ALAM, SELANGOR) REGULATIONS 2026 P.U. (A) 398/2026 - CONSUMER CREDIT (ISLAMIC FINANCING FACILITY AND ISLAMIC PAWNBROKING FEES) REGULATIONS 2026 See All...",
+          "label": "P.U. (A) 402/2026 - LOCAL SPEED LIMIT (FEDERAL ROADS) (WEST MALAYSIA) (AMENDMENT) (NO. 3) ORDER 2026 P.U. (A) 401/2026 - FEDERAL ROADS (WEST MALAYSIA) (AMENDMENT) (NO. 6) ORDER 2026 P.U. (A) 400/2026 - NATIONAL ARCHIVES (FEES) (AMENDMENT) REGULATIONS 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
@@ -243,17 +251,20 @@
       "lines": [
         "What's New",
         "Today",
+        "01 Dec",
         "30 Nov",
         "29 Nov",
         "28 Nov",
         "27 Nov",
         "26 Nov",
-        "25 Nov",
+        "There is no record to display",
+        "P.U. (A)",
+        "P.U. (A) 401/2026 - FEDERAL ROADS (WEST MALAYSIA) (AMENDMENT) (NO. 6) ORDER 2026",
+        "P.U. (A) 402/2026 - LOCAL SPEED LIMIT (FEDERAL ROADS) (WEST MALAYSIA) (AMENDMENT) (NO. 3) ORDER 2026",
         "P.U. (B)",
         "P.U. (B) 496/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 497/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 498/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
-        "P.U. (A)",
         "P.U. (A) 397/2026 - FIRE SERVICES (AMENDMENT OF SECOND SCHEDULE) ORDER 2026",
         "P.U. (A) 398/2026 - CONSUMER CREDIT (ISLAMIC FINANCING FACILITY AND ISLAMIC PAWNBROKING FEES) REGULATIONS 2026",
         "P.U. (A) 399/2026 - NATIONAL SKILLS DEVELOPMENT (WAIVER OF FEE TO CITIZEN TRAINEE AT MONTFORT BOYS TOWN, SHAH ALAM, SELANGOR) REGULATIONS 2026",
@@ -270,7 +281,6 @@
         "P.U. (B) 493/2026 - PRESCRIPTION UNDER SECTION 6",
         "P.U. (B) 494/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 495/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
-        "There is no record to display",
         "Principal Act",
         "888 - SOCIAL WORK PROFESSION ACT 2026",
         "Amendment Act",

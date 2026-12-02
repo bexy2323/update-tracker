@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-legislation",
   "url": "https://www.hasil.gov.my/en/perundangan/akta/",
-  "fetched_at": "2026-12-01T08:44:46.307Z",
+  "fetched_at": "2026-12-02T01:28:12.019Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/perundangan/akta/",
@@ -5564,6 +5564,14 @@
           "href": "https://www.hasil.gov.my/en/perundangan/bajet/"
         },
         {
+          "label": "Kompilasi Soalan Jawapan SPK 2026 Bagi Siri 2 21 Oktober 2026 (Topik 2 – Perkembangan Semasa Dan Program Pengakuan Sukarela (PKPS) e-INVOIS) (3.94 MB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/KOMPILASI-SOALAN-JAWAPAN-SPK-2026-BAGI-SIRI-2-21-OKTOBER-2026-TOPIK-2-PERKEMBANGAN-SEMASA-DAN-PROGRAM-PENGAKUAN-SUKARELA-PKPS-e-INVOIS.pdf"
+        },
+        {
+          "label": "Kompilasi Soalan Jawapan SPK 2026 Bagi Siri 1 14 Oktober 2026 (Topik 2 – Perkembangan Semasa Dan Program Pengakuan Sukarela (PKPS) e-INVOIS) (401.14 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/KOMPILASI-SOALAN-JAWAPAN-SPK-2026-BAGI-SIRI-1-14-OKTOBER-2026-TOPIK-2-PERKEMBANGAN-SEMASA-DAN-PROGRAM-PENGAKUAN-SUKARELA-PKPS-e-INVOIS.pdf"
+        },
+        {
           "label": "Compilation Questions & Answers Transfer Pricing & Tax Corporate Governance Seminar 2026 (22 July 2026) – Topic 4: Evaluating E-Invoice Effectiveness: A Post Implementation Audit Perspective (327.63 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/Compilation-Questions-And-Answers_Transfer-Pricing-Tax-Corporate-Governance-Seminar-2026-22-July-2026-Topic-4-Evaluating-E-Invoice-Effectiveness_A-Post-Implementation-Audit-Perspective.pdf"
         },
@@ -6227,6 +6235,8 @@
         "Budget information is listed by year, please click on the link provided to obtain the desired information.",
         "Expand All",
         "2026",
+        "Kompilasi Soalan Jawapan SPK 2026 Bagi Siri 2 21 Oktober 2026 (Topik 2 – Perkembangan Semasa Dan Program Pengakuan Sukarela (PKPS) e-INVOIS) (3.94 MB)",
+        "Kompilasi Soalan Jawapan SPK 2026 Bagi Siri 1 14 Oktober 2026 (Topik 2 – Perkembangan Semasa Dan Program Pengakuan Sukarela (PKPS) e-INVOIS) (401.14 KB)",
         "Compilation Questions & Answers Transfer Pricing & Tax Corporate Governance Seminar 2026 (22 July 2026) – Topic 4: Evaluating E-Invoice Effectiveness: A Post Implementation Audit Perspective (327.63 KB)",
         "Compilation Questions & Answers Transfer Pricing & Tax Corporate Governance Seminar 2026 (22 July 2026) – Topic 2: Managing Transfer Pricing Audit Risks (326.55 KB)",
         "Compilation Questions & Answers Transfer Pricing & Tax Corporate Governance Seminar 2026 (22 July 2026) – Topic 1: Demystifying The Arm’s Length Principle Requirements (510.78 KB)",
