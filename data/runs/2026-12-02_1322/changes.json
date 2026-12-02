@@ -1,0 +1,300 @@
+{
+  "run_id": "2026-12-02_1322",
+  "started_at": "2026-12-02T05:22:27.991Z",
+  "timezone": "Asia/Kuala_Lumpur",
+  "changed": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-e-invoice",
+      "section": "Pautan Popular > E-Invois",
+      "url": "https://www.hasil.gov.my/en/e-invois/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "e-Invois Menjadikan Proses Pelaporan Cukai Lebih Mudah",
+          "href": "https://guangming.com.my/%e7%ba%b3%e7%a8%8e%e4%ba%ba%e5%bf%85%e7%9c%8b%ef%bc%81%e7%94%b5%e5%ad%90%e5%8f%91%e7%a5%a8%e5%a6%82%e4%bd%95%e8%ae%a9%e6%8a%a5%e7%a8%8e%e6%9b%b4%e4%be%bf%e6%8d%b7%ef%bc%9f?fbclid=IwZnRzaAV15vxleHRuA2FlbQIxMQBwZG9mBWZkaWQWUTAgTK-EELT5CdWfFymB7Fyz3s_kF3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_Xn5-WgfyyrhCUuzDLmhVWLpV51StAFy-3YCmCaNX70zMSuyVB7-JO-3sKRQ_aem_UnEhwnX9mCpn_9LXa7NvTQ"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "e-Invoices Make Tax Filing More Convenient",
+          "href": "https://www.sinchew.com.my/?p=8115433"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "2.23 Bilion e-Invois Dijana, Libat Lebih 270,000 Pembayar Cukai",
+          "href": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/2-23-bilion-e-invois-dijana-libat-lebih-270000-pembayar-cukai/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "e-Invoice: About 6,000 taxpayers fix records under penalty-free PKPS programme",
+          "href": "https://www.malaymail.com/news/malaysia/2026/11/06/e-invoice-about-6000-taxpayers-fix-records-under-penalty-free-pkps-programme/242167"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "2.14 Bilion e-Invois Dikemukakan Setakat 2 Nov, Bukan Untuk Kenakan Cukai Baharu",
+          "href": "https://www.bernamabiz.com/news-bm.php?id=2629362"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 31/2026 Webinar e-Invois Anjuran HASiL WP Putrajaya (Cheras) Bil. 31/2026 16 Disember 2026 (Rabu) 9:30 am – 12:30 pm Ms. Teams Tarikh tutup: 14 Disember 2026",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-wp-putrajaya-cheras-bil-31-2026/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 30/2026 Webinar e-Invois Anjuran HASiL WP Putrajaya (Cheras) Bil. 30/2026 15 Disember 2026 (Selasa) 9:30 am - 12:30 pm MS. Teams Tarikh tutup: 13 Disember 2026",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-wp-putrajaya-cheras-bil-30-2026/"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "Government to require foreign online commerce platforms to adopt e-Invoice",
+          "href": "https://theedgemalaysia.com/node/823662"
+        }
+      ],
+      "text_changes": [
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/portal-myinvois/",
+          "added_lines": [
+            "Langkau ke kandungan"
+          ],
+          "removed_lines": [
+            "Skip to content"
+          ]
+        }
+      ],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-myinvois-epos",
+      "section": "Pautan Popular > MyInvois e-POS",
+      "url": "https://www.hasil.gov.my/en/myinvoisepos/mengenai-myinvois-e-pos/",
+      "new_items": [],
+      "removed_items": [],
+      "text_changes": [
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/",
+          "added_lines": [
+            "Langkau ke kandungan"
+          ],
+          "removed_lines": [
+            "Skip to content"
+          ]
+        }
+      ],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "Ministry of Finance",
+      "check_id": "mof-news",
+      "section": "News (tax-relevant only)",
+      "url": "https://www.mof.gov.my/portal/en/news",
+      "new_items": [
+        {
+          "page": "https://www.mof.gov.my/portal/en/news",
+          "label": "Early Implementation Of Some 2027 Budget Initiatives Already Underway – PM Anwar Press Citations 30 November 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/early-implementation-of-some-2027-budget-initiatives-already-underway-pm-anwar"
+        },
+        {
+          "page": "https://www.mof.gov.my/portal/en/news",
+          "label": "Early Implementation Of Some 2027 Budget Initiatives Already Underway – PM Anwar",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/early-implementation-of-some-2027-budget-initiatives-already-underway-pm-anwar"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.mof.gov.my/portal/en/news",
+          "label": "Budget 2027 Approval Marks Key Step In Improving People’s Lives - Anwar Press Citations 26 November 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/budget-2027-approval-marks-key-step-in-improving-peoples-lives-anwar"
+        },
+        {
+          "page": "https://www.mof.gov.my/portal/en/news",
+          "label": "Budget 2027 Approval Marks Key Step In Improving People’s Lives - Anwar",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/budget-2027-approval-marks-key-step-in-improving-peoples-lives-anwar"
+        },
+        {
+          "page": "https://www.mof.gov.my/portal/en/news",
+          "label": "Dewan Rakyat Passes Budget 2027 Press Citations 26 November 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/dewan-rakyat-passes-budget-2027"
+        },
+        {
+          "page": "https://www.mof.gov.my/portal/en/news",
+          "label": "Dewan Rakyat Passes Budget 2027",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/dewan-rakyat-passes-budget-2027"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": [],
+      "not_relevant_count": 5
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-ectim",
+      "section": "eCTIM (titles listed on the public home page; full text needs member sign-in)",
+      "url": "https://www.ctim.org.my/",
+      "new_items": [
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "HASiL Media Release - Permohonan Bayaran Balik Duti Setem Bagi PO (01122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2Fa9a83c8ad86236b4d88852207762ee9b.pdf"
+        },
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "HASiL Media Release - Konsesi Penalti CP500 (30112026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2F024699c8fc48b6f045595879118f9a53.pdf"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "Guide to Sales Tax Exemption under Items 5, 6, and 7, Schedule B of the Sales Tax (Persons Exempted from Payment of Tax) Order 2018 (20112026)",
+          "href": "https://www.ctim.org.my/download?file=%2F519%2Fbe27ca4949ea972f2ae0654f13ff10d2.pdf"
+        },
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "HASiL - Info on e-Invoice - Functional Improvements to MyInvois Portal/Application (19112026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2F9e9a1a1d0a9243f3e3a455fe0d5d9451.pdf"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    }
+  ],
+  "unchanged": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-announcements-media",
+      "section": "Home > Kenyataan Media & Pengumuman (Media Statements & Announcements)",
+      "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-return-form-filing-programme",
+      "section": "Forms > Return Form Filing Programme",
+      "url": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-download-forms",
+      "section": "Forms > Download Forms (years listed per form category)",
+      "url": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-individu/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-legislation",
+      "section": "Legislation (everything)",
+      "url": "https://www.hasil.gov.my/en/perundangan/akta/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-transfer-pricing",
+      "section": "Transfer Pricing",
+      "url": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/"
+    },
+    {
+      "source": "Laws of Malaysia (AGC)",
+      "check_id": "lom-latest",
+      "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+      "url": "https://lom.agc.gov.my/index.php"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-latest-announcements",
+      "section": "Pengumuman Terkini (Latest Announcements)",
+      "url": "https://mysst.customs.gov.my/"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-announcements",
+      "section": "All announcements",
+      "url": "https://mysst.customs.gov.my/announcements/"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-pengumuman",
+      "section": "Pengumuman (Announcements)",
+      "url": "https://customs.gov.my/ms/arkib/pengumuman"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-berita-media",
+      "section": "Berita dan Media (News and Media)",
+      "url": "https://customs.gov.my/ms/arkib/liputan-media"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-prosedur",
+      "section": "Prosedur (left bar, Ketetapan Umum to Pekeliling Kewangan)",
+      "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-dt",
+      "section": "Technical News > Direct Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-it",
+      "section": "Technical News > Indirect Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-indirect-taxation-tc-it/"
+    },
+    {
+      "source": "MySToDS (Service Tax on Digital Services)",
+      "check_id": "mystods-bulletin",
+      "section": "Bulletin Board",
+      "url": "https://mystods.customs.gov.my/"
+    },
+    {
+      "source": "Rosli Dahlan Saravana Partnership (RDS) - Tax Focus",
+      "check_id": "rds-tax-focus",
+      "section": "Tax Focus publications (for the monthly update class)",
+      "url": "https://www.rdslawpartners.com/publications/categories/tax-focus"
+    },
+    {
+      "source": "MDEC - National e-Invoicing",
+      "check_id": "mdec-einvoicing",
+      "section": "New Updates (Peppol-Ready Solution)",
+      "url": "https://mdec.my/national-einvoicing"
+    },
+    {
+      "source": "MyTax portal (HASiL)",
+      "check_id": "mytax-announcements",
+      "section": "Announcement (bottom left of the site)",
+      "url": "https://mytax.hasil.gov.my/"
+    },
+    {
+      "source": "MIDA - Announcements & Media Releases",
+      "check_id": "mida-announcements",
+      "section": "Announcements & media releases (tax-relevant only)",
+      "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/"
+    }
+  ],
+  "baselined": [],
+  "needs_login": [],
+  "manual_check": [
+    {
+      "source": "HRD Corp - Circulars",
+      "check_id": "hrdcorp-circulars",
+      "section": "Circulars",
+      "url": "https://hrdcorp.gov.my/circulars",
+      "reason": ""
+    }
+  ],
+  "errors": [
+    {
+      "source": "Parliament of Malaysia - Dewan Rakyat bills",
+      "check_id": "parlimen-bills",
+      "section": "Bills (Income Tax Act and Finance Bills only)",
+      "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+      "error": "HTTP 502"
+    }
+  ],
+  "partial": [],
+  "finished_at": "2026-12-02T05:32:14.679Z"
+}

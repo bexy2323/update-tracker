@@ -1,7 +1,7 @@
 {
   "check_id": "mof-news",
   "url": "https://www.mof.gov.my/portal/en/news",
-  "fetched_at": "2026-12-02T01:28:43.014Z",
+  "fetched_at": "2026-12-02T05:28:54.017Z",
   "pages": [
     {
       "url": "https://www.mof.gov.my/portal/en/news",
@@ -24,6 +24,34 @@
           "href": "https://www.mof.gov.my/portal/en/site-map"
         },
         {
+          "label": "MADANI Govt Strengthens Economy While Addressing Cost-Of-Living Pressures – PM Anwar Press Citations 30 November 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/madani-govt-strengthens-economy-while-addressing-cost-of-living-pressures-pm-anwar"
+        },
+        {
+          "label": "MADANI Govt Strengthens Economy While Addressing Cost-Of-Living Pressures – PM Anwar",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/madani-govt-strengthens-economy-while-addressing-cost-of-living-pressures-pm-anwar"
+        },
+        {
+          "label": "MADANI Govt’s Fiscal Reforms Have Successfully Controlled Debt Accumulation Press Citations 30 November 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/madani-govts-fiscal-reforms-have-successfully-controlled-debt-accumulation"
+        },
+        {
+          "label": "MADANI Govt’s Fiscal Reforms Have Successfully Controlled Debt Accumulation",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/madani-govts-fiscal-reforms-have-successfully-controlled-debt-accumulation"
+        },
+        {
+          "label": "Early Implementation Of Some 2027 Budget Initiatives Already Underway – PM Anwar Press Citations 30 November 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/early-implementation-of-some-2027-budget-initiatives-already-underway-pm-anwar"
+        },
+        {
+          "label": "Early Implementation Of Some 2027 Budget Initiatives Already Underway – PM Anwar",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/early-implementation-of-some-2027-budget-initiatives-already-underway-pm-anwar"
+        },
+        {
+          "label": "Graduan Brand Awards 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/speech/graduan-brand-awards-2026"
+        },
+        {
           "label": "National Annual Corporate Report Awards (Nacra) 2026 Awards Presentation Ceremony",
           "href": "https://www.mof.gov.my/portal/en/news/speech/national-annual-corporate-report-awards-nacra-2026-awards-presentation-ceremony"
         },
@@ -34,38 +62,6 @@
         {
           "label": "ASEAN+3 Finance & Central Bank Deputies’ Meeting",
           "href": "https://www.mof.gov.my/portal/en/news/photos/asean-3-finance-central-bank-deputies-meeting"
-        },
-        {
-          "label": "Govt Urges PLCs To Adopt RM3,400 Living Wage Benchmark — Amir Hamzah Press Citations 26 November 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/govt-urges-plcs-to-adopt-rm3-400-living-wage-benchmark-amir-hamzah"
-        },
-        {
-          "label": "Govt Urges PLCs To Adopt RM3,400 Living Wage Benchmark — Amir Hamzah",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/govt-urges-plcs-to-adopt-rm3-400-living-wage-benchmark-amir-hamzah"
-        },
-        {
-          "label": "Budget 2027 Approval Marks Key Step In Improving People’s Lives - Anwar Press Citations 26 November 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/budget-2027-approval-marks-key-step-in-improving-peoples-lives-anwar"
-        },
-        {
-          "label": "Budget 2027 Approval Marks Key Step In Improving People’s Lives - Anwar",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/budget-2027-approval-marks-key-step-in-improving-peoples-lives-anwar"
-        },
-        {
-          "label": "Dewan Rakyat Passes Budget 2027 Press Citations 26 November 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/dewan-rakyat-passes-budget-2027"
-        },
-        {
-          "label": "Dewan Rakyat Passes Budget 2027",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/dewan-rakyat-passes-budget-2027"
-        },
-        {
-          "label": "Fuel Prices Drop 25 Sen For Nov 26-Dec 2 Period Press Citations 25 November 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/fuel-prices-drop-25-sen-for-nov-26-dec-2-period"
-        },
-        {
-          "label": "Fuel Prices Drop 25 Sen For Nov 26-Dec 2 Period",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/fuel-prices-drop-25-sen-for-nov-26-dec-2-period"
         },
         {
           "label": "Press Release",
@@ -178,17 +174,18 @@
         "fas fa-sitemap",
         "Site Map",
         "NEWS & MEDIA",
-        "National Annual Corporate Report Awards (Nacra) 2026 Awards Presentation Ceremony",
+        "MADANI Govt Strengthens Economy While Addressing Cost-Of-Living Pressures – PM Anwar",
+        "Press Citations",
+        "30 November 2026",
+        "MADANI Govt’s Fiscal Reforms Have Successfully Controlled Debt Accumulation",
+        "Early Implementation Of Some 2027 Budget Initiatives Already Underway – PM Anwar",
+        "Graduan Brand Awards 2026",
         "Speech",
+        "27 November 2026",
+        "National Annual Corporate Report Awards (Nacra) 2026 Awards Presentation Ceremony",
         "26 November 2026",
         "ASEAN+3 Finance & Central Bank Deputies’ Meeting",
         "Photos",
-        "Govt Urges PLCs To Adopt RM3,400 Living Wage Benchmark — Amir Hamzah",
-        "Press Citations",
-        "Budget 2027 Approval Marks Key Step In Improving People’s Lives - Anwar",
-        "Dewan Rakyat Passes Budget 2027",
-        "Fuel Prices Drop 25 Sen For Nov 26-Dec 2 Period",
-        "25 November 2026",
         "Press Release",
         "Videos",
         "ASEAN 2025",

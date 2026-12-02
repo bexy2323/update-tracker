@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-12-02T01:23:42.485Z",
+  "fetched_at": "2026-12-02T05:23:54.557Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -1009,8 +1009,24 @@
           "href": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/"
         },
         {
-          "label": "Government to require foreign online commerce platforms to adopt e-Invoice",
-          "href": "https://theedgemalaysia.com/node/823662"
+          "label": "e-Invois Menjadikan Proses Pelaporan Cukai Lebih Mudah",
+          "href": "https://guangming.com.my/%e7%ba%b3%e7%a8%8e%e4%ba%ba%e5%bf%85%e7%9c%8b%ef%bc%81%e7%94%b5%e5%ad%90%e5%8f%91%e7%a5%a8%e5%a6%82%e4%bd%95%e8%ae%a9%e6%8a%a5%e7%a8%8e%e6%9b%b4%e4%be%bf%e6%8d%b7%ef%bc%9f?fbclid=IwZnRzaAV15vxleHRuA2FlbQIxMQBwZG9mBWZkaWQWUTAgTK-EELT5CdWfFymB7Fyz3s_kF3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_Xn5-WgfyyrhCUuzDLmhVWLpV51StAFy-3YCmCaNX70zMSuyVB7-JO-3sKRQ_aem_UnEhwnX9mCpn_9LXa7NvTQ"
+        },
+        {
+          "label": "e-Invoices Make Tax Filing More Convenient",
+          "href": "https://www.sinchew.com.my/?p=8115433"
+        },
+        {
+          "label": "2.23 Bilion e-Invois Dijana, Libat Lebih 270,000 Pembayar Cukai",
+          "href": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/2-23-bilion-e-invois-dijana-libat-lebih-270000-pembayar-cukai/"
+        },
+        {
+          "label": "e-Invoice: About 6,000 taxpayers fix records under penalty-free PKPS programme",
+          "href": "https://www.malaymail.com/news/malaysia/2026/11/06/e-invoice-about-6000-taxpayers-fix-records-under-penalty-free-pkps-programme/242167"
+        },
+        {
+          "label": "2.14 Bilion e-Invois Dikemukakan Setakat 2 Nov, Bukan Untuk Kenakan Cukai Baharu",
+          "href": "https://www.bernamabiz.com/news-bm.php?id=2629362"
         },
         {
           "label": "E-Invois Ekosistem Percukaian Moden, Cekap, Telus Dan Mesra Pengguna",
@@ -1736,8 +1752,16 @@
         "Expand All",
         "Year 2026",
         "List of News Article / Publication 2026",
-        "28 October 2026 – The Edge",
-        "Government to require foreign online commerce platforms to adopt e-Invoice",
+        "27 November 2026 – Guang Ming",
+        "e-Invois Menjadikan Proses Pelaporan Cukai Lebih Mudah",
+        "27 November 2026 – Sin Chew",
+        "e-Invoices Make Tax Filing More Convenient",
+        "26 November 2026 – Berita RTM",
+        "2.23 Bilion e-Invois Dijana, Libat Lebih 270,000 Pembayar Cukai",
+        "6 November 2026 – Malay Mail",
+        "e-Invoice: About 6,000 taxpayers fix records under penalty-free PKPS programme",
+        "3 November 2026 – Bernama Biz",
+        "2.14 Bilion e-Invois Dikemukakan Setakat 2 Nov, Bukan Untuk Kenakan Cukai Baharu",
         "24 October 2026 – MyNewsHub",
         "E-Invois Ekosistem Percukaian Moden, Cekap, Telus Dan Mesra Pengguna",
         "21 October 2026 – Berita Harian",
@@ -2363,12 +2387,20 @@
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-sarawak-bil-25-2026/"
         },
         {
+          "label": "Bil. 31/2026 Webinar e-Invois Anjuran HASiL WP Putrajaya (Cheras) Bil. 31/2026 16 Disember 2026 (Rabu) 9:30 am – 12:30 pm Ms. Teams Tarikh tutup: 14 Disember 2026",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-wp-putrajaya-cheras-bil-31-2026/"
+        },
+        {
           "label": "Bil. 26/2026 Taklimat e-Invois @ CIK Bil. 26/2026 16 Disember 2026 (Rabu) 9:30 am – 12:30 pm Bilik Cendana, Tingkat 11, Blok 8, CIK, Kompleks Bangunan Kerajaan Jalan TAH, KL Tarikh tutup: 11 Disember 2026",
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-cik-bil-26-2026/"
         },
         {
           "label": "Bil. 62/2026 Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 62/2026 16 Disember 2026 (Rabu) 9:30 am – 1:00 pm Bilik Mesyuarat, Tingkat 2, Wisma HASiL Bukit Mertajam, Pulau Pinang Tarikh tutup: 14 Disember 2026",
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-pulau-pinang-bukit-mertajam-bil-62-2026/"
+        },
+        {
+          "label": "Bil. 30/2026 Webinar e-Invois Anjuran HASiL WP Putrajaya (Cheras) Bil. 30/2026 15 Disember 2026 (Selasa) 9:30 am - 12:30 pm MS. Teams Tarikh tutup: 13 Disember 2026",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-wp-putrajaya-cheras-bil-30-2026/"
         },
         {
           "label": "Bil. 25/2026 Taklimat e-Invois @ CIK Bil. 25/2026 15 Disember 2026 (Selasa) 9:30 am - 12:30 pm Bilik Cendana, Tingkat 11, Blok 8, CIK, Kompleks Bangunan Kerajaan Jalan TAH, KL Tarikh tutup: 10 Disember 2026",
@@ -3894,20 +3926,26 @@
         "Webinar e-Invois Anjuran HASiL Sarawak Bil. 25/2026",
         "9:00 am – 11:30 am",
         "Tarikh tutup: 15 Disember 2026",
-        "Bil. 26/2026",
-        "Taklimat e-Invois @ CIK Bil. 26/2026",
+        "Bil. 31/2026",
+        "Webinar e-Invois Anjuran HASiL WP Putrajaya (Cheras) Bil. 31/2026",
         "16 Disember 2026 (Rabu)",
         "9:30 am – 12:30 pm",
+        "Tarikh tutup: 14 Disember 2026",
+        "Bil. 26/2026",
+        "Taklimat e-Invois @ CIK Bil. 26/2026",
         "Bilik Cendana, Tingkat 11, Blok 8, CIK, Kompleks Bangunan Kerajaan Jalan TAH, KL",
         "Tarikh tutup: 11 Disember 2026",
         "Bil. 62/2026",
         "Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 62/2026",
         "9:30 am – 1:00 pm",
         "Bilik Mesyuarat, Tingkat 2, Wisma HASiL Bukit Mertajam, Pulau Pinang",
-        "Tarikh tutup: 14 Disember 2026",
-        "Taklimat e-Invois @ CIK Bil. 25/2026",
+        "Bil. 30/2026",
+        "Webinar e-Invois Anjuran HASiL WP Putrajaya (Cheras) Bil. 30/2026",
         "15 Disember 2026 (Selasa)",
         "9:30 am - 12:30 pm",
+        "MS. Teams",
+        "Tarikh tutup: 13 Disember 2026",
+        "Taklimat e-Invois @ CIK Bil. 25/2026",
         "Tarikh tutup: 10 Disember 2026",
         "Bil. 39/2026",
         "Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 39/2026",
@@ -3962,7 +4000,6 @@
         "Bil. 46/2026",
         "Webinar e-Invois Anjuran HASiL Sarawak Bil. 22/2026",
         "25 November 2026 (Rabu)",
-        "MS. Teams",
         "Tarikh tutup: 22 November 2026",
         "Taklimat e-Invois @ Sabah (Lahad Datu) Bil. 46/2026",
         "8:30 am – 11:30 am",
@@ -4068,7 +4105,6 @@
         "Tarikh tutup: 2 November 2026",
         "Webinar e-Invois @ HASiL Kelantan Bil. 20/2026",
         "4 November 2026 (Rabu)",
-        "Bil. 31/2026",
         "Taklimat e-Invois @ CPCB Bil. 31/2026",
         "2 November 2026 (Isnin)",
         "Tarikh tutup: 29 Oktober 2026",
@@ -4151,7 +4187,6 @@
         "Taklimat e-Invois @ CIK Bil. 21/2026",
         "19 Oktober 2026 (Isnin)",
         "Tarikh tutup: 14 Oktober 2026",
-        "Bil. 30/2026",
         "Taklimat e-Invois @ CPCB Bil. 30/2026",
         "Tarikh tutup: 13 Oktober 2026",
         "Taklimat e-Invois @ Johor (Kluang) Bil. 53/2026",
@@ -4763,7 +4798,7 @@
         }
       ],
       "lines": [
-        "Skip to content",
+        "Langkau ke kandungan",
         "e-Invois",
         "Mengenai Portal MyInvois",
         "Portal MyInvois",

@@ -1,7 +1,7 @@
 {
   "check_id": "ctim-ectim",
   "url": "https://www.ctim.org.my/",
-  "fetched_at": "2026-12-02T01:30:19.545Z",
+  "fetched_at": "2026-12-02T05:30:29.012Z",
   "pages": [
     {
       "url": "https://www.ctim.org.my/",
@@ -288,16 +288,16 @@
           "href": "https://www.ctim.org.my/membership-application/"
         },
         {
+          "label": "HASiL Media Release - Permohonan Bayaran Balik Duti Setem Bagi PO (01122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2Fa9a83c8ad86236b4d88852207762ee9b.pdf"
+        },
+        {
+          "label": "HASiL Media Release - Konsesi Penalti CP500 (30112026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2F024699c8fc48b6f045595879118f9a53.pdf"
+        },
+        {
           "label": "HASiL Media Release - Layanan Duti Setem bagi Purchase Order dan Sebut Harga (29112026)",
           "href": "https://www.ctim.org.my/download?file=%2F14%2Ff0cec9d26637bb3d0829fb300301c9d3.pdf"
-        },
-        {
-          "label": "Guide to Sales Tax Exemption under Items 5, 6, and 7, Schedule B of the Sales Tax (Persons Exempted from Payment of Tax) Order 2018 (20112026)",
-          "href": "https://www.ctim.org.my/download?file=%2F519%2Fbe27ca4949ea972f2ae0654f13ff10d2.pdf"
-        },
-        {
-          "label": "HASiL - Info on e-Invoice - Functional Improvements to MyInvois Portal/Application (19112026)",
-          "href": "https://www.ctim.org.my/download?file=%2F14%2F9e9a1a1d0a9243f3e3a455fe0d5d9451.pdf"
         },
         {
           "label": "e-CTIM TECH-DT 99-2026 - HASiL Media Release - Stamp Duty Treatment for Purchase Orders and Quotation Documents.pdf",
@@ -351,17 +351,15 @@
         "APPLY",
         "TECHNICAL NEWS",
         "Technical Developments - Direct Taxation",
+        "HASiL Media Release - Permohonan Bayaran Balik Duti Setem Bagi PO (01122026)",
+        "01 December 2026",
+        "HASiL Media Release - Konsesi Penalti CP500 (30112026)",
+        "30 November 2026",
         "HASiL Media Release - Layanan Duti Setem bagi Purchase Order dan Sebut Harga (29112026)",
         "29 November 2026",
-        "SALES TAX 2018",
-        "Guide to Sales Tax Exemption under Items 5, 6, and 7, Schedule B of the Sales Tax (Persons Exempted from Payment of Tax) Order 2018 (20112026)",
-        "20 November 2026",
-        "HASiL - Info on e-Invoice - Functional Improvements to MyInvois Portal/Application (19112026)",
-        "19 November 2026",
         "eCTIM",
         "e-CTIM",
         "e-CTIM TECH-DT 99-2026 - HASiL Media Release - Stamp Duty Treatment for Purchase Orders and Quotation Documents.pdf",
-        "30 November 2026",
         "e-CTIM TECH-DT 98-2026 - Functional Improvements to MyInvois Portal-Application.pdf",
         "e-CTIM TECH-IT 47-2026 - Customs (Provisional Anti-Dumping Duties) Order 2026 [P.U. (A) 388-2026].pdf",
         "CONTACT US LOCATION MAPS PRIVACY POLICY TERMS & CONDITIONS",

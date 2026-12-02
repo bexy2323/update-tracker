@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-02T01:28:18.938Z",
+  "fetched_at": "2026-12-02T05:28:29.887Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -34,6 +34,10 @@
         {
           "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "P.U. (B) 499/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDk5LzIwMjZ8ODdmMTkyMmI0NWNhMThhYjI0NzQ5YzE0NTM2MmJjMzRiM2MxMGY2OWJhNjYyMGEyNzYyMjgyZTM0ZDM1ZGYxOQ%3D%3D"
         },
         {
           "label": "P.U. (A) 401/2026 - FEDERAL ROADS (WEST MALAYSIA) (AMENDMENT) (NO. 6) ORDER 2026",
@@ -229,6 +233,10 @@
         },
         {
           "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDk5LzIwMjZ8OTE1MDYyM2VmODA4YmI1Njk0NTJkMmQwMzViOWI2MmI3YWFjNzcyOTRjM2NiODk5YzRmN2UyNjEwYzljNTk5Nw%3D%3D"
+        },
+        {
+          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDk4LzIwMjZ8MTFiZmU3NWQ5MDEwNmJiMTI4YTc5MTY1MTA3NWY3NDA2Y2ExYWMwM2ZmZmFlZGE0MzUyM2E3Y2EwNGU0M2NlMw%3D%3D"
         },
         {
@@ -236,11 +244,7 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDk3LzIwMjZ8YTgwMDJjZDczNzFkYTg4N2IxY2VmMDI0OTIyODNjMjU3MDdkNjM0Nzc1NzhhZTI1MjQ5M2I4NDAxOTIzMjU4Yw%3D%3D"
         },
         {
-          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDk2LzIwMjZ8Y2VhOWVhMjQ5Zjc5OGY3ZDk2YmExZGE3OTE2MjQzYjY4MjY1ZjVkYTJlODA0N2YyNWQ2ZGY5Zjc1MzEwZmRhMg%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 498/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 497/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 496/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
+          "label": "P.U. (B) 499/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 498/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 497/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -257,11 +261,11 @@
         "28 Nov",
         "27 Nov",
         "26 Nov",
-        "There is no record to display",
+        "P.U. (B)",
+        "P.U. (B) 499/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (A)",
         "P.U. (A) 401/2026 - FEDERAL ROADS (WEST MALAYSIA) (AMENDMENT) (NO. 6) ORDER 2026",
         "P.U. (A) 402/2026 - LOCAL SPEED LIMIT (FEDERAL ROADS) (WEST MALAYSIA) (AMENDMENT) (NO. 3) ORDER 2026",
-        "P.U. (B)",
         "P.U. (B) 496/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 497/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 498/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -281,6 +285,7 @@
         "P.U. (B) 493/2026 - PRESCRIPTION UNDER SECTION 6",
         "P.U. (B) 494/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 495/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "There is no record to display",
         "Principal Act",
         "888 - SOCIAL WORK PROFESSION ACT 2026",
         "Amendment Act",
