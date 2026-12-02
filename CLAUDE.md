@@ -134,8 +134,11 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
 
 8. **Offer a Tax A Minute for each ruling or guide.** Run `node src/tam.js list`.
    It prints the updates with `tax_a_minute: true`, each with an `output_dir`.
-   If the list is empty, stop here. Otherwise, after the step 7 summary, ask
-   with the AskUserQuestion tool (these are the buttons the user clicks):
+   If the list is empty, stop here. Otherwise, after the step 7 summary,
+   first explain each candidate in the chat: what the document is, what it
+   covers and its key points (a short section-by-section rundown for long
+   documents), so the user can decide. Only then ask with the AskUserQuestion
+   tool (these are the buttons the user clicks):
    - **One candidate:** one question, "Generate a Tax A Minute for <title>?",
      with the options "Generate" and "Skip".
    - **Two or more:** a `multiSelect` question, "Which updates need a Tax A
@@ -167,7 +170,8 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
    `replacement`: a guideline, framework, checklist, guide, FAQ, form, public
    ruling, policy, order, and so on), ask the user with AskUserQuestion,
    after the step 7 summary (and the step 8 question, if any), whether to
-   generate a comparison. Use the same button pattern as step 8: one candidate
+   generate a comparison. First explain in the chat what changed between the
+   versions, as far as you can tell, so the user can decide. Use the same button pattern as step 8: one candidate
    gets "Generate a comparison for <title>?" with "Generate" and "Skip"; two or
    more get a `multiSelect` "Which updates need a comparison document?".
    Never generate a comparison without asking first.
