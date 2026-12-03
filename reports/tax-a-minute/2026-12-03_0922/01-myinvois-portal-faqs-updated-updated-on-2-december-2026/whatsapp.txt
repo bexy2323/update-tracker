@@ -1,0 +1,12 @@
+Morning team, HASiL has published updated MyInvois Portal FAQs (updated on 2 December 2026). It's on using the MyInvois Portal: profiles, documents, batch upload and support.
+
+Key Points:
+- Portal activation can't be cancelled, but activating it doesn't mean you must implement e-Invoice
+- Tax-exempt items: select the tax type and rate, and record the exemption in "Amount Exempted from Tax" / "Amount of Tax Exempted"
+- Batch upload: 100 documents and 25 MB per Excel file; max 1,000 drafts per taxpayer
+- Sole proprietors updating their BRN get a new profile; old documents via "Old BRN Business Documents", so keep copies first
+
+We shall go through them in our coming meeting, thank you 🙏
+
+Link:
+https://www.hasil.gov.my/wp-content/uploads/myinvois-portal-faqs.pdf
