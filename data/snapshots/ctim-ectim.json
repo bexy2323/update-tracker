@@ -1,7 +1,7 @@
 {
   "check_id": "ctim-ectim",
   "url": "https://www.ctim.org.my/",
-  "fetched_at": "2026-12-03T01:30:30.259Z",
+  "fetched_at": "2026-12-03T05:30:27.883Z",
   "pages": [
     {
       "url": "https://www.ctim.org.my/",
@@ -300,15 +300,15 @@
           "href": "https://www.ctim.org.my/download?file=%2F14%2Ff0cec9d26637bb3d0829fb300301c9d3.pdf"
         },
         {
+          "label": "e-CTIM TECH-DT 101-2026 - HASiL Media Release – Application for Refund of Stamp Duty for Stamped Purchase Orders and Quotations.pdf",
+          "href": "https://www.ctim.org.my/"
+        },
+        {
+          "label": "e-CTIM TECH-IT 48-2026 - Implementation of Customs Tax Appeal Application Filing System (eCATch) at the Customs Appeal Tribunal.pdf",
+          "href": "https://www.ctim.org.my/"
+        },
+        {
           "label": "e-CTIM TECH-DT 100-2026 - HASiL - Minutes of the DESIRE Dialogue 2026.pdf",
-          "href": "https://www.ctim.org.my/"
-        },
-        {
-          "label": "e-CTIM TECH-DT 99-2026 - HASiL Media Release - Stamp Duty Treatment for Purchase Orders and Quotation Documents.pdf",
-          "href": "https://www.ctim.org.my/"
-        },
-        {
-          "label": "e-CTIM TECH-DT 98-2026 - Functional Improvements to MyInvois Portal-Application.pdf",
           "href": "https://www.ctim.org.my/"
         },
         {
@@ -359,10 +359,11 @@
         "29 November 2026",
         "eCTIM",
         "e-CTIM",
+        "e-CTIM TECH-DT 101-2026 - HASiL Media Release – Application for Refund of Stamp Duty for Stamped Purchase Orders and Quotations.pdf",
+        "03 December 2026",
+        "e-CTIM TECH-IT 48-2026 - Implementation of Customs Tax Appeal Application Filing System (eCATch) at the Customs Appeal Tribunal.pdf",
         "e-CTIM TECH-DT 100-2026 - HASiL - Minutes of the DESIRE Dialogue 2026.pdf",
         "02 December 2026",
-        "e-CTIM TECH-DT 99-2026 - HASiL Media Release - Stamp Duty Treatment for Purchase Orders and Quotation Documents.pdf",
-        "e-CTIM TECH-DT 98-2026 - Functional Improvements to MyInvois Portal-Application.pdf",
         "CONTACT US LOCATION MAPS PRIVACY POLICY TERMS & CONDITIONS",
         "© 2021 Chartered Tax Institute Of Malaysia. All Rights Reserved."
       ]

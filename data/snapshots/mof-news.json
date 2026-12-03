@@ -1,7 +1,7 @@
 {
   "check_id": "mof-news",
   "url": "https://www.mof.gov.my/portal/en/news",
-  "fetched_at": "2026-12-03T01:28:55.288Z",
+  "fetched_at": "2026-12-03T05:28:48.997Z",
   "pages": [
     {
       "url": "https://www.mof.gov.my/portal/en/news",
@@ -22,6 +22,22 @@
         {
           "label": "fas fa-sitemap",
           "href": "https://www.mof.gov.my/portal/en/site-map"
+        },
+        {
+          "label": "RON97, Non-subsidised RON95 And Diesel Prices Down – MOF Press Citations 02 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/ron97-non-subsidised-ron95-and-diesel-prices-down-mof"
+        },
+        {
+          "label": "RON97, Non-subsidised RON95 And Diesel Prices Down – MOF",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/ron97-non-subsidised-ron95-and-diesel-prices-down-mof"
+        },
+        {
+          "label": "Fitch Lifts Malaysia’s Outlook To 'Positive' For First Time In 18 Years -- Finance Ministry Press Citations 02 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/fitch-lifts-malaysias-outlook-to-positive-for-first-time-in-18-years-finance-ministry"
+        },
+        {
+          "label": "Fitch Lifts Malaysia’s Outlook To 'Positive' For First Time In 18 Years -- Finance Ministry",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/fitch-lifts-malaysias-outlook-to-positive-for-first-time-in-18-years-finance-ministry"
         },
         {
           "label": "MADANI Govt Strengthens Economy While Addressing Cost-Of-Living Pressures – PM Anwar Press Citations 30 November 2026",
@@ -50,18 +66,6 @@
         {
           "label": "Graduan Brand Awards 2026",
           "href": "https://www.mof.gov.my/portal/en/news/speech/graduan-brand-awards-2026"
-        },
-        {
-          "label": "National Annual Corporate Report Awards (Nacra) 2026 Awards Presentation Ceremony",
-          "href": "https://www.mof.gov.my/portal/en/news/speech/national-annual-corporate-report-awards-nacra-2026-awards-presentation-ceremony"
-        },
-        {
-          "label": "ASEAN+3 Finance & Central Bank Deputies’ Meeting Photos 26 November 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/photos/asean-3-finance-central-bank-deputies-meeting"
-        },
-        {
-          "label": "ASEAN+3 Finance & Central Bank Deputies’ Meeting",
-          "href": "https://www.mof.gov.my/portal/en/news/photos/asean-3-finance-central-bank-deputies-meeting"
         },
         {
           "label": "Press Release",
@@ -174,19 +178,19 @@
         "fas fa-sitemap",
         "Site Map",
         "NEWS & MEDIA",
-        "MADANI Govt Strengthens Economy While Addressing Cost-Of-Living Pressures – PM Anwar",
+        "RON97, Non-subsidised RON95 And Diesel Prices Down – MOF",
         "Press Citations",
+        "02 December 2026",
+        "Fitch Lifts Malaysia’s Outlook To 'Positive' For First Time In 18 Years -- Finance Ministry",
+        "MADANI Govt Strengthens Economy While Addressing Cost-Of-Living Pressures – PM Anwar",
         "30 November 2026",
         "MADANI Govt’s Fiscal Reforms Have Successfully Controlled Debt Accumulation",
         "Early Implementation Of Some 2027 Budget Initiatives Already Underway – PM Anwar",
         "Graduan Brand Awards 2026",
         "Speech",
         "27 November 2026",
-        "National Annual Corporate Report Awards (Nacra) 2026 Awards Presentation Ceremony",
-        "26 November 2026",
-        "ASEAN+3 Finance & Central Bank Deputies’ Meeting",
-        "Photos",
         "Press Release",
+        "Photos",
         "Videos",
         "ASEAN 2025",
         "Home",
