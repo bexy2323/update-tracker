@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-03T05:28:01.398Z",
+  "fetched_at": "2026-12-03T08:46:21.003Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -34,6 +34,22 @@
         {
           "label": "Today 02 Dec 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "P.U. (A) 403/2026 - INCOME TAX (ACCELERATED CAPITAL ALLOWANCE) (MACHINERY AND EQUIPMENT INCLUDING INFORMATION AND COMMUNICATION TECHNOLOGY EQUIPMENT) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDAzLzIwMjZ8MjE0NjgzOWU2MDU4ZDI3ZDk4NmUzZWNjMWQ4NmZkYTZlNDFkODkwMWExOTM1ZDFmOTgwOGIzZjc0M2YyYWFmZA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 500/2026 - NOTICE TO THIRD PARTIES",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTAwLzIwMjZ8NjM4YzcxMGMzYzI4ZTA0MWEwNjYwOTI2ZDI5NDBiNWE1MmI4YjQ3ZjkxZjY5MGVmZTM2NTAxNTc3MmYzZjYxNg%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 501/2026 - APPOINTMENT OF DEPUTY DIRECTOR GENERAL OF THE BOARD",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTAxLzIwMjZ8YjA3YjlmODAyNGMwYWZjYmYxMDhiMDE3ZWU5OTMyYWViMDdjZjg2MDM0NTljODVjOTczNDcxYzRkNzM1OTdmYg%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 502/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTAyLzIwMjZ8OTgzNmY0YmRkYTk3ZmZiZmIwN2UzZTU2NWUwZWYxYWE0OGI0MTgxNGE2YWMwMmRlYjcwZDY0ZmM3YjBhYmI0NQ%3D%3D"
         },
         {
           "label": "P.U. (B) 499/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -208,6 +224,10 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
+          "label": "INCOME TAX (ACCELERATED CAPITAL ALLOWANCE) (MACHINERY AND EQUIPMENT INCLUDING INFORMATION AND COMMUNICATION TECHNOLOGY EQUIPMENT) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDAzLzIwMjZ8YzJkYWNhN2I1M2VjZTYyZGY3ODExYzgwMjYxZmI4OWMzNzcyOWFmODk3NWFlY2FmNzJkNjBiMTFlZWE5ZTEwMA%3D%3D"
+        },
+        {
           "label": "LOCAL SPEED LIMIT (FEDERAL ROADS) (WEST MALAYSIA) (AMENDMENT) (NO. 3) ORDER 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDAyLzIwMjZ8Mjc2YWM3NWU0ZjIwY2E0ODNhYmUzY2JhMjVkYmE4ZWJkMDY0OTE5ODMwMWY4YTk5ZGVmZTkwYjdjN2VjMTA2Mg%3D%3D"
         },
@@ -216,27 +236,23 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDAxLzIwMjZ8NTBjYWNmOWU5MWY2NDgxMWU2MDkyYzk5MTlmMjdjYmVlNDdiZGM0MjRiMDM5Njg1ZWViNzUwNjQ2ZmI4MmI3Yg%3D%3D"
         },
         {
-          "label": "NATIONAL ARCHIVES (FEES) (AMENDMENT) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDAwLzIwMjZ8ODZlNzlhZWFhMjU4OTlmZDAzYzIyMzdiOTFiMTExMjc5NzgxOTJjODhlM2VhYjQxOTgzM2IyM2FmMTI0MTY3NQ%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 402/2026 - LOCAL SPEED LIMIT (FEDERAL ROADS) (WEST MALAYSIA) (AMENDMENT) (NO. 3) ORDER 2026 P.U. (A) 401/2026 - FEDERAL ROADS (WEST MALAYSIA) (AMENDMENT) (NO. 6) ORDER 2026 P.U. (A) 400/2026 - NATIONAL ARCHIVES (FEES) (AMENDMENT) REGULATIONS 2026 See All...",
+          "label": "P.U. (A) 403/2026 - INCOME TAX (ACCELERATED CAPITAL ALLOWANCE) (MACHINERY AND EQUIPMENT INCLUDING INFORMATION AND COMMUNICATION TECHNOLOGY EQUIPMENT) RULES 2026 P.U. (A) 402/2026 - LOCAL SPEED LIMIT (FEDERAL ROADS) (WEST MALAYSIA) (AMENDMENT) (NO. 3) ORDER 2026 P.U. (A) 401/2026 - FEDERAL ROADS (WEST MALAYSIA) (AMENDMENT) (NO. 6) ORDER 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
           "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDk5LzIwMjZ8OTE1MDYyM2VmODA4YmI1Njk0NTJkMmQwMzViOWI2MmI3YWFjNzcyOTRjM2NiODk5YzRmN2UyNjEwYzljNTk5Nw%3D%3D"
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTAyLzIwMjZ8YTdkNzZjYzU3OWQzOTNmZTJhZjMzYzM4NGU1NDIwNDZhODFmNWUwN2VlZDQ1NmYwNGM4MDcxNWFlMDY0YWRlMA%3D%3D"
         },
         {
-          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDk4LzIwMjZ8MTFiZmU3NWQ5MDEwNmJiMTI4YTc5MTY1MTA3NWY3NDA2Y2ExYWMwM2ZmZmFlZGE0MzUyM2E3Y2EwNGU0M2NlMw%3D%3D"
+          "label": "APPOINTMENT OF DEPUTY DIRECTOR GENERAL OF THE BOARD",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTAxLzIwMjZ8YjU3OGI1YmYxZDUzNDA5MTU5OTk1ODI5N2M3OGQzNDg3MmJiMTE4NWUyYjE1M2U5MWNhZTc5OTBiNWFiYmRmZg%3D%3D"
         },
         {
-          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNDk3LzIwMjZ8YTgwMDJjZDczNzFkYTg4N2IxY2VmMDI0OTIyODNjMjU3MDdkNjM0Nzc1NzhhZTI1MjQ5M2I4NDAxOTIzMjU4Yw%3D%3D"
+          "label": "NOTICE TO THIRD PARTIES",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTAwLzIwMjZ8Y2M2MTRmMTVkOWUwNGEzZGU4OWE4MTNmYmQ3MjhkMjk0MjU4YjNlODM1NjQxMTFhY2FiMjM2OThlNWEzZjU3MA%3D%3D"
         },
         {
-          "label": "P.U. (B) 499/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 498/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 497/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
+          "label": "P.U. (B) 502/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 501/2026 - APPOINTMENT OF DEPUTY DIRECTOR GENERAL OF THE BOARD P.U. (B) 500/2026 - NOTICE TO THIRD PARTIES See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -253,10 +269,13 @@
         "29 Nov",
         "28 Nov",
         "27 Nov",
-        "There is no record to display",
-        "P.U. (B)",
-        "P.U. (B) 499/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (A)",
+        "P.U. (A) 403/2026 - INCOME TAX (ACCELERATED CAPITAL ALLOWANCE) (MACHINERY AND EQUIPMENT INCLUDING INFORMATION AND COMMUNICATION TECHNOLOGY EQUIPMENT) RULES 2026",
+        "P.U. (B)",
+        "P.U. (B) 500/2026 - NOTICE TO THIRD PARTIES",
+        "P.U. (B) 501/2026 - APPOINTMENT OF DEPUTY DIRECTOR GENERAL OF THE BOARD",
+        "P.U. (B) 502/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 499/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (A) 401/2026 - FEDERAL ROADS (WEST MALAYSIA) (AMENDMENT) (NO. 6) ORDER 2026",
         "P.U. (A) 402/2026 - LOCAL SPEED LIMIT (FEDERAL ROADS) (WEST MALAYSIA) (AMENDMENT) (NO. 3) ORDER 2026",
         "P.U. (B) 496/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -278,6 +297,7 @@
         "P.U. (B) 493/2026 - PRESCRIPTION UNDER SECTION 6",
         "P.U. (B) 494/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 495/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "There is no record to display",
         "Principal Act",
         "888 - SOCIAL WORK PROFESSION ACT 2026",
         "Amendment Act",
