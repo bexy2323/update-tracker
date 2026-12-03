@@ -181,13 +181,16 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
       direct link, otherwise look for it as in step 4 (same site, snapshot
       history, Wayback Machine) and download it.
    2. If it can't be found online, look on the user's Desktop:
-      `C:\Users\LimNikSern\OneDrive - YYC Holdings Sdn Bhd\Desktop`. That
-      folder is on the user's computer. Only when it is needed, call
-      `list_computer_folders`; if the Desktop folder is listed and online,
-      call `request_computer_folder` for it (this prompts the user to connect)
-      and search it for the document. If it is not listed, or the user does not
-      approve, tell the user the Desktop could not be reached and go to the
-      next step.
+      `C:\Users\LimNikSern\OneDrive - YYC Holdings Sdn Bhd\Desktop`. It is
+      synced to OneDrive, so search it with the Microsoft 365 connector:
+      `sharepoint_search` with the document's title or file name (results in
+      the user's OneDrive drive under `Documents/Desktop/...`, e.g.
+      `!!HASIL websites/E-Invoice/...`), or list folders with `read_resource`
+      on `file:///b!c72TvkM-p0iQSpPohUQim6-Rg752vbpMoHl0EhzLiXnwydZ5nc8WRab_iwwqHHQU/Desktop`.
+      Use `read_resource` on a match to confirm from its text that it is the
+      right earlier version (title, "updated on" date). The connector reads
+      text only and cannot download the file, so tell the user the exact
+      Desktop path of the match and ask them to attach that file.
    3. If it still can't be found, ask the user to attach the old document. Do
       not compare against a guessed or different document.
    4. **New version:** the latest document found by the check (`link`).
