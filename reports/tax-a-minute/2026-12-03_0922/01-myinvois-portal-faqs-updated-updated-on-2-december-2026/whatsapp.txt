@@ -1,10 +1,10 @@
-Morning team, HASiL has published updated MyInvois Portal FAQs (updated on 2 December 2026). It's on using the MyInvois Portal: profiles, documents, batch upload and support.
+Hi team, HASiL has updated the MyInvois Portal FAQs (updated on 2 December 2026). They've grown from 42 to 57 questions since the 9 March 2026 version. Main changes:
 
 Key Points:
-- Portal activation can't be cancelled, but activating it doesn't mean you must implement e-Invoice
-- Tax-exempt items: select the tax type and rate, and record the exemption in "Amount Exempted from Tax" / "Amount of Tax Exempted"
-- Batch upload: 100 documents and 25 MB per Excel file; max 1,000 drafts per taxpayer
-- Sole proprietors updating their BRN get a new profile; old documents via "Old BRN Business Documents", so keep copies first
+- ERP systems and intermediaries stay active when the director / business owner is changed in MyTax (the old "reappoint all representatives" question is gone)
+- Tax-exempt items: select the tax type and rate, record the exemption in "Amount Exempted from Tax" / "Amount of Tax Exempted"; "Not Applicable" if not subject to tax
+- Sole proprietors updating their BRN get a new profile; old documents via "Old BRN Business Documents"
+- Drafts aren't shared among representatives; "Signed on Behalf of" shows the user's name for portal submissions and can't be changed
 
 We shall go through them in our coming meeting, thank you 🙏
 
