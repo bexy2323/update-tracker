@@ -1,0 +1,14 @@
+[
+  {
+    "source": "HASiL (Inland Revenue Board)",
+    "section": "Pautan Popular > E-Invois",
+    "title": "MyInvois Portal FAQs updated (updated on 2 December 2026)",
+    "publication_date": "02/12/2026",
+    "change_type": "replacement",
+    "summary": "HASiL replaced its MyInvois Portal FAQs with a version marked 'Updated on 2 December 2026' (17 pages, up from about 269 KB to 359 KB). It covers general matters (portal features, sandbox and production environments, roles), profile and representative management (including director changes, BRN updates, ERP system registration and client secrets), document management, draft management, notifications, and technical support and error handling. The previous version was removed from HASiL's site, so the specific questions added or changed could not be identified.",
+    "replaces": "Earlier MyInvois Portal FAQs (myinvois-portal-faqs-1.pdf)",
+    "replaces_link": "Not available online: HASiL removed the previous file (https://www.hasil.gov.my/wp-content/uploads/myinvois-portal-faqs-1.pdf now returns 404) and the Wayback Machine has no copy",
+    "link": "https://www.hasil.gov.my/wp-content/uploads/myinvois-portal-faqs.pdf",
+    "tax_a_minute": true
+  }
+]

@@ -1,38 +1,38 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-02T08:45:58.641Z",
+  "fetched_at": "2026-12-03T01:28:12.409Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
       "title": "Malaysia Federal Legislation",
       "items": [
         {
-          "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
+          "label": "Today 02 Dec 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-1"
         },
         {
-          "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
+          "label": "Today 02 Dec 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-2"
         },
         {
-          "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
+          "label": "Today 02 Dec 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-3"
         },
         {
-          "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
+          "label": "Today 02 Dec 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-4"
         },
         {
-          "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
+          "label": "Today 02 Dec 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-5"
         },
         {
-          "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
+          "label": "Today 02 Dec 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-6"
         },
         {
-          "label": "Today 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov 26 Nov",
+          "label": "Today 02 Dec 01 Dec 30 Nov 29 Nov 28 Nov 27 Nov",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
         },
         {
@@ -176,14 +176,6 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDgzLzIwMjZ8YTgzOTc0ZWVkODZjNjVhOGYyZTYzMDVmNWVkYTRlMDc2MWU2NWMzYjRmYTcyMWE3ZmMwMmIzMjhkOTJkNjlmMQ%3D%3D"
         },
         {
-          "label": "P.U. (B) 474/2026 - NOTICE TO THIRD PARTIES",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDc0LzIwMjZ8NzgyM2FmNzYyM2JjMWM3YWMzZTdhMzViNGRmZDFhMDQ5M2QzNDc1YTM0N2M3YjlhNThiZGEwMDJlMzk2NmQ5NA%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 475/2026 - NOTIFICATION OF VALUE OF CRUDE PETROLEUM OIL UNDER SECTION 12",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDc1LzIwMjZ8YmM5MzhkZjg2ZDZkZDliMTE2ZTYzZDZlYTQ0YzlkMTgyMWFkYTNjM2Y0ZTNkYWEyNmY4YTQwM2VjOWVhNDNlOQ%3D%3D"
-        },
-        {
           "label": "SOCIAL WORK PROFESSION ACT 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg4fDBmMWVkNjE0MmQwOGI5YTExYzkxYWIwYzYzNWRkMzA1MmI5YTQzNzNmODU0MDkyODZiNmMyMWJjZTY2NDJiY2I%3D"
         },
@@ -255,12 +247,13 @@
       "lines": [
         "What's New",
         "Today",
+        "02 Dec",
         "01 Dec",
         "30 Nov",
         "29 Nov",
         "28 Nov",
         "27 Nov",
-        "26 Nov",
+        "There is no record to display",
         "P.U. (B)",
         "P.U. (B) 499/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (A)",
@@ -285,7 +278,6 @@
         "P.U. (B) 493/2026 - PRESCRIPTION UNDER SECTION 6",
         "P.U. (B) 494/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 495/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
-        "There is no record to display",
         "Principal Act",
         "888 - SOCIAL WORK PROFESSION ACT 2026",
         "Amendment Act",
@@ -301,8 +293,6 @@
         "P.U. (B) 481/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 482/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 483/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
-        "P.U. (B) 474/2026 - NOTICE TO THIRD PARTIES",
-        "P.U. (B) 475/2026 - NOTIFICATION OF VALUE OF CRUDE PETROLEUM OIL UNDER SECTION 12",
         "Act 888 - SOCIAL WORK PROFESSION ACT 2026",
         "Act 887 - STATISTICS ACT 2026",
         "Act 886 - THE TITULAR SUPERIOR OF THE INSTITUTE OF THE MARIST BROTHERS OF THE SCHOOLS (INCORPORATION) ACT 1958 (Revised—2026)",
