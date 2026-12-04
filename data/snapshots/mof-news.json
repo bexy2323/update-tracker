@@ -1,7 +1,7 @@
 {
   "check_id": "mof-news",
   "url": "https://www.mof.gov.my/portal/en/news",
-  "fetched_at": "2026-12-04T01:28:28.499Z",
+  "fetched_at": "2026-12-04T08:45:35.765Z",
   "pages": [
     {
       "url": "https://www.mof.gov.my/portal/en/news",
@@ -24,6 +24,14 @@
           "href": "https://www.mof.gov.my/portal/en/site-map"
         },
         {
+          "label": "Government Committed To Preventing Public Fund Leakages, Financial Scandals From Recurring Press Citations 03 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/government-committed-to-preventing-public-fund-leakages-financial-scandals-from-recurring"
+        },
+        {
+          "label": "Government Committed To Preventing Public Fund Leakages, Financial Scandals From Recurring",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/government-committed-to-preventing-public-fund-leakages-financial-scandals-from-recurring"
+        },
+        {
           "label": "RON97, Non-subsidised RON95 And Diesel Prices Down – MOF Press Citations 02 December 2026",
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/ron97-non-subsidised-ron95-and-diesel-prices-down-mof"
         },
@@ -40,32 +48,28 @@
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/fitch-lifts-malaysias-outlook-to-positive-for-first-time-in-18-years-finance-ministry"
         },
         {
-          "label": "MADANI Govt Strengthens Economy While Addressing Cost-Of-Living Pressures – PM Anwar Press Citations 30 November 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/madani-govt-strengthens-economy-while-addressing-cost-of-living-pressures-pm-anwar"
+          "label": "25,000 Employers Up EPF Contribution Beyond Statutory Rates — Amir Hamzah Press Citations 02 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/25-000-employers-up-epf-contribution-beyond-statutory-rates-amir-hamzah"
         },
         {
-          "label": "MADANI Govt Strengthens Economy While Addressing Cost-Of-Living Pressures – PM Anwar",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/madani-govt-strengthens-economy-while-addressing-cost-of-living-pressures-pm-anwar"
+          "label": "25,000 Employers Up EPF Contribution Beyond Statutory Rates — Amir Hamzah",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/25-000-employers-up-epf-contribution-beyond-statutory-rates-amir-hamzah"
         },
         {
-          "label": "MADANI Govt’s Fiscal Reforms Have Successfully Controlled Debt Accumulation Press Citations 30 November 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/madani-govts-fiscal-reforms-have-successfully-controlled-debt-accumulation"
+          "label": "Govt Looks Into Using EPF Account 2 Savings For MediAsas Contributions – Amir Hamzah Press Citations 02 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/govt-looks-into-using-epf-account-2-savings-for-mediasas-contributions-amir-hamzah"
         },
         {
-          "label": "MADANI Govt’s Fiscal Reforms Have Successfully Controlled Debt Accumulation",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/madani-govts-fiscal-reforms-have-successfully-controlled-debt-accumulation"
+          "label": "Govt Looks Into Using EPF Account 2 Savings For MediAsas Contributions – Amir Hamzah",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/govt-looks-into-using-epf-account-2-savings-for-mediasas-contributions-amir-hamzah"
         },
         {
-          "label": "Early Implementation Of Some 2027 Budget Initiatives Already Underway – PM Anwar Press Citations 30 November 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/early-implementation-of-some-2027-budget-initiatives-already-underway-pm-anwar"
+          "label": "Tax Policies Alone Insufficient To Address Foreign E-commerce -- Amir Hamzah Press Citations 01 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/tax-policies-alone-insufficient-to-address-foreign-e-commerce-amir-hamzah"
         },
         {
-          "label": "Early Implementation Of Some 2027 Budget Initiatives Already Underway – PM Anwar",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/early-implementation-of-some-2027-budget-initiatives-already-underway-pm-anwar"
-        },
-        {
-          "label": "Graduan Brand Awards 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/speech/graduan-brand-awards-2026"
+          "label": "Tax Policies Alone Insufficient To Address Foreign E-commerce -- Amir Hamzah",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/tax-policies-alone-insufficient-to-address-foreign-e-commerce-amir-hamzah"
         },
         {
           "label": "Press Release",
@@ -178,20 +182,20 @@
         "fas fa-sitemap",
         "Site Map",
         "NEWS & MEDIA",
-        "RON97, Non-subsidised RON95 And Diesel Prices Down – MOF",
+        "Government Committed To Preventing Public Fund Leakages, Financial Scandals From Recurring",
         "Press Citations",
+        "03 December 2026",
+        "RON97, Non-subsidised RON95 And Diesel Prices Down – MOF",
         "02 December 2026",
         "Fitch Lifts Malaysia’s Outlook To 'Positive' For First Time In 18 Years -- Finance Ministry",
-        "MADANI Govt Strengthens Economy While Addressing Cost-Of-Living Pressures – PM Anwar",
-        "30 November 2026",
-        "MADANI Govt’s Fiscal Reforms Have Successfully Controlled Debt Accumulation",
-        "Early Implementation Of Some 2027 Budget Initiatives Already Underway – PM Anwar",
-        "Graduan Brand Awards 2026",
-        "Speech",
-        "27 November 2026",
+        "25,000 Employers Up EPF Contribution Beyond Statutory Rates — Amir Hamzah",
+        "Govt Looks Into Using EPF Account 2 Savings For MediAsas Contributions – Amir Hamzah",
+        "Tax Policies Alone Insufficient To Address Foreign E-commerce -- Amir Hamzah",
+        "01 December 2026",
         "Press Release",
         "Photos",
         "Videos",
+        "Speech",
         "ASEAN 2025",
         "Home",
         "Ministry's Profile",

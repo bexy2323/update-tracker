@@ -1,7 +1,7 @@
 {
   "check_id": "customs-pengumuman",
   "url": "https://customs.gov.my/ms/arkib/pengumuman",
-  "fetched_at": "2026-12-04T05:29:15.457Z",
+  "fetched_at": "2026-12-04T08:45:51.444Z",
   "pages": [
     {
       "url": "https://customs.gov.my/ms/arkib/pengumuman",
@@ -70,6 +70,10 @@
         {
           "label": "Tender & Sebut Harga",
           "href": "https://www.customs.gov.my/ms/arkib/tender-sebut-harga"
+        },
+        {
+          "label": "NOTIS KEPUTUSAN SEBUT HARGA PELUPUSAN BARANG LUCUT HAK JABATAN KASTAM DIRAJA MALAYSIA MELAKA BIL.4/2026",
+          "href": "https://www.customs.gov.my/ms/arkib/pengumuman/pengumuman/notis-keputusan-sebut-harga-pelupusan-barang-lucut-hak-jabatan-kastam-diraja-malaysia-melaka-bil-4-2026"
         },
         {
           "label": "NOTIS KEPUTUSAN TAWARAN SEBUT HARGA PELUPUSAN ASET ALIH JABATAN KASTAM DIRAJA MALAYSIA NEGERI TERENGGANU BIL.10/2026",
@@ -146,10 +150,6 @@
         {
           "label": "NOTIS KEPUTUSAN TAWARAN SEBUTHARGA PELUPUSAN BARANG LUCUTHAK KASTAM DIRAJA MALAYSIA SELANGOR BIL. 13/2026 HINGGA BIL. 19/2026",
           "href": "https://www.customs.gov.my/ms/arkib/pengumuman/pengumuman/notis-keputusan-tawaran-sebutharga-pelupusan-barang-lucuthak-kastam-diraja-malaysia-selangor-bil-13-2026-hingga-bil-19-2026"
-        },
-        {
-          "label": "NOTIS KEPUTUSAN TENDER SARANG BURUNG JABATAN KASTAM DIRAJA MALAYSIA LTA KUALA LUMPUR BIL.3/202",
-          "href": "https://www.customs.gov.my/ms/arkib/pengumuman/pengumuman/notis-keputusan-tender-sarang-burung-jabatan-kastam-diraja-malaysia-lta-kuala-lumpur-bil-3-202"
         },
         {
           "label": "Utama",
@@ -660,6 +660,7 @@
         "Papar #",
         "Semua",
         "TAJUK TARIKH TERBITAN BILANGAN KUNJUNGAN",
+        "NOTIS KEPUTUSAN SEBUT HARGA PELUPUSAN BARANG LUCUT HAK JABATAN KASTAM DIRAJA MALAYSIA MELAKA BIL.4/2026",
         "NOTIS KEPUTUSAN TAWARAN SEBUT HARGA PELUPUSAN ASET ALIH JABATAN KASTAM DIRAJA MALAYSIA NEGERI TERENGGANU BIL.10/2026",
         "NOTIS KEPUTUSAN TAWARAN SEBUT HARGA BARANG LUCUT HAK JABATAN KASTAM DIRAJA MALAYSIA NEGERI PERAK BIL. 4/2026 DAN BIL. 5/2026",
         "NOTIS KEPUTUSAN SEBUT HARGA BARANG LUCUT HAK KASTAM (CABLE BRIDGE) BIL. 9/2026 DAN (PLYWOOD, STEEL PIPE & DENSIFIED WOOD) BIL. 10/2026, JABATAN KASTAM DIRAJA MALAYSIA WPKL",
@@ -679,7 +680,6 @@
         "KEPUTUSAN SEBUT HARGA PELUPUSAN ASET ALIH JABATAN KASTAM DIRAJA MALAYSIA NEGERI TERENGGANU BIL. 4/2026",
         "NOTIS KEPUTUSAN SEBUT HARGA JUALAN (BERAS) LUCUT HAK JABATAN KASTAM DIRAJA MALAYSIA NEGERI KELANTAN BIL. 4/2026",
         "NOTIS KEPUTUSAN TAWARAN SEBUTHARGA PELUPUSAN BARANG LUCUTHAK KASTAM DIRAJA MALAYSIA SELANGOR BIL. 13/2026 HINGGA BIL. 19/2026",
-        "NOTIS KEPUTUSAN TENDER SARANG BURUNG JABATAN KASTAM DIRAJA MALAYSIA LTA KUALA LUMPUR BIL.3/202",
         "Laman 1 daripada 9"
       ]
     }

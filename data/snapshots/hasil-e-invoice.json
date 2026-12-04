@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-12-04T05:23:17.917Z",
+  "fetched_at": "2026-12-04T08:40:50.355Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -2469,6 +2469,10 @@
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-wp-putrajaya-cheras-bil-32-2026/"
         },
         {
+          "label": "Bil. 26/2026 Webinar e-Invois Anjuran HASiL Sarawak Bil. 26/2026 21 Disember 2026 (Isnin) 9:30am - 12:30pm Ms. Teams Tarikh tutup: 18 Disember 2026",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-sarawak-bil-26-2026/"
+        },
+        {
           "label": "Bil. 25/2026 Webinar e-Invois @ Negeri Sembilan Bil. 25/2026 17 Disember 2026 (Khamis) 10:00 am – 12:00 pm Ms. Teams Tarikh tutup: 16 Disember 2026",
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-negeri-sembilan-bil-25-2026/"
         },
@@ -4013,6 +4017,11 @@
         "9:30 am – 12:30 pm",
         "Ms. Teams",
         "Tarikh tutup: 20 Disember 2026",
+        "Bil. 26/2026",
+        "Webinar e-Invois Anjuran HASiL Sarawak Bil. 26/2026",
+        "21 Disember 2026 (Isnin)",
+        "9:30am - 12:30pm",
+        "Tarikh tutup: 18 Disember 2026",
         "Bil. 25/2026",
         "Webinar e-Invois @ Negeri Sembilan Bil. 25/2026",
         "17 Disember 2026 (Khamis)",
@@ -4025,7 +4034,6 @@
         "Webinar e-Invois Anjuran HASiL WP Putrajaya (Cheras) Bil. 31/2026",
         "16 Disember 2026 (Rabu)",
         "Tarikh tutup: 14 Disember 2026",
-        "Bil. 26/2026",
         "Taklimat e-Invois @ CIK Bil. 26/2026",
         "Bilik Cendana, Tingkat 11, Blok 8, CIK, Kompleks Bangunan Kerajaan Jalan TAH, KL",
         "Tarikh tutup: 11 Disember 2026",
@@ -4151,7 +4159,6 @@
         "Tarikh tutup: 16 November 2026",
         "Bil. 22/2026",
         "Webinar e-Invois @ HASiL Kelantan Bil. 22/2026",
-        "9:30am - 12:30pm",
         "Bil. 21/2026",
         "Webinar e-Invois Anjuran HASiL Sarawak Bil. 21/2026",
         "9:00am - 11:30am",
