@@ -162,7 +162,18 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
    `git add data reports && git commit -m "Tax A Minute for check run <run-id>: <N> generated"`,
    then `git push -u origin claude/cool-cerf-dsfp4z` (same retry rule as step 6).
    Finally, send the generated files to the user with SendUserFile and paste
-   each WhatsApp message into the chat. If generation fails for an update,
+   each WhatsApp message into the chat.
+
+   **Save to OneDrive.** Upload every generated Tax A Minute Word file to the
+   user's OneDrive **Tax-A-Min** folder (Desktop → Tax-A-Min) with the
+   Microsoft 365 connector's `sharepoint_upload_file`: driveId
+   `b!c72TvkM-p0iQSpPohUQim6-Rg752vbpMoHl0EhzLiXnwydZ5nc8WRab_iwwqHHQU`,
+   parentItemId `014X4HVWBXMOSNWD6ANVD2OXNGCBJAP3C5` (if that fails, find the
+   folder again with `sharepoint_folder_search` for "Tax-A-Min"). Pass the file
+   as a reference (`sha256:<hash>:<absolute path>`), `expectedBytes` set to the
+   file's size, and `conflictBehavior: replace`, so a revised version overwrites
+   the earlier one. Do the same whenever a Tax A Minute is revised. Give the
+   user the OneDrive link it returns; if the upload fails, say so. If generation fails for an update,
    say so and mark it `failed`; never invent its content.
 
 9. **Offer a comparison document for each revised document.** For every
