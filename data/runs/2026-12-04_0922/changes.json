@@ -1,0 +1,487 @@
+{
+  "run_id": "2026-12-04_0922",
+  "started_at": "2026-12-04T01:22:30.293Z",
+  "timezone": "Asia/Kuala_Lumpur",
+  "changed": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-e-invoice",
+      "section": "Pautan Popular > E-Invois",
+      "url": "https://www.hasil.gov.my/en/e-invois/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/rujukan-pelaksanaan-e-invois/soalan-lazim/",
+          "label": "General Frequently Asked Questions Download (1.31 MB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm-e-invoice-general-faqs.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/rujukan-pelaksanaan-e-invois/soalan-lazim/",
+          "label": "Aviation Download (216.82 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm_aviation-faqs.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/rujukan-pelaksanaan-e-invois/soalan-lazim/",
+          "label": "Financial Services, Pawnbroking, Stockbroking, Unit Trust & Money Changing Services Download (309.86 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/specific-faq-financial-services-stockbroking-and-unit-trust.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "ASTRO - Mix FM (23 November 2026) Understanding e-Invoice: Who Needs it and What’s New? Watch",
+          "href": "https://www.nama.com.my/radio_news/radioclip/einvc/20261123_r60_mix-mc_1.mp3"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Radio RTM - Johor FM (18 November 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=2hKggNEEClQ"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Radio RTM - Kedah FM (12 November 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=MG6YMRYY2WY"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Ruang Bicara di BERNAMA TV (5 November 2026) e-Invois: Memacu Transformasi Digital, Memperkukuh Pematuhan Demi Manfaat Untuk Semua Watch",
+          "href": "https://www.youtube.com/watch?v=FGQ8Uo2SZVU"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "BERNAMA Radio (21 October 2026) e-Invois: Transformasi Digital Ke Arah Pematuhan Cukai Yang Lebih Berkesan Watch",
+          "href": "https://www.youtube.com/watch?v=B8gzQgL-f9I"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Media Prima - Hot FM (15 October 2026) PKPS e-Invois: Memperkasa Pematuhan Secara Sukarela Watch",
+          "href": "https://www.youtube.com/watch?v=21viYXjvhx0"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Radio RTM - Melaka FM (12 October 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.nama.com.my/RADIO_NEWS/RADIOCLIP/EINVC/20261012_R60_MEL-GP_1.MP3"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Media Prima - Eight FM (8 October 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=uYmU7iJOz4U"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Radio RTM - Terengganu FM (5 October 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=H7EL_d_Ebn8"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Radio RTM - Negeri FM (21 September 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=E4ppYq6ok80"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Radio RTM - KL FM (18 September 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=-9EDAEQJq-8"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Radio RTM - Kelantan FM (15 September 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=JuT40WJ1bd4"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Radio RTM - Sarawak FM (28 August 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=bZLNoB60HAQ"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Radio RTM - Sabah FM (24 August 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=D9WVTHsJqrM"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Radio RTM - Perlis FM (21 August 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=OTOT3hRHnUY"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Radio RTM - Traxx FM (19 August 2026) e-Invoice: SVDP Promote Voluntary Compliance, What Businesses Need to Know? Watch",
+          "href": "https://www.youtube.com/watch?v=QTsge4G9eKA"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Bernama Radio (23 June 2026) e-Invois: Manfaat Pendigitalan Bagi Menyokong Inisiatif Praisi Maklumat Pelepasan Cukai Individu Watch",
+          "href": "https://www.youtube.com/watch?v=DOUmItLhPOE"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "IKIM FM (28 April 2026) e-Invois dan kemampanan cukai Watch",
+          "href": "https://www.youtube.com/watch?v=ocggfG3JQyE"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Apa Khabar Malaysia di Bernama TV (15 April 2026) Urus Mudah Perniagaan Dengan MyInvois e-POS Watch",
+          "href": "https://www.facebook.com/reel/1273117398329793"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Apa Khabar Malaysia di Bernama TV (17 March 2026) MyInvois: Platform Percuma untuk PMKS Watch",
+          "href": "https://www.facebook.com/BernamaTV/videos/1308288827806889/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Ruang Bicara di Bernama (10 February 2026) E-Invois: Antara Mitos, Realiti Dan Peluang Untuk PMKS Watch",
+          "href": "https://www.youtube.com/watch?v=BYwMDoB2jqs"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Pantau Agenda Reformasi - Astro Awani (29 January 2026) E-Invois: Pemangkin Transformasi Sistem Percukaian Negara Watch",
+          "href": "https://www.youtube.com/watch?v=JT0PJZCJg0o"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Ruang Bicara di Bernama (21 January 2026) e-Invois Dan Kemampanan Cukai Watch",
+          "href": "https://www.youtube.com/watch?v=5S00DFC_gb0"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Biz Malaysia di RTM (13 January 2026) e-Invois dan Kemampanan Cukai Watch",
+          "href": "https://www.youtube.com/watch?v=IU-Bt-OFsgk"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/rujukan-pelaksanaan-e-invois/soalan-lazim/",
+          "label": "General Frequently Asked Questions Updated Download (1.31 MB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm-e-invoice-general-faqs.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/rujukan-pelaksanaan-e-invois/soalan-lazim/",
+          "label": "Aviation Updated Download (216.82 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm_aviation-faqs.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/rujukan-pelaksanaan-e-invois/soalan-lazim/",
+          "label": "Financial Services, Pawnbroking, Stockbroking, Unit Trust & Money Changing Services Updated Download (309.86 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/specific-faq-financial-services-stockbroking-and-unit-trust.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Bernama Radio 23 June 2026 e-Invois: Manfaat Pendigitalan Bagi Menyokong Inisiatif Praisi Maklumat Pelepasan Cukai Individu Watch",
+          "href": "https://www.youtube.com/watch?v=DOUmItLhPOE"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "IKIM FM 28 April 2026 e-Invois dan kemampanan cukai Watch",
+          "href": "https://www.youtube.com/watch?v=ocggfG3JQyE"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Apa Khabar Malaysia di Bernama TV 15 April 2026 Urus Mudah Perniagaan Dengan MyInvois e-POS Watch",
+          "href": "https://www.facebook.com/reel/1273117398329793"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Apa Khabar Malaysia di Bernama TV 17 March 2026 MyInvois: Platform Percuma untuk PMKS Watch",
+          "href": "https://www.facebook.com/BernamaTV/videos/1308288827806889/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Ruang Bicara di Bernama 10 February 2026 E-Invois: Antara Mitos, Realiti Dan Peluang Untuk PMKS Watch",
+          "href": "https://www.youtube.com/watch?v=BYwMDoB2jqs"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Pantau Agenda Reformasi - Astro Awani 29 January 2026 E-Invois: Pemangkin Transformasi Sistem Percukaian Negara Watch",
+          "href": "https://www.youtube.com/watch?v=JT0PJZCJg0o"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Ruang Bicara di Bernama 21 January 2026 e-Invois Dan Kemampanan Cukai Watch",
+          "href": "https://www.youtube.com/watch?v=5S00DFC_gb0"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Biz Malaysia di RTM 13 January 2026 e-Invois dan Kemampanan Cukai Watch",
+          "href": "https://www.youtube.com/watch?v=IU-Bt-OFsgk"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-myinvois-epos",
+      "section": "Pautan Popular > MyInvois e-POS",
+      "url": "https://www.hasil.gov.my/en/myinvoisepos/mengenai-myinvois-e-pos/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "Expand All",
+          "href": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "Ambang Pengecualian Pelaksanaan e-Invois Dinaikkan (515.60 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260830-Kenyataan-Media-HASiL_AMBANG-PENGECUALIAN-E_INVOIS-DINAIKKAN.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "Program Khas Pengakuan Sukarela (PKPS) E-Invois (494.14 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260707_kenyataan-media-hasil-7-julai-2026-program-khas-pengakuan-sukarela-e-invois.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "e-Invois Perkukuh Pematuhan Cukai: 52,540 Pembayar Cukai Tampil Laporkan Pendapatan RM4.07 Bilion (501.26 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260620-kenyataan-media-hasil-e-invois-perkukuh-pematuhan-cukai.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "e-Invois Menyokong Inisiatif Praisi Maklumat Pelepasan Cukai Individu (506.71 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260509_kenyataan-media-hasil-9-mei-2026_einvois-menyokong-inisiatif-praisi-maklumat-pelepasan-cukai-individu.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "HASiL Kesan RM3.5 Bilion Pendapatan Tidak Lapor Berdasarkan Semakan Data e-Invois (511.77 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260427-kenyataan-media-hasil_hasil-kesan-rm35-bilion-pendapatan-tidak-lapor-berdasarkan-semakan-data-e-invois.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "HASiL Perkasa Digitalisasi PMKS Melalui Penganjuran Karnival PMKS Dan e-Invois (987.28 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260420-kenyataan-media-hasil-hasil-perkasa-digitalisasi-pmks-melalui-penganjuran-karnival-pmks-e-invois.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "Lembaga HASiL Dalam Negeri Malaysia Kesan RM1.4 Bilion Pendapatan Tidak Dilapor Hasil Semakan e-Invois (499.73 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260203_kenyataan-media-hasil-3-februari-2026-lhdn-kesan-rm14b-pendapatan-tidak-lapor-hasil-semakan-einvois.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "Tempoh Peralihan Tambahan Pelaksanaan e-Invois Fasa 4 dan Kelonggaran Pengeluaran e-Invois Disatukan Bagi Perniagaan Bahan Binaan (503.67 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260105_kenyataan-media-hasil-tempoh-peralihan-tambahan-e-invois-fasa-4.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "HASiL Perkukuh Pelaksanaan e-Invois Menerusi Sesi Libat Urus Strategik Bersama Dengan Komuniti Perniagaan (924.72 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20251222-kenyataan-media-hasil-sesi-libat-urus-hasil-bersama-dengan-persatuan-perdagangan.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "Rangka Kerja Semakan Pematuhan e-Invois Kini Di Portal Rasmi HASiL (492.50 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20251216-kenyataan-media-hasil-rke-semakan-pematuhan-einvois-di-portal-rasmi-hasil.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "HASiL Dekati Komuniti Perusahaan Mikro Kecil Dan Sederhana Menerusi Siri Kedua Program Jelajah Mega e-Invois 2025 (1.04 MB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20250923_kenyataan-media-hasil-23-sept-2025-hasil-dekati-komuniti-pmks-menerusi-siri-kedua-jelajah-e_invois.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "Kontinjen HASiL Semarakkan Semangat Kebangsaan, Teguh Mendukung Aspirasi Negara (1.10 MB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20250831-kenyataan-media-hasil-kontinjen-hasil-semarakkan-semangat-kebangsaan.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "HASiL Mengenal Pasti 5,800 Pembayar Cukai Gagal Patuh Berdasarkan Semakan e-Invois Yang Melibatkan Pendapatan Tidak Lapor Sebanyak RM484 Juta (473.31 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20250730_kenyataan-media-hasil-30-julai-2025_hasil-mengenalpasti-pembayar-cukai-tidak-patuh-berdasarkan-semakan-e-invois.pdf"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/",
+          "label": "Expand All Year 2026 List of Media Release 2026 9 January 2026 MyInvois e-POS: Reformasi Pendigitalan Perniagaan Selaras Dengan Pelaksanaan e-Invois Fasa 4 Mulai 1 Januari 2026 (507.92 KB) Year 2025 Year 2024 Year 2023 Year 2022",
+          "href": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-legislation",
+      "section": "Legislation (everything)",
+      "url": "https://www.hasil.gov.my/en/perundangan/akta/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/rangka-kerja/",
+          "label": "e-Invoice Compliance Review Framework (811.71 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/2.-e-invois-Compliance-Review-Framework-wef-15dis25.pdf"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/rangka-kerja/",
+          "label": "e-Invoice Compliance Review Framework (630.85 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20251215_rangka-kerja-semakan-pematuhan-e-invois.pdf"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-pengumuman",
+      "section": "Pengumuman (Announcements)",
+      "url": "https://customs.gov.my/ms/arkib/pengumuman",
+      "new_items": [
+        {
+          "page": "https://customs.gov.my/ms/arkib/pengumuman",
+          "label": "NOTIS KEPUTUSAN TAWARAN SEBUT HARGA PELUPUSAN ASET ALIH JABATAN KASTAM DIRAJA MALAYSIA NEGERI TERENGGANU BIL.10/2026",
+          "href": "https://www.customs.gov.my/ms/arkib/pengumuman/pengumuman/notis-keputusan-tawaran-sebut-harga-pelupusan-aset-alih-jabatan-kastam-diraja-malaysia-negeri-terengganu-bil-10-2026"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://customs.gov.my/ms/arkib/pengumuman",
+          "label": "KEPUTUSAN SEBUT HARGA SKRAP / TIDAK BOLEH DIDAFTAR KENDERAAN LUCUT HAK JABATAN KASTAM DIRAJA MALAYSIA NEGERI KELANTAN BIL. 1/2026",
+          "href": "https://www.customs.gov.my/ms/arkib/pengumuman/pengumuman/keputusan-sebut-harga-skrap-tidak-boleh-didaftar-kenderaan-lucut-hak-jabatan-kastam-diraja-malaysia-negeri-kelantan-bil-1-2026"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-ectim",
+      "section": "eCTIM (titles listed on the public home page; full text needs member sign-in)",
+      "url": "https://www.ctim.org.my/",
+      "new_items": [
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "testmordahead",
+          "href": "http://testmordahead.at/"
+        }
+      ],
+      "removed_items": [],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    }
+  ],
+  "unchanged": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-announcements-media",
+      "section": "Home > Kenyataan Media & Pengumuman (Media Statements & Announcements)",
+      "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-return-form-filing-programme",
+      "section": "Forms > Return Form Filing Programme",
+      "url": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-download-forms",
+      "section": "Forms > Download Forms (years listed per form category)",
+      "url": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-individu/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-transfer-pricing",
+      "section": "Transfer Pricing",
+      "url": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/"
+    },
+    {
+      "source": "Laws of Malaysia (AGC)",
+      "check_id": "lom-latest",
+      "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+      "url": "https://lom.agc.gov.my/index.php"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-latest-announcements",
+      "section": "Pengumuman Terkini (Latest Announcements)",
+      "url": "https://mysst.customs.gov.my/"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-announcements",
+      "section": "All announcements",
+      "url": "https://mysst.customs.gov.my/announcements/"
+    },
+    {
+      "source": "Ministry of Finance",
+      "check_id": "mof-news",
+      "section": "News (tax-relevant only)",
+      "url": "https://www.mof.gov.my/portal/en/news"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-berita-media",
+      "section": "Berita dan Media (News and Media)",
+      "url": "https://customs.gov.my/ms/arkib/liputan-media"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-prosedur",
+      "section": "Prosedur (left bar, Ketetapan Umum to Pekeliling Kewangan)",
+      "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-dt",
+      "section": "Technical News > Direct Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-it",
+      "section": "Technical News > Indirect Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-indirect-taxation-tc-it/"
+    },
+    {
+      "source": "MySToDS (Service Tax on Digital Services)",
+      "check_id": "mystods-bulletin",
+      "section": "Bulletin Board",
+      "url": "https://mystods.customs.gov.my/"
+    },
+    {
+      "source": "Rosli Dahlan Saravana Partnership (RDS) - Tax Focus",
+      "check_id": "rds-tax-focus",
+      "section": "Tax Focus publications (for the monthly update class)",
+      "url": "https://www.rdslawpartners.com/publications/categories/tax-focus"
+    },
+    {
+      "source": "MDEC - National e-Invoicing",
+      "check_id": "mdec-einvoicing",
+      "section": "New Updates (Peppol-Ready Solution)",
+      "url": "https://mdec.my/national-einvoicing"
+    },
+    {
+      "source": "MyTax portal (HASiL)",
+      "check_id": "mytax-announcements",
+      "section": "Announcement (bottom left of the site)",
+      "url": "https://mytax.hasil.gov.my/"
+    },
+    {
+      "source": "MIDA - Announcements & Media Releases",
+      "check_id": "mida-announcements",
+      "section": "Announcements & media releases (tax-relevant only)",
+      "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/"
+    }
+  ],
+  "baselined": [],
+  "needs_login": [],
+  "manual_check": [
+    {
+      "source": "HRD Corp - Circulars",
+      "check_id": "hrdcorp-circulars",
+      "section": "Circulars",
+      "url": "https://hrdcorp.gov.my/circulars",
+      "reason": ""
+    }
+  ],
+  "errors": [
+    {
+      "source": "Parliament of Malaysia - Dewan Rakyat bills",
+      "check_id": "parlimen-bills",
+      "section": "Bills (Income Tax Act and Finance Bills only)",
+      "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+      "error": "HTTP 502"
+    }
+  ],
+  "partial": [],
+  "finished_at": "2026-12-04T01:31:40.520Z"
+}

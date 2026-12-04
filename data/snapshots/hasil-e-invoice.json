@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-12-03T08:41:34.659Z",
+  "fetched_at": "2026-12-04T01:23:50.998Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -150,7 +150,7 @@
           "image": true
         },
         {
-          "label": "General Frequently Asked Questions Updated Download (1.31 MB)",
+          "label": "General Frequently Asked Questions Download (1.31 MB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm-e-invoice-general-faqs.pdf"
         },
         {
@@ -178,7 +178,7 @@
           "href": "https://www.hasil.gov.my/wp-content/uploads/specific-faq-insurance-and-takaful-1.pdf"
         },
         {
-          "label": "Aviation Updated Download (216.82 KB)",
+          "label": "Aviation Download (216.82 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm_aviation-faqs.pdf"
         },
         {
@@ -186,7 +186,7 @@
           "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm_tourism_faqs-1.pdf"
         },
         {
-          "label": "Financial Services, Pawnbroking, Stockbroking, Unit Trust & Money Changing Services Updated Download (309.86 KB)",
+          "label": "Financial Services, Pawnbroking, Stockbroking, Unit Trust & Money Changing Services Download (309.86 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/specific-faq-financial-services-stockbroking-and-unit-trust.pdf"
         },
         {
@@ -208,7 +208,6 @@
         "FAQ",
         "General",
         "General Frequently Asked Questions",
-        "Updated",
         "Download",
         "(1.31 MB)",
         "Industry (Specific)",
@@ -237,6 +236,7 @@
         "Watch",
         "MyInvois Portal",
         "MyInvois Portal FAQs",
+        "Updated",
         "(358.58 KB)"
       ]
     },
@@ -643,35 +643,99 @@
           "image": true
         },
         {
-          "label": "Bernama Radio 23 June 2026 e-Invois: Manfaat Pendigitalan Bagi Menyokong Inisiatif Praisi Maklumat Pelepasan Cukai Individu Watch",
+          "label": "ASTRO - Mix FM (23 November 2026) Understanding e-Invoice: Who Needs it and What’s New? Watch",
+          "href": "https://www.nama.com.my/radio_news/radioclip/einvc/20261123_r60_mix-mc_1.mp3"
+        },
+        {
+          "label": "Radio RTM - Johor FM (18 November 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=2hKggNEEClQ"
+        },
+        {
+          "label": "Radio RTM - Kedah FM (12 November 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=MG6YMRYY2WY"
+        },
+        {
+          "label": "Ruang Bicara di BERNAMA TV (5 November 2026) e-Invois: Memacu Transformasi Digital, Memperkukuh Pematuhan Demi Manfaat Untuk Semua Watch",
+          "href": "https://www.youtube.com/watch?v=FGQ8Uo2SZVU"
+        },
+        {
+          "label": "BERNAMA Radio (21 October 2026) e-Invois: Transformasi Digital Ke Arah Pematuhan Cukai Yang Lebih Berkesan Watch",
+          "href": "https://www.youtube.com/watch?v=B8gzQgL-f9I"
+        },
+        {
+          "label": "Media Prima - Hot FM (15 October 2026) PKPS e-Invois: Memperkasa Pematuhan Secara Sukarela Watch",
+          "href": "https://www.youtube.com/watch?v=21viYXjvhx0"
+        },
+        {
+          "label": "Radio RTM - Melaka FM (12 October 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.nama.com.my/RADIO_NEWS/RADIOCLIP/EINVC/20261012_R60_MEL-GP_1.MP3"
+        },
+        {
+          "label": "Media Prima - Eight FM (8 October 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=uYmU7iJOz4U"
+        },
+        {
+          "label": "Radio RTM - Terengganu FM (5 October 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=H7EL_d_Ebn8"
+        },
+        {
+          "label": "Radio RTM - Negeri FM (21 September 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=E4ppYq6ok80"
+        },
+        {
+          "label": "Radio RTM - KL FM (18 September 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=-9EDAEQJq-8"
+        },
+        {
+          "label": "Radio RTM - Kelantan FM (15 September 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=JuT40WJ1bd4"
+        },
+        {
+          "label": "Radio RTM - Sarawak FM (28 August 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=bZLNoB60HAQ"
+        },
+        {
+          "label": "Radio RTM - Sabah FM (24 August 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=D9WVTHsJqrM"
+        },
+        {
+          "label": "Radio RTM - Perlis FM (21 August 2026) e-Invois: Apa Yang Peniaga Perlu Tahu? Watch",
+          "href": "https://www.youtube.com/watch?v=OTOT3hRHnUY"
+        },
+        {
+          "label": "Radio RTM - Traxx FM (19 August 2026) e-Invoice: SVDP Promote Voluntary Compliance, What Businesses Need to Know? Watch",
+          "href": "https://www.youtube.com/watch?v=QTsge4G9eKA"
+        },
+        {
+          "label": "Bernama Radio (23 June 2026) e-Invois: Manfaat Pendigitalan Bagi Menyokong Inisiatif Praisi Maklumat Pelepasan Cukai Individu Watch",
           "href": "https://www.youtube.com/watch?v=DOUmItLhPOE"
         },
         {
-          "label": "IKIM FM 28 April 2026 e-Invois dan kemampanan cukai Watch",
+          "label": "IKIM FM (28 April 2026) e-Invois dan kemampanan cukai Watch",
           "href": "https://www.youtube.com/watch?v=ocggfG3JQyE"
         },
         {
-          "label": "Apa Khabar Malaysia di Bernama TV 15 April 2026 Urus Mudah Perniagaan Dengan MyInvois e-POS Watch",
+          "label": "Apa Khabar Malaysia di Bernama TV (15 April 2026) Urus Mudah Perniagaan Dengan MyInvois e-POS Watch",
           "href": "https://www.facebook.com/reel/1273117398329793"
         },
         {
-          "label": "Apa Khabar Malaysia di Bernama TV 17 March 2026 MyInvois: Platform Percuma untuk PMKS Watch",
+          "label": "Apa Khabar Malaysia di Bernama TV (17 March 2026) MyInvois: Platform Percuma untuk PMKS Watch",
           "href": "https://www.facebook.com/BernamaTV/videos/1308288827806889/"
         },
         {
-          "label": "Ruang Bicara di Bernama 10 February 2026 E-Invois: Antara Mitos, Realiti Dan Peluang Untuk PMKS Watch",
+          "label": "Ruang Bicara di Bernama (10 February 2026) E-Invois: Antara Mitos, Realiti Dan Peluang Untuk PMKS Watch",
           "href": "https://www.youtube.com/watch?v=BYwMDoB2jqs"
         },
         {
-          "label": "Pantau Agenda Reformasi - Astro Awani 29 January 2026 E-Invois: Pemangkin Transformasi Sistem Percukaian Negara Watch",
+          "label": "Pantau Agenda Reformasi - Astro Awani (29 January 2026) E-Invois: Pemangkin Transformasi Sistem Percukaian Negara Watch",
           "href": "https://www.youtube.com/watch?v=JT0PJZCJg0o"
         },
         {
-          "label": "Ruang Bicara di Bernama 21 January 2026 e-Invois Dan Kemampanan Cukai Watch",
+          "label": "Ruang Bicara di Bernama (21 January 2026) e-Invois Dan Kemampanan Cukai Watch",
           "href": "https://www.youtube.com/watch?v=5S00DFC_gb0"
         },
         {
-          "label": "Biz Malaysia di RTM 13 January 2026 e-Invois dan Kemampanan Cukai Watch",
+          "label": "Biz Malaysia di RTM (13 January 2026) e-Invois dan Kemampanan Cukai Watch",
           "href": "https://www.youtube.com/watch?v=IU-Bt-OFsgk"
         },
         {
@@ -764,22 +828,44 @@
         "e-Invoice",
         "Interview",
         "2026",
-        "Bernama Radio 23 June 2026",
-        "e-Invois: Manfaat Pendigitalan Bagi Menyokong Inisiatif Praisi Maklumat Pelepasan Cukai Individu",
+        "ASTRO - Mix FM (23 November 2026)",
+        "Understanding e-Invoice: Who Needs it and What’s New?",
         "Watch",
-        "IKIM FM 28 April 2026",
+        "Radio RTM - Johor FM (18 November 2026)",
+        "e-Invois: Apa Yang Peniaga Perlu Tahu?",
+        "Radio RTM - Kedah FM (12 November 2026)",
+        "Ruang Bicara di BERNAMA TV (5 November 2026)",
+        "e-Invois: Memacu Transformasi Digital, Memperkukuh Pematuhan Demi Manfaat Untuk Semua",
+        "BERNAMA Radio (21 October 2026)",
+        "e-Invois: Transformasi Digital Ke Arah Pematuhan Cukai Yang Lebih Berkesan",
+        "Media Prima - Hot FM (15 October 2026)",
+        "PKPS e-Invois: Memperkasa Pematuhan Secara Sukarela",
+        "Radio RTM - Melaka FM (12 October 2026)",
+        "Media Prima - Eight FM (8 October 2026)",
+        "Radio RTM - Terengganu FM (5 October 2026)",
+        "Radio RTM - Negeri FM (21 September 2026)",
+        "Radio RTM - KL FM (18 September 2026)",
+        "Radio RTM - Kelantan FM (15 September 2026)",
+        "Radio RTM - Sarawak FM (28 August 2026)",
+        "Radio RTM - Sabah FM (24 August 2026)",
+        "Radio RTM - Perlis FM (21 August 2026)",
+        "Radio RTM - Traxx FM (19 August 2026)",
+        "e-Invoice: SVDP Promote Voluntary Compliance, What Businesses Need to Know?",
+        "Bernama Radio (23 June 2026)",
+        "e-Invois: Manfaat Pendigitalan Bagi Menyokong Inisiatif Praisi Maklumat Pelepasan Cukai Individu",
+        "IKIM FM (28 April 2026)",
         "e-Invois dan kemampanan cukai",
-        "Apa Khabar Malaysia di Bernama TV 15 April 2026",
+        "Apa Khabar Malaysia di Bernama TV (15 April 2026)",
         "Urus Mudah Perniagaan Dengan MyInvois e-POS",
-        "Apa Khabar Malaysia di Bernama TV 17 March 2026",
+        "Apa Khabar Malaysia di Bernama TV (17 March 2026)",
         "MyInvois: Platform Percuma untuk PMKS",
-        "Ruang Bicara di Bernama 10 February 2026",
+        "Ruang Bicara di Bernama (10 February 2026)",
         "E-Invois: Antara Mitos, Realiti Dan Peluang Untuk PMKS",
-        "Pantau Agenda Reformasi - Astro Awani 29 January 2026",
+        "Pantau Agenda Reformasi - Astro Awani (29 January 2026)",
         "E-Invois: Pemangkin Transformasi Sistem Percukaian Negara",
-        "Ruang Bicara di Bernama 21 January 2026",
+        "Ruang Bicara di Bernama (21 January 2026)",
         "e-Invois Dan Kemampanan Cukai",
-        "Biz Malaysia di RTM 13 January 2026",
+        "Biz Malaysia di RTM (13 January 2026)",
         "e-Invois dan Kemampanan Cukai",
         "2025",
         "Temu Bual KPE HASiL di Selamat Pagi Malaysia 30 December 2025",

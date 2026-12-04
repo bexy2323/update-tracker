@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-myinvois-epos",
   "url": "https://www.hasil.gov.my/en/myinvoisepos/mengenai-myinvois-e-pos/",
-  "fetched_at": "2026-12-03T08:41:53.239Z",
+  "fetched_at": "2026-12-04T01:24:09.800Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/myinvoisepos/mengenai-myinvois-e-pos/",
@@ -101,16 +101,68 @@
           "image": true
         },
         {
-          "label": "Expand All Year 2026 List of Media Release 2026 9 January 2026 MyInvois e-POS: Reformasi Pendigitalan Perniagaan Selaras Dengan Pelaksanaan e-Invois Fasa 4 Mulai 1 Januari 2026 (507.92 KB) Year 2025 Year 2024 Year 2023 Year 2022",
+          "label": "Expand All",
           "href": "https://www.hasil.gov.my/en/myinvoisepos/komunikasi-dan-hebahan/kenyataan-media/"
+        },
+        {
+          "label": "Ambang Pengecualian Pelaksanaan e-Invois Dinaikkan (515.60 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260830-Kenyataan-Media-HASiL_AMBANG-PENGECUALIAN-E_INVOIS-DINAIKKAN.pdf"
+        },
+        {
+          "label": "Program Khas Pengakuan Sukarela (PKPS) E-Invois (494.14 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260707_kenyataan-media-hasil-7-julai-2026-program-khas-pengakuan-sukarela-e-invois.pdf"
+        },
+        {
+          "label": "e-Invois Perkukuh Pematuhan Cukai: 52,540 Pembayar Cukai Tampil Laporkan Pendapatan RM4.07 Bilion (501.26 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260620-kenyataan-media-hasil-e-invois-perkukuh-pematuhan-cukai.pdf"
+        },
+        {
+          "label": "e-Invois Menyokong Inisiatif Praisi Maklumat Pelepasan Cukai Individu (506.71 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260509_kenyataan-media-hasil-9-mei-2026_einvois-menyokong-inisiatif-praisi-maklumat-pelepasan-cukai-individu.pdf"
+        },
+        {
+          "label": "HASiL Kesan RM3.5 Bilion Pendapatan Tidak Lapor Berdasarkan Semakan Data e-Invois (511.77 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260427-kenyataan-media-hasil_hasil-kesan-rm35-bilion-pendapatan-tidak-lapor-berdasarkan-semakan-data-e-invois.pdf"
+        },
+        {
+          "label": "HASiL Perkasa Digitalisasi PMKS Melalui Penganjuran Karnival PMKS Dan e-Invois (987.28 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260420-kenyataan-media-hasil-hasil-perkasa-digitalisasi-pmks-melalui-penganjuran-karnival-pmks-e-invois.pdf"
+        },
+        {
+          "label": "Lembaga HASiL Dalam Negeri Malaysia Kesan RM1.4 Bilion Pendapatan Tidak Dilapor Hasil Semakan e-Invois (499.73 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260203_kenyataan-media-hasil-3-februari-2026-lhdn-kesan-rm14b-pendapatan-tidak-lapor-hasil-semakan-einvois.pdf"
         },
         {
           "label": "MyInvois e-POS: Reformasi Pendigitalan Perniagaan Selaras Dengan Pelaksanaan e-Invois Fasa 4 Mulai 1 Januari 2026 (507.92 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/20260109-kenyataan-media-hasil-myinvois-e-pos-reformasi-pendigitalan-perniagaan-selaras-dengan-pelaksanaan-e-invois-fasa-4-mulai-1-januari-2026.pdf"
         },
         {
+          "label": "Tempoh Peralihan Tambahan Pelaksanaan e-Invois Fasa 4 dan Kelonggaran Pengeluaran e-Invois Disatukan Bagi Perniagaan Bahan Binaan (503.67 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260105_kenyataan-media-hasil-tempoh-peralihan-tambahan-e-invois-fasa-4.pdf"
+        },
+        {
           "label": "1 Januari 2026: Reformasi Percukaian Negara Melangkah ke Fasa Baharu (540.01 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/20251231-kenyataan-media-hasil-reformasi-percukaian-negara-melangkah-ke-fasa-baharu.pdf"
+        },
+        {
+          "label": "HASiL Perkukuh Pelaksanaan e-Invois Menerusi Sesi Libat Urus Strategik Bersama Dengan Komuniti Perniagaan (924.72 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20251222-kenyataan-media-hasil-sesi-libat-urus-hasil-bersama-dengan-persatuan-perdagangan.pdf"
+        },
+        {
+          "label": "Rangka Kerja Semakan Pematuhan e-Invois Kini Di Portal Rasmi HASiL (492.50 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20251216-kenyataan-media-hasil-rke-semakan-pematuhan-einvois-di-portal-rasmi-hasil.pdf"
+        },
+        {
+          "label": "HASiL Dekati Komuniti Perusahaan Mikro Kecil Dan Sederhana Menerusi Siri Kedua Program Jelajah Mega e-Invois 2025 (1.04 MB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20250923_kenyataan-media-hasil-23-sept-2025-hasil-dekati-komuniti-pmks-menerusi-siri-kedua-jelajah-e_invois.pdf"
+        },
+        {
+          "label": "Kontinjen HASiL Semarakkan Semangat Kebangsaan, Teguh Mendukung Aspirasi Negara (1.10 MB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20250831-kenyataan-media-hasil-kontinjen-hasil-semarakkan-semangat-kebangsaan.pdf"
+        },
+        {
+          "label": "HASiL Mengenal Pasti 5,800 Pembayar Cukai Gagal Patuh Berdasarkan Semakan e-Invois Yang Melibatkan Pendapatan Tidak Lapor Sebanyak RM484 Juta (473.31 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20250730_kenyataan-media-hasil-30-julai-2025_hasil-mengenalpasti-pembayar-cukai-tidak-patuh-berdasarkan-semakan-e-invois.pdf"
         },
         {
           "label": "Pelaksanaan e-Invois HASiL Menuju Fasa Ketiga (720.58 KB)",
@@ -216,8 +268,24 @@
         "Expand All",
         "Year 2026",
         "List of Media Release 2026",
+        "30 August 2026",
+        "Ambang Pengecualian Pelaksanaan e-Invois Dinaikkan (515.60 KB)",
+        "7 July 2026",
+        "Program Khas Pengakuan Sukarela (PKPS) E-Invois (494.14 KB)",
+        "20 June 2026",
+        "e-Invois Perkukuh Pematuhan Cukai: 52,540 Pembayar Cukai Tampil Laporkan Pendapatan RM4.07 Bilion (501.26 KB)",
+        "9 May 2026",
+        "e-Invois Menyokong Inisiatif Praisi Maklumat Pelepasan Cukai Individu (506.71 KB)",
+        "27 April 2026",
+        "HASiL Kesan RM3.5 Bilion Pendapatan Tidak Lapor Berdasarkan Semakan Data e-Invois (511.77 KB)",
+        "20 April 2026",
+        "HASiL Perkasa Digitalisasi PMKS Melalui Penganjuran Karnival PMKS Dan e-Invois (987.28 KB)",
+        "3 February 2026",
+        "Lembaga HASiL Dalam Negeri Malaysia Kesan RM1.4 Bilion Pendapatan Tidak Dilapor Hasil Semakan e-Invois (499.73 KB)",
         "9 January 2026",
         "MyInvois e-POS: Reformasi Pendigitalan Perniagaan Selaras Dengan Pelaksanaan e-Invois Fasa 4 Mulai 1 Januari 2026 (507.92 KB)",
+        "5 January 2026",
+        "Tempoh Peralihan Tambahan Pelaksanaan e-Invois Fasa 4 dan Kelonggaran Pengeluaran e-Invois Disatukan Bagi Perniagaan Bahan Binaan (503.67 KB)",
         "Year 2025",
         "Year 2024",
         "Year 2023",
