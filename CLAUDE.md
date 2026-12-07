@@ -199,9 +199,12 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
       `!!HASIL websites/E-Invoice/...`), or list folders with `read_resource`
       on `file:///b!c72TvkM-p0iQSpPohUQim6-Rg752vbpMoHl0EhzLiXnwydZ5nc8WRab_iwwqHHQU/Desktop`.
       Use `read_resource` on a match to confirm from its text that it is the
-      right earlier version (title, "updated on" date). The connector reads
-      text only and cannot download the file, so tell the user the exact
-      Desktop path of the match and ask them to attach that file.
+      right earlier version (title, "updated on" date), then download the
+      original file with `read_resource` on its uri plus `?as=file` (e.g.
+      `file:///<driveId>/<itemId>?as=file`); the result gives the saved local
+      path to use as the "old version". Tell the user which Desktop file was
+      used (its full Desktop path). Only if the download fails, ask the user
+      to attach that file.
    3. If it still can't be found, ask the user to attach the old document. Do
       not compare against a guessed or different document.
    4. **New version:** the latest document found by the check (`link`).
