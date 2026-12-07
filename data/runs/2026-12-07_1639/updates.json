@@ -1,0 +1,14 @@
+[
+  {
+    "source": "MyTax portal (HASiL)",
+    "section": "Announcement (bottom left of the site)",
+    "title": "MyTax notice: e-Filing (e-Borang) for YA 2019 to close; YA 2019 and earlier must be filed on paper return forms",
+    "publication_date": "07/12/2026",
+    "change_type": "new",
+    "summary": "A new MyTax banner (Malay only) dated 7 December 2026 announces the closure of e-Borang access for Year of Assessment 2019 'mulai 1 Januari 2026' (from 1 January 2026, as printed; this date has already passed, so it may be a typo for 1 January 2027 and should be confirmed with HASiL). Returns for YA 2019 and earlier must then be submitted on paper return forms (Borang Nyata), downloadable from www.hasil.gov.my.",
+    "replaces": "",
+    "replaces_link": "",
+    "link": "https://mytax.hasil.gov.my/Api2/api/File/GetFile?bannerId=96",
+    "tax_a_minute": false
+  }
+]

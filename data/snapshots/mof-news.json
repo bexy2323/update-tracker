@@ -1,7 +1,7 @@
 {
   "check_id": "mof-news",
   "url": "https://www.mof.gov.my/portal/en/news",
-  "fetched_at": "2026-12-07T05:28:01.664Z",
+  "fetched_at": "2026-12-07T08:45:42.968Z",
   "pages": [
     {
       "url": "https://www.mof.gov.my/portal/en/news",
@@ -32,6 +32,30 @@
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/government-increases-allocation-to-strengthen-education-human-capital-on-pulau-tuba"
         },
         {
+          "label": "MyPesara Carnival Connects Pensioners With Agencies, Services, Business Opportunities Press Citations 05 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/mypesara-carnival-connects-pensioners-with-agencies-services-business-opportunities"
+        },
+        {
+          "label": "MyPesara Carnival Connects Pensioners With Agencies, Services, Business Opportunities",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/mypesara-carnival-connects-pensioners-with-agencies-services-business-opportunities"
+        },
+        {
+          "label": "Retirees' Welfare Remains Among Government Priorities - Amir Hamzah Press Citations 05 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/retirees-welfare-remains-among-government-priorities-amir-hamzah"
+        },
+        {
+          "label": "Retirees' Welfare Remains Among Government Priorities - Amir Hamzah",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/retirees-welfare-remains-among-government-priorities-amir-hamzah"
+        },
+        {
+          "label": "Amir Hamzah To Focus On Completing Tasks Before Term Ends On Dec 11 Press Citations 05 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/amir-hamzah-to-focus-on-completing-tasks-before-term-ends-on-dec-11"
+        },
+        {
+          "label": "Amir Hamzah To Focus On Completing Tasks Before Term Ends On Dec 11",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/amir-hamzah-to-focus-on-completing-tasks-before-term-ends-on-dec-11"
+        },
+        {
           "label": "Government Committed To Preventing Public Fund Leakages, Financial Scandals From Recurring Press Citations 03 December 2026",
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/government-committed-to-preventing-public-fund-leakages-financial-scandals-from-recurring"
         },
@@ -46,30 +70,6 @@
         {
           "label": "RON97, Non-subsidised RON95 And Diesel Prices Down – MOF",
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/ron97-non-subsidised-ron95-and-diesel-prices-down-mof"
-        },
-        {
-          "label": "Fitch Lifts Malaysia’s Outlook To 'Positive' For First Time In 18 Years -- Finance Ministry Press Citations 02 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/fitch-lifts-malaysias-outlook-to-positive-for-first-time-in-18-years-finance-ministry"
-        },
-        {
-          "label": "Fitch Lifts Malaysia’s Outlook To 'Positive' For First Time In 18 Years -- Finance Ministry",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/fitch-lifts-malaysias-outlook-to-positive-for-first-time-in-18-years-finance-ministry"
-        },
-        {
-          "label": "25,000 Employers Up EPF Contribution Beyond Statutory Rates — Amir Hamzah Press Citations 02 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/25-000-employers-up-epf-contribution-beyond-statutory-rates-amir-hamzah"
-        },
-        {
-          "label": "25,000 Employers Up EPF Contribution Beyond Statutory Rates — Amir Hamzah",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/25-000-employers-up-epf-contribution-beyond-statutory-rates-amir-hamzah"
-        },
-        {
-          "label": "Govt Looks Into Using EPF Account 2 Savings For MediAsas Contributions – Amir Hamzah Press Citations 02 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/govt-looks-into-using-epf-account-2-savings-for-mediasas-contributions-amir-hamzah"
-        },
-        {
-          "label": "Govt Looks Into Using EPF Account 2 Savings For MediAsas Contributions – Amir Hamzah",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/govt-looks-into-using-epf-account-2-savings-for-mediasas-contributions-amir-hamzah"
         },
         {
           "label": "Press Release",
@@ -185,13 +185,14 @@
         "Government Increases Allocation To Strengthen Education, Human Capital On Pulau Tuba",
         "Press Citations",
         "06 December 2026",
+        "MyPesara Carnival Connects Pensioners With Agencies, Services, Business Opportunities",
+        "05 December 2026",
+        "Retirees' Welfare Remains Among Government Priorities - Amir Hamzah",
+        "Amir Hamzah To Focus On Completing Tasks Before Term Ends On Dec 11",
         "Government Committed To Preventing Public Fund Leakages, Financial Scandals From Recurring",
         "03 December 2026",
         "RON97, Non-subsidised RON95 And Diesel Prices Down – MOF",
         "02 December 2026",
-        "Fitch Lifts Malaysia’s Outlook To 'Positive' For First Time In 18 Years -- Finance Ministry",
-        "25,000 Employers Up EPF Contribution Beyond Statutory Rates — Amir Hamzah",
-        "Govt Looks Into Using EPF Account 2 Savings For MediAsas Contributions – Amir Hamzah",
         "Press Release",
         "Photos",
         "Videos",

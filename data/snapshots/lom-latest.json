@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-07T05:27:39.090Z",
+  "fetched_at": "2026-12-07T08:45:16.815Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -34,6 +34,10 @@
         {
           "label": "Today 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec 01 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "P.U. (B) 505/2026 - NOTICE TO THIRD PARTIES",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTA1LzIwMjZ8ZjAwYzhjZDY2NWJlMzIxZWVmYzFmZTMyYjRiY2I5YWQ5MTIxNTVjNzNkNzQ2OGQzZDc1ZTk3NDUwYzA1YmNjOQ%3D%3D"
         },
         {
           "label": "P.U. (A) 404/2026 - FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SARAWAK) ORDER 2026",
@@ -136,6 +140,10 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
+          "label": "NOTICE TO THIRD PARTIES",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTA1LzIwMjZ8NmVhZDM4YTZkZjJjMDg4M2M4NDQ3ZmI0MzE2OWQ0MWI4ZmI3OGZhNmU1NWJmOWVkYWMyNGFkMzlhMTgzYmE5YQ%3D%3D"
+        },
+        {
           "label": "APPOINTMENT OF CHAIRMAN OF A DIVISION OF THE INDUSTRIAL COURT",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTA0LzIwMjZ8OGY0NjdlMDkwZGM4NzVkMDYzZmRkMmQyZjM1NWJhNWFkZTRhYzY1MGY2M2EyZDdlYmM1NThlZjU5M2JkYjViMQ%3D%3D"
         },
@@ -144,11 +152,7 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTAzLzIwMjZ8MjdhMDAzYWM4Yzk2N2Y5ZTFjMWVhM2NmZDQwZjhkM2NlMzY2NzA0MDAzMzY4ODE3ODcyYWMxNzRjZWZhOTA4OA%3D%3D"
         },
         {
-          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTAyLzIwMjZ8YTdkNzZjYzU3OWQzOTNmZTJhZjMzYzM4NGU1NDIwNDZhODFmNWUwN2VlZDQ1NmYwNGM4MDcxNWFlMDY0YWRlMA%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 504/2026 - APPOINTMENT OF CHAIRMAN OF A DIVISION OF THE INDUSTRIAL COURT P.U. (B) 503/2026 - NOTICE OF CONTESTED ELECTION LEGISLATIVE ASSEMBLY FOR THE STATE OF SARAWAK P.U. (B) 502/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
+          "label": "P.U. (B) 505/2026 - NOTICE TO THIRD PARTIES P.U. (B) 504/2026 - APPOINTMENT OF CHAIRMAN OF A DIVISION OF THE INDUSTRIAL COURT P.U. (B) 503/2026 - NOTICE OF CONTESTED ELECTION LEGISLATIVE ASSEMBLY FOR THE STATE OF SARAWAK See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -165,10 +169,11 @@
         "03 Dec",
         "02 Dec",
         "01 Dec",
+        "P.U. (B)",
+        "P.U. (B) 505/2026 - NOTICE TO THIRD PARTIES",
         "There is no record to display",
         "P.U. (A)",
         "P.U. (A) 404/2026 - FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SARAWAK) ORDER 2026",
-        "P.U. (B)",
         "P.U. (B) 504/2026 - APPOINTMENT OF CHAIRMAN OF A DIVISION OF THE INDUSTRIAL COURT",
         "P.U. (A) 403/2026 - INCOME TAX (ACCELERATED CAPITAL ALLOWANCE) (MACHINERY AND EQUIPMENT INCLUDING INFORMATION AND COMMUNICATION TECHNOLOGY EQUIPMENT) RULES 2026",
         "P.U. (B) 500/2026 - NOTICE TO THIRD PARTIES",
@@ -195,7 +200,7 @@
         "Top Hit (All Time)",
         "Views",
         "Top Hit (Weekly)",
-        "Act 164 854"
+        "Act 164 885"
       ]
     }
   ]
