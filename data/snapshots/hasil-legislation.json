@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-legislation",
   "url": "https://www.hasil.gov.my/en/perundangan/akta/",
-  "fetched_at": "2026-12-04T08:45:06.099Z",
+  "fetched_at": "2026-12-07T01:27:51.157Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/perundangan/akta/",
@@ -2388,6 +2388,10 @@
           "href": "https://www.hasil.gov.my/en/perundangan/kes-cukai/"
         },
         {
+          "label": "CKL v. Director General of Inland Revenue Case Report>> (232.90 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20261127-REVENEWS-CKL.pdf"
+        },
+        {
           "label": "THMSB v. Director General of Inland Revenue Case Report>> (308.41 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/20261113-REVENEWS-THMSB.pdf"
         },
@@ -3899,6 +3903,10 @@
         "Expand All",
         "List of Recent Tax Case",
         "Section Case Title Category Date Issued",
+        "Section 77 and Subsection 112(3) Income Tax Act 1967",
+        "CKL v. Director General of Inland Revenue",
+        "Case Report>> (232.90 KB)",
+        "Tax Appeal 04.12.2026",
         "Subsection 113(2) Income Tax Act 1967 & P.U.(A) 207/2006",
         "THMSB v. Director General of Inland Revenue",
         "Case Report>> (308.41 KB)",
