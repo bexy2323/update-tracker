@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-12-07T01:23:22.148Z",
+  "fetched_at": "2026-12-07T05:23:10.239Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -2461,6 +2461,10 @@
           "image": true
         },
         {
+          "label": "Bil. 27/2026 Webinar e-Invois Anjuran HASiL Sarawak Bil. 27/2026 29 Disember 2026 (Selasa) 9:00 am – 11:30 am Ms. Teams Tarikh tutup: 24 Disember 2026",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-sarawak-bil-27-2026/"
+        },
+        {
           "label": "Bil. 40/2026 Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 40/2026 29 Disember 2026 (Selasa) 10:00 am – 1:00 pm Webinar melalui Ms. Teams Tarikh tutup: 28 Disember 2026",
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-wp-kuala-lumpur-bil-40-2026/"
         },
@@ -4005,9 +4009,14 @@
         "Skip to content",
         "e-Invoice",
         "e-Invoice Events",
+        "Bil. 27/2026",
+        "Webinar e-Invois Anjuran HASiL Sarawak Bil. 27/2026",
+        "29 Disember 2026 (Selasa)",
+        "9:00 am – 11:30 am",
+        "Ms. Teams",
+        "Tarikh tutup: 24 Disember 2026",
         "Bil. 40/2026",
         "Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 40/2026",
-        "29 Disember 2026 (Selasa)",
         "10:00 am – 1:00 pm",
         "Webinar melalui Ms. Teams",
         "Tarikh tutup: 28 Disember 2026",
@@ -4015,7 +4024,6 @@
         "Webinar e-Invois Anjuran HASiL WP Putrajaya (Cheras) Bil. 32/2026",
         "22 Disember 2026 (Selasa)",
         "9:30 am – 12:30 pm",
-        "Ms. Teams",
         "Tarikh tutup: 20 Disember 2026",
         "Bil. 26/2026",
         "Webinar e-Invois Anjuran HASiL Sarawak Bil. 26/2026",
@@ -4028,7 +4036,6 @@
         "10:00 am – 12:00 pm",
         "Tarikh tutup: 16 Disember 2026",
         "Webinar e-Invois Anjuran HASiL Sarawak Bil. 25/2026",
-        "9:00 am – 11:30 am",
         "Tarikh tutup: 15 Disember 2026",
         "Bil. 31/2026",
         "Webinar e-Invois Anjuran HASiL WP Putrajaya (Cheras) Bil. 31/2026",
@@ -4077,7 +4084,6 @@
         "Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 36/2026",
         "3 Disember 2026 (Khamis)",
         "Tarikh tutup: 2 Disember 2026",
-        "Bil. 27/2026",
         "Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 60/2026",
         "Tarikh tutup: 1 Disember 2026",
         "Taklimat e-Invois Anjuran HASiL Perak (Ipoh) Bil. 27/2026",

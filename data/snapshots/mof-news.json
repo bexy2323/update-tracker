@@ -1,7 +1,7 @@
 {
   "check_id": "mof-news",
   "url": "https://www.mof.gov.my/portal/en/news",
-  "fetched_at": "2026-12-07T01:28:34.152Z",
+  "fetched_at": "2026-12-07T05:28:01.664Z",
   "pages": [
     {
       "url": "https://www.mof.gov.my/portal/en/news",
@@ -22,6 +22,14 @@
         {
           "label": "fas fa-sitemap",
           "href": "https://www.mof.gov.my/portal/en/site-map"
+        },
+        {
+          "label": "Government Increases Allocation To Strengthen Education, Human Capital On Pulau Tuba Press Citations 06 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/government-increases-allocation-to-strengthen-education-human-capital-on-pulau-tuba"
+        },
+        {
+          "label": "Government Increases Allocation To Strengthen Education, Human Capital On Pulau Tuba",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/government-increases-allocation-to-strengthen-education-human-capital-on-pulau-tuba"
         },
         {
           "label": "Government Committed To Preventing Public Fund Leakages, Financial Scandals From Recurring Press Citations 03 December 2026",
@@ -62,14 +70,6 @@
         {
           "label": "Govt Looks Into Using EPF Account 2 Savings For MediAsas Contributions – Amir Hamzah",
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/govt-looks-into-using-epf-account-2-savings-for-mediasas-contributions-amir-hamzah"
-        },
-        {
-          "label": "Tax Policies Alone Insufficient To Address Foreign E-commerce -- Amir Hamzah Press Citations 01 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/tax-policies-alone-insufficient-to-address-foreign-e-commerce-amir-hamzah"
-        },
-        {
-          "label": "Tax Policies Alone Insufficient To Address Foreign E-commerce -- Amir Hamzah",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/tax-policies-alone-insufficient-to-address-foreign-e-commerce-amir-hamzah"
         },
         {
           "label": "Press Release",
@@ -182,16 +182,16 @@
         "fas fa-sitemap",
         "Site Map",
         "NEWS & MEDIA",
-        "Government Committed To Preventing Public Fund Leakages, Financial Scandals From Recurring",
+        "Government Increases Allocation To Strengthen Education, Human Capital On Pulau Tuba",
         "Press Citations",
+        "06 December 2026",
+        "Government Committed To Preventing Public Fund Leakages, Financial Scandals From Recurring",
         "03 December 2026",
         "RON97, Non-subsidised RON95 And Diesel Prices Down – MOF",
         "02 December 2026",
         "Fitch Lifts Malaysia’s Outlook To 'Positive' For First Time In 18 Years -- Finance Ministry",
         "25,000 Employers Up EPF Contribution Beyond Statutory Rates — Amir Hamzah",
         "Govt Looks Into Using EPF Account 2 Savings For MediAsas Contributions – Amir Hamzah",
-        "Tax Policies Alone Insufficient To Address Foreign E-commerce -- Amir Hamzah",
-        "01 December 2026",
         "Press Release",
         "Photos",
         "Videos",
