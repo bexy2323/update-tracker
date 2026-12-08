@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-08T05:27:27.171Z",
+  "fetched_at": "2026-12-08T08:44:40.915Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -38,6 +38,10 @@
         {
           "label": "P.U. (B) 507/2026 - NOTICE TO THIRD PARTIES",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTA3LzIwMjZ8Y2Y0YWYxMjJjMzYzMDdmNzNhM2Q3ZmY1NTVjNDBhNmE5MzNmMWQ5NmE1Mjc1Yzc5NjE4NzNlNWY3MmE3ZDc1Nw%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 508/2026 - NOTICE TO THIRD PARTIES",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTA4LzIwMjZ8MTZkZDlkN2U1OTg4Yzc0OTU1NWFmNTZjYTg1ZTIwZWRlMDdiYjRhMGVkNGNlNDkwMTkwOTE2M2Q4ZWQ1ZmU0MA%3D%3D"
         },
         {
           "label": "P.U. (B) 505/2026 - NOTICE TO THIRD PARTIES",
@@ -129,6 +133,10 @@
         },
         {
           "label": "NOTICE TO THIRD PARTIES",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTA4LzIwMjZ8NDVkZmEwODgzNzI1N2UwYmY2NGM4ZjAxNzZmY2Y0MDhlOWFkNTgxY2MzNGExYzU1Zjg5NWMyOTZmODYyOTNkNg%3D%3D"
+        },
+        {
+          "label": "NOTICE TO THIRD PARTIES",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTA3LzIwMjZ8NzlhOTcwYmVkN2Y3NzNhYjdlNWI4ODQyY2Q0ZGZhMGM2Njg5NTU0YmFjNGIzMjA5ODg5NWY1N2E0OTAyNjZiMg%3D%3D"
         },
         {
@@ -136,20 +144,12 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTA2LzIwMjZ8MjdiNTNmMTgyODg5MzEzY2ExZjVkOTQ4ZjNkNzljZDQ0NGQ2MjRhNWM2MzBjMTJmNDAwNTYyNTBhMTRmODZhYg%3D%3D"
         },
         {
-          "label": "NOTICE TO THIRD PARTIES",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTA1LzIwMjZ8NmVhZDM4YTZkZjJjMDg4M2M4NDQ3ZmI0MzE2OWQ0MWI4ZmI3OGZhNmU1NWJmOWVkYWMyNGFkMzlhMTgzYmE5YQ%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 507/2026 - NOTICE TO THIRD PARTIES P.U. (B) 506/2026 - AMENDMENT OF FEES PRESCRIBED PURSUANT TO SECTION 140 P.U. (B) 505/2026 - NOTICE TO THIRD PARTIES See All...",
+          "label": "P.U. (B) 508/2026 - NOTICE TO THIRD PARTIES P.U. (B) 507/2026 - NOTICE TO THIRD PARTIES P.U. (B) 506/2026 - AMENDMENT OF FEES PRESCRIBED PURSUANT TO SECTION 140 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
           "label": "FEDERAL CONSTITUTION",
           "href": "https://lom.agc.gov.my/federal-constitution.php"
-        },
-        {
-          "label": "P.U. (A) 403/2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDAzLzIwMjZ8YzJkYWNhN2I1M2VjZTYyZGY3ODExYzgwMjYxZmI4OWMzNzcyOWFmODk3NWFlY2FmNzJkNjBiMTFlZWE5ZTEwMA%3D%3D"
         }
       ],
       "lines": [
@@ -163,6 +163,7 @@
         "02 Dec",
         "P.U. (B)",
         "P.U. (B) 507/2026 - NOTICE TO THIRD PARTIES",
+        "P.U. (B) 508/2026 - NOTICE TO THIRD PARTIES",
         "P.U. (B) 505/2026 - NOTICE TO THIRD PARTIES",
         "P.U. (B) 506/2026 - AMENDMENT OF FEES PRESCRIBED PURSUANT TO SECTION 140",
         "There is no record to display",
@@ -189,8 +190,7 @@
         "List of P.U. (B)",
         "Top Hit (All Time)",
         "Views",
-        "Top Hit (Weekly)",
-        "P.U. (A) 403/2026 942"
+        "Top Hit (Weekly)"
       ]
     }
   ]
