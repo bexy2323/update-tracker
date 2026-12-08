@@ -1,7 +1,7 @@
 {
   "check_id": "mof-news",
   "url": "https://www.mof.gov.my/portal/en/news",
-  "fetched_at": "2026-12-07T08:45:42.968Z",
+  "fetched_at": "2026-12-08T01:28:14.870Z",
   "pages": [
     {
       "url": "https://www.mof.gov.my/portal/en/news",
@@ -24,12 +24,36 @@
           "href": "https://www.mof.gov.my/portal/en/site-map"
         },
         {
+          "label": "Anwar: Health Ministry Enforcement Allowance Increased To RM300 Press Citations 07 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/anwar-health-ministry-enforcement-allowance-increased-to-rm300"
+        },
+        {
+          "label": "Anwar: Health Ministry Enforcement Allowance Increased To RM300",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/anwar-health-ministry-enforcement-allowance-increased-to-rm300"
+        },
+        {
+          "label": "No Country Dares To Offer Petrol At M’sia’s Low Price - PM Anwar Press Citations 06 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/no-country-dares-to-offer-petrol-at-msias-low-price-pm-anwar"
+        },
+        {
+          "label": "No Country Dares To Offer Petrol At M’sia’s Low Price - PM Anwar",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/no-country-dares-to-offer-petrol-at-msias-low-price-pm-anwar"
+        },
+        {
           "label": "Government Increases Allocation To Strengthen Education, Human Capital On Pulau Tuba Press Citations 06 December 2026",
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/government-increases-allocation-to-strengthen-education-human-capital-on-pulau-tuba"
         },
         {
           "label": "Government Increases Allocation To Strengthen Education, Human Capital On Pulau Tuba",
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/government-increases-allocation-to-strengthen-education-human-capital-on-pulau-tuba"
+        },
+        {
+          "label": "Perak Fishermen To Receive RM11.9 mln In Govt Aid, Incentives - Anwar Press Citations 05 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/perak-fishermen-to-receive-rm11-9-mln-in-govt-aid-incentives-anwar"
+        },
+        {
+          "label": "Perak Fishermen To Receive RM11.9 mln In Govt Aid, Incentives - Anwar",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/perak-fishermen-to-receive-rm11-9-mln-in-govt-aid-incentives-anwar"
         },
         {
           "label": "MyPesara Carnival Connects Pensioners With Agencies, Services, Business Opportunities Press Citations 05 December 2026",
@@ -46,30 +70,6 @@
         {
           "label": "Retirees' Welfare Remains Among Government Priorities - Amir Hamzah",
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/retirees-welfare-remains-among-government-priorities-amir-hamzah"
-        },
-        {
-          "label": "Amir Hamzah To Focus On Completing Tasks Before Term Ends On Dec 11 Press Citations 05 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/amir-hamzah-to-focus-on-completing-tasks-before-term-ends-on-dec-11"
-        },
-        {
-          "label": "Amir Hamzah To Focus On Completing Tasks Before Term Ends On Dec 11",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/amir-hamzah-to-focus-on-completing-tasks-before-term-ends-on-dec-11"
-        },
-        {
-          "label": "Government Committed To Preventing Public Fund Leakages, Financial Scandals From Recurring Press Citations 03 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/government-committed-to-preventing-public-fund-leakages-financial-scandals-from-recurring"
-        },
-        {
-          "label": "Government Committed To Preventing Public Fund Leakages, Financial Scandals From Recurring",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/government-committed-to-preventing-public-fund-leakages-financial-scandals-from-recurring"
-        },
-        {
-          "label": "RON97, Non-subsidised RON95 And Diesel Prices Down – MOF Press Citations 02 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/ron97-non-subsidised-ron95-and-diesel-prices-down-mof"
-        },
-        {
-          "label": "RON97, Non-subsidised RON95 And Diesel Prices Down – MOF",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/ron97-non-subsidised-ron95-and-diesel-prices-down-mof"
         },
         {
           "label": "Press Release",
@@ -182,17 +182,16 @@
         "fas fa-sitemap",
         "Site Map",
         "NEWS & MEDIA",
-        "Government Increases Allocation To Strengthen Education, Human Capital On Pulau Tuba",
+        "Anwar: Health Ministry Enforcement Allowance Increased To RM300",
         "Press Citations",
+        "07 December 2026",
+        "No Country Dares To Offer Petrol At M’sia’s Low Price - PM Anwar",
         "06 December 2026",
-        "MyPesara Carnival Connects Pensioners With Agencies, Services, Business Opportunities",
+        "Government Increases Allocation To Strengthen Education, Human Capital On Pulau Tuba",
+        "Perak Fishermen To Receive RM11.9 mln In Govt Aid, Incentives - Anwar",
         "05 December 2026",
+        "MyPesara Carnival Connects Pensioners With Agencies, Services, Business Opportunities",
         "Retirees' Welfare Remains Among Government Priorities - Amir Hamzah",
-        "Amir Hamzah To Focus On Completing Tasks Before Term Ends On Dec 11",
-        "Government Committed To Preventing Public Fund Leakages, Financial Scandals From Recurring",
-        "03 December 2026",
-        "RON97, Non-subsidised RON95 And Diesel Prices Down – MOF",
-        "02 December 2026",
         "Press Release",
         "Photos",
         "Videos",

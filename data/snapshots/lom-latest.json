@@ -1,43 +1,47 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-07T08:45:16.815Z",
+  "fetched_at": "2026-12-08T01:27:52.379Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
       "title": "Malaysia Federal Legislation",
       "items": [
         {
-          "label": "Today 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec 01 Dec",
+          "label": "Today 07 Dec 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-1"
         },
         {
-          "label": "Today 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec 01 Dec",
+          "label": "Today 07 Dec 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-2"
         },
         {
-          "label": "Today 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec 01 Dec",
+          "label": "Today 07 Dec 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-3"
         },
         {
-          "label": "Today 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec 01 Dec",
+          "label": "Today 07 Dec 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-4"
         },
         {
-          "label": "Today 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec 01 Dec",
+          "label": "Today 07 Dec 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-5"
         },
         {
-          "label": "Today 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec 01 Dec",
+          "label": "Today 07 Dec 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-6"
         },
         {
-          "label": "Today 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec 01 Dec",
+          "label": "Today 07 Dec 06 Dec 05 Dec 04 Dec 03 Dec 02 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
         },
         {
           "label": "P.U. (B) 505/2026 - NOTICE TO THIRD PARTIES",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTA1LzIwMjZ8ZjAwYzhjZDY2NWJlMzIxZWVmYzFmZTMyYjRiY2I5YWQ5MTIxNTVjNzNkNzQ2OGQzZDc1ZTk3NDUwYzA1YmNjOQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 506/2026 - AMENDMENT OF FEES PRESCRIBED PURSUANT TO SECTION 140",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTA2LzIwMjZ8YTIwNmZlOGUyMWFjNTJhZTBjODFjMjdjOWVhMTIzOWExYzJhODYwMzBmODIyOTE4MjUxMGIyZjdhMmE5OWRhOQ%3D%3D"
         },
         {
           "label": "P.U. (A) 404/2026 - FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SARAWAK) ORDER 2026",
@@ -70,26 +74,6 @@
         {
           "label": "P.U. (B) 499/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDk5LzIwMjZ8ODdmMTkyMmI0NWNhMThhYjI0NzQ5YzE0NTM2MmJjMzRiM2MxMGY2OWJhNjYyMGEyNzYyMjgyZTM0ZDM1ZGYxOQ%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 401/2026 - FEDERAL ROADS (WEST MALAYSIA) (AMENDMENT) (NO. 6) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDAxLzIwMjZ8ZjFhZDBlNDYzODA5NTFkYjY0MDBhYzNiZWI3Y2JiNWQyM2Q5YjQ4N2FiYjhlMDY4MzlkZWQyNDJlMjc4YjlkNg%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 402/2026 - LOCAL SPEED LIMIT (FEDERAL ROADS) (WEST MALAYSIA) (AMENDMENT) (NO. 3) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDAyLzIwMjZ8YjlmMGUyMGM0NzdlYjZlOTA5MTBmYjZmNTIyZmM3YmFiYmJlYTU0ZDBhNmNlYWYxMmIxYzQzOGE0OTM0Y2YyNg%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 496/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDk2LzIwMjZ8MGI1YTczM2UzNWFiYjBiNDZmYzgyZTg5YzNmMjBlYmY3OWQyOTdjZTljYjg1Nzc5NzQyN2RkMzk3YmVkNGZjZg%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 497/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDk3LzIwMjZ8YTAyMjkzNmI4ZTE1YmRlMjM0MDQ1MzU5YjQyMjU1ZGE1Nzc0ZDEzOGJkNDQ1NWRkZDYyY2E5NTkxNGRjYTNhYQ%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 498/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNDk4LzIwMjZ8YjA4NmE4NDMxYmQzZDg3YTUyODhkOTk3YjZlMWIzNGEyYWNmMzI4YWE3MWZmOThhYTM4MTA5OGVmNWRmOTgzOA%3D%3D"
         },
         {
           "label": "SOCIAL WORK PROFESSION ACT 2026",
@@ -140,6 +124,10 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
+          "label": "AMENDMENT OF FEES PRESCRIBED PURSUANT TO SECTION 140",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTA2LzIwMjZ8MjdiNTNmMTgyODg5MzEzY2ExZjVkOTQ4ZjNkNzljZDQ0NGQ2MjRhNWM2MzBjMTJmNDAwNTYyNTBhMTRmODZhYg%3D%3D"
+        },
+        {
           "label": "NOTICE TO THIRD PARTIES",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTA1LzIwMjZ8NmVhZDM4YTZkZjJjMDg4M2M4NDQ3ZmI0MzE2OWQ0MWI4ZmI3OGZhNmU1NWJmOWVkYWMyNGFkMzlhMTgzYmE5YQ%3D%3D"
         },
@@ -148,30 +136,31 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTA0LzIwMjZ8OGY0NjdlMDkwZGM4NzVkMDYzZmRkMmQyZjM1NWJhNWFkZTRhYzY1MGY2M2EyZDdlYmM1NThlZjU5M2JkYjViMQ%3D%3D"
         },
         {
-          "label": "NOTICE OF CONTESTED ELECTION LEGISLATIVE ASSEMBLY FOR THE STATE OF SARAWAK",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTAzLzIwMjZ8MjdhMDAzYWM4Yzk2N2Y5ZTFjMWVhM2NmZDQwZjhkM2NlMzY2NzA0MDAzMzY4ODE3ODcyYWMxNzRjZWZhOTA4OA%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 505/2026 - NOTICE TO THIRD PARTIES P.U. (B) 504/2026 - APPOINTMENT OF CHAIRMAN OF A DIVISION OF THE INDUSTRIAL COURT P.U. (B) 503/2026 - NOTICE OF CONTESTED ELECTION LEGISLATIVE ASSEMBLY FOR THE STATE OF SARAWAK See All...",
+          "label": "P.U. (B) 506/2026 - AMENDMENT OF FEES PRESCRIBED PURSUANT TO SECTION 140 P.U. (B) 505/2026 - NOTICE TO THIRD PARTIES P.U. (B) 504/2026 - APPOINTMENT OF CHAIRMAN OF A DIVISION OF THE INDUSTRIAL COURT See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
           "label": "FEDERAL CONSTITUTION",
           "href": "https://lom.agc.gov.my/federal-constitution.php"
+        },
+        {
+          "label": "P.U. (A) 403/2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDAzLzIwMjZ8YzJkYWNhN2I1M2VjZTYyZGY3ODExYzgwMjYxZmI4OWMzNzcyOWFmODk3NWFlY2FmNzJkNjBiMTFlZWE5ZTEwMA%3D%3D"
         }
       ],
       "lines": [
         "What's New",
         "Today",
+        "07 Dec",
         "06 Dec",
         "05 Dec",
         "04 Dec",
         "03 Dec",
         "02 Dec",
-        "01 Dec",
+        "There is no record to display",
         "P.U. (B)",
         "P.U. (B) 505/2026 - NOTICE TO THIRD PARTIES",
-        "There is no record to display",
+        "P.U. (B) 506/2026 - AMENDMENT OF FEES PRESCRIBED PURSUANT TO SECTION 140",
         "P.U. (A)",
         "P.U. (A) 404/2026 - FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SARAWAK) ORDER 2026",
         "P.U. (B) 504/2026 - APPOINTMENT OF CHAIRMAN OF A DIVISION OF THE INDUSTRIAL COURT",
@@ -181,11 +170,6 @@
         "P.U. (B) 502/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 503/2026 - NOTICE OF CONTESTED ELECTION LEGISLATIVE ASSEMBLY FOR THE STATE OF SARAWAK",
         "P.U. (B) 499/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
-        "P.U. (A) 401/2026 - FEDERAL ROADS (WEST MALAYSIA) (AMENDMENT) (NO. 6) ORDER 2026",
-        "P.U. (A) 402/2026 - LOCAL SPEED LIMIT (FEDERAL ROADS) (WEST MALAYSIA) (AMENDMENT) (NO. 3) ORDER 2026",
-        "P.U. (B) 496/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
-        "P.U. (B) 497/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
-        "P.U. (B) 498/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "Principal Act",
         "Act 888 - SOCIAL WORK PROFESSION ACT 2026",
         "Act 887 - STATISTICS ACT 2026",
@@ -196,11 +180,12 @@
         "Act A1801 - COMPETITION COMMISSION (AMENDMENT) ACT 2026",
         "Act A1800 - COMPETITION (AMENDMENT) ACT 2026",
         "List of P.U. (A)",
+        "P.U. (A) 402/2026 - LOCAL SPEED LIMIT (FEDERAL ROADS) (WEST MALAYSIA) (AMENDMENT) (NO. 3) ORDER 2026",
         "List of P.U. (B)",
         "Top Hit (All Time)",
         "Views",
         "Top Hit (Weekly)",
-        "Act 164 885"
+        "P.U. (A) 403/2026 875"
       ]
     }
   ]
