@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-12-08T08:40:18.797Z",
+  "fetched_at": "2026-12-09T01:23:18.108Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -2461,6 +2461,10 @@
           "image": true
         },
         {
+          "label": "Bil. 1/2027 Webinar e-Invois Anjuran HASiL Perak Bil. 1/2027 14 Januari 2027 (Khamis) 10:00 am – 12:00 pm Webinar melalui Ms. Teams Tarikh tutup: 11 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-perak-bil-1-2027/"
+        },
+        {
           "label": "Bil. 27/2026 Webinar e-Invois Anjuran HASiL Sarawak Bil. 27/2026 29 Disember 2026 (Selasa) 9:00 am – 11:30 am Ms. Teams Tarikh tutup: 24 Disember 2026",
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-sarawak-bil-27-2026/"
         },
@@ -4009,6 +4013,12 @@
         "Skip to content",
         "e-Invoice",
         "e-Invoice Events",
+        "Bil. 1/2027",
+        "Webinar e-Invois Anjuran HASiL Perak Bil. 1/2027",
+        "14 Januari 2027 (Khamis)",
+        "10:00 am – 12:00 pm",
+        "Webinar melalui Ms. Teams",
+        "Tarikh tutup: 11 Januari 2027",
         "Bil. 27/2026",
         "Webinar e-Invois Anjuran HASiL Sarawak Bil. 27/2026",
         "29 Disember 2026 (Selasa)",
@@ -4018,7 +4028,6 @@
         "Bil. 40/2026",
         "Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 40/2026",
         "10:00 am – 1:00 pm",
-        "Webinar melalui Ms. Teams",
         "Tarikh tutup: 28 Disember 2026",
         "Bil. 32/2026",
         "Webinar e-Invois Anjuran HASiL WP Putrajaya (Cheras) Bil. 32/2026",
@@ -4033,7 +4042,6 @@
         "Bil. 25/2026",
         "Webinar e-Invois @ Negeri Sembilan Bil. 25/2026",
         "17 Disember 2026 (Khamis)",
-        "10:00 am – 12:00 pm",
         "Tarikh tutup: 16 Disember 2026",
         "Webinar e-Invois Anjuran HASiL Sarawak Bil. 25/2026",
         "Tarikh tutup: 15 Disember 2026",
