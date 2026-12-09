@@ -1,0 +1,207 @@
+{
+  "run_id": "2026-12-09_1321",
+  "started_at": "2026-12-09T05:21:48.588Z",
+  "timezone": "Asia/Kuala_Lumpur",
+  "changed": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-e-invoice",
+      "section": "Pautan Popular > E-Invois",
+      "url": "https://www.hasil.gov.my/en/e-invois/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "【大马人一定要知道！🔥】『e-Invoice』8月1日正式上路！谁要开？谁不用开？怎样开？一文看懂6个关于电子发票的Q&A",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20240725_noodou_-%E5%A4%A7%E9%A9%AC%E4%BA%BA%E4%B8%80%E5%AE%9A%E8%A6%81%E7%9F%A5%E9%81%93-e-invoice-8%E6%9C%881%E6%97%A5%E6%AD%A3%E5%BC%8F%E4%B8%8A%E8%B7%AF-%E8%B0%81%E8%A6%81%E5%BC%80-%E8%B0%81%E4%B8%8D%E7%94%A8%E5%BC%80-%E6%80%8E%E6%A0%B7%E5%BC%80-%E4%B8%80%E6%96%87%E7%9C%8B%E6%87%826%E4%B8%AA%E5%85%B3%E4%BA%8E%E7%94%B5%E5%AD%90%E5%8F%91%E7%A5%A8%E7%9A/xBF.pdf"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "【大马人一定要知道！】『e-Invoice』8月1日正式上路！谁要开？谁不用开？怎样开？一文看懂6个关于电子发票的Q&A",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20240725_noodou_-%E5%A4%A7%E9%A9%AC%E4%BA%BA%E4%B8%80%E5%AE%9A%E8%A6%81%E7%9F%A5%E9%81%93-e-invoice-8%E6%9C%881%E6%97%A5%E6%AD%A3%E5%BC%8F%E4%B8%8A%E8%B7%AF-%E8%B0%81%E8%A6%81%E5%BC%80-%E8%B0%81%E4%B8%8D%E7%94%A8%E5%BC%80-%E6%80%8E%E6%A0%B7%E5%BC%80-%E4%B8%80%E6%96%87%E7%9C%8B%E6%87%826%E4%B8%AA%E5%85%B3%E4%BA%8E%E7%94%B5%E5%AD%90%E5%8F%91%E7%A5%A8%E7%9A/xBF.pdf"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-ectim",
+      "section": "eCTIM (titles listed on the public home page; full text needs member sign-in)",
+      "url": "https://www.ctim.org.my/",
+      "new_items": [
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "RMCD - Service Tax Policy No. 7/2026 - Business-to-Business (B2B) Service Tax Exemption on Rental or Leasing Services (07122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F2123%2F277fb0b31970f25b3e50b7c6141b370b.pdf"
+        },
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "e-CTIM TECH-DT 103-2026 - Income Tax (Accelerated Capital Allowance) (Machinery and Equipment including ICT) Rules 2026 [P.U. (A) 403-2026].pdf",
+          "href": "https://www.ctim.org.my/"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "HASiL Media Release - Layanan Duti Setem bagi Purchase Order dan Sebut Harga (29112026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2Ff0cec9d26637bb3d0829fb300301c9d3.pdf"
+        },
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "e-CTIM TECH-IT 48-2026 - Implementation of Customs Tax Appeal Application Filing System (eCATch) at the Customs Appeal Tribunal.pdf",
+          "href": "https://www.ctim.org.my/"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    }
+  ],
+  "unchanged": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-announcements-media",
+      "section": "Home > Kenyataan Media & Pengumuman (Media Statements & Announcements)",
+      "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-myinvois-epos",
+      "section": "Pautan Popular > MyInvois e-POS",
+      "url": "https://www.hasil.gov.my/en/myinvoisepos/mengenai-myinvois-e-pos/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-return-form-filing-programme",
+      "section": "Forms > Return Form Filing Programme",
+      "url": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-download-forms",
+      "section": "Forms > Download Forms (years listed per form category)",
+      "url": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-individu/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-legislation",
+      "section": "Legislation (everything)",
+      "url": "https://www.hasil.gov.my/en/perundangan/akta/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-transfer-pricing",
+      "section": "Transfer Pricing",
+      "url": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/"
+    },
+    {
+      "source": "Laws of Malaysia (AGC)",
+      "check_id": "lom-latest",
+      "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+      "url": "https://lom.agc.gov.my/index.php"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-latest-announcements",
+      "section": "Pengumuman Terkini (Latest Announcements)",
+      "url": "https://mysst.customs.gov.my/"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-announcements",
+      "section": "All announcements",
+      "url": "https://mysst.customs.gov.my/announcements/"
+    },
+    {
+      "source": "Ministry of Finance",
+      "check_id": "mof-news",
+      "section": "News (tax-relevant only)",
+      "url": "https://www.mof.gov.my/portal/en/news"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-pengumuman",
+      "section": "Pengumuman (Announcements)",
+      "url": "https://customs.gov.my/ms/arkib/pengumuman"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-berita-media",
+      "section": "Berita dan Media (News and Media)",
+      "url": "https://customs.gov.my/ms/arkib/liputan-media"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-prosedur",
+      "section": "Prosedur (left bar, Ketetapan Umum to Pekeliling Kewangan)",
+      "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-dt",
+      "section": "Technical News > Direct Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-it",
+      "section": "Technical News > Indirect Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-indirect-taxation-tc-it/"
+    },
+    {
+      "source": "MySToDS (Service Tax on Digital Services)",
+      "check_id": "mystods-bulletin",
+      "section": "Bulletin Board",
+      "url": "https://mystods.customs.gov.my/"
+    },
+    {
+      "source": "Rosli Dahlan Saravana Partnership (RDS) - Tax Focus",
+      "check_id": "rds-tax-focus",
+      "section": "Tax Focus publications (for the monthly update class)",
+      "url": "https://www.rdslawpartners.com/publications/categories/tax-focus"
+    },
+    {
+      "source": "MDEC - National e-Invoicing",
+      "check_id": "mdec-einvoicing",
+      "section": "New Updates (Peppol-Ready Solution)",
+      "url": "https://mdec.my/national-einvoicing"
+    },
+    {
+      "source": "MyTax portal (HASiL)",
+      "check_id": "mytax-announcements",
+      "section": "Announcement (bottom left of the site)",
+      "url": "https://mytax.hasil.gov.my/"
+    },
+    {
+      "source": "MIDA - Announcements & Media Releases",
+      "check_id": "mida-announcements",
+      "section": "Announcements & media releases (tax-relevant only)",
+      "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/"
+    }
+  ],
+  "baselined": [],
+  "needs_login": [],
+  "manual_check": [
+    {
+      "source": "HRD Corp - Circulars",
+      "check_id": "hrdcorp-circulars",
+      "section": "Circulars",
+      "url": "https://hrdcorp.gov.my/circulars",
+      "reason": ""
+    }
+  ],
+  "errors": [
+    {
+      "source": "Parliament of Malaysia - Dewan Rakyat bills",
+      "check_id": "parlimen-bills",
+      "section": "Bills (Income Tax Act and Finance Bills only)",
+      "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+      "error": "HTTP 502"
+    }
+  ],
+  "partial": [],
+  "finished_at": "2026-12-09T05:31:31.275Z"
+}
