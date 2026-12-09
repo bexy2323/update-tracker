@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-legislation",
   "url": "https://www.hasil.gov.my/en/perundangan/akta/",
-  "fetched_at": "2026-12-09T05:27:40.083Z",
+  "fetched_at": "2026-12-09T08:44:34.740Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/perundangan/akta/",
@@ -60,6 +60,10 @@
         {
           "label": "Expand All",
           "href": "https://www.hasil.gov.my/en/perundangan/ketetapan-umum/"
+        },
+        {
+          "label": "Original (300.25 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20261202-PR_6_2026-TAX-TREATMENT-OF-LEGAL-AND-PROFESSIONAL-EXPENSES_FINAL.pdf"
         },
         {
           "label": "Original (759.21 KB)",
@@ -1091,6 +1095,7 @@
         "Expand All",
         "Year 2026",
         "REF. NO Public Ruling Title Date Issued Notes",
+        "No. 6/2026 Tax Treatment Of Legal And Professional Expenses 02.12.2026 Original (300.25 KB)",
         "No. 5/2026 Taxation Of A Resident Individual part I - Gifts Or Contributions And Allowable Deductions 04.11.2026 Original (759.21 KB)",
         "No. 4/2026 Special Allowances For Small Value Assets 30.09.2026 Original (481.10 KB)",
         "No. 3/2026 Bilateral Credit And Unilateral Credit 22.05.2026 Original (250.14 KB)",
