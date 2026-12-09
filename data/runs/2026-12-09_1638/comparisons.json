@@ -5,7 +5,10 @@
   "decision": "generated",
   "old": "https://www.hasil.gov.my/wp-content/uploads/PR6_2006.pdf",
   "new": "https://www.hasil.gov.my/wp-content/uploads/20261202-PR_6_2026-TAX-TREATMENT-OF-LEGAL-AND-PROFESSIONAL-EXPENSES_FINAL.pdf",
-  "comparison_link": "https://claude.ai/artifact/U5TVE1g25DMz5UaM79qPoF",
-  "earlier_comparison_link": "https://claude.ai/artifact/J5xYrzRfvVWUg1An3imPPa"
+  "comparison_link": "https://claude.ai/artifact/CtRd8Xazr8zD6SceUuyhQU",
+  "earlier_comparison_links": [
+   "https://claude.ai/artifact/J5xYrzRfvVWUg1An3imPPa",
+   "https://claude.ai/artifact/U5TVE1g25DMz5UaM79qPoF"
+  ]
  }
 ]
