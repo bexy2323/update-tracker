@@ -1,0 +1,327 @@
+<meta charset="utf-8">
+<title>PR 6/2026 Changes</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: fixed toolbar, change list on the left, old and new documents in two synced scrolling panes */
+:root {
+  --bg: #eef0f3; --surface: #ffffff; --fg: #1b2230; --muted: #5d6779; --line: #d5d9e1;
+  --accent: #23395d; --hover: #e4e8ef;
+  --del: #e0352b; --del-bg: rgba(255, 40, 40, .30);
+  --add: #1f5fd6; --add-bg: rgba(20, 90, 255, .30);
+  --mov: #17924a; --mov-bg: rgba(40, 190, 30, .38);
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", Consolas, ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161d; --surface: #1a202a; --fg: #e3e7ee; --muted: #98a2b3; --line: #2c3442;
+  --accent: #9db8e6; --hover: #242c39;
+  --del: #ff6b62; --add: #6f9dff; --mov: #4cc47c; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12161d; --surface: #1a202a; --fg: #e3e7ee; --muted: #98a2b3; --line: #2c3442;
+  --accent: #9db8e6; --hover: #242c39;
+  --del: #ff6b62; --add: #6f9dff; --mov: #4cc47c; color-scheme: dark }
+
+html, body { height: 100%; }
+body { background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 14px; display: flex; flex-direction: column; overflow: hidden; }
+button { font: inherit; color: inherit; }
+button:focus-visible, .chg:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+header { background: var(--surface); border-bottom: 1px solid var(--line);
+  padding-block: 10px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; }
+.ttl { min-width: 0; flex: 1 1 320px; }
+.ttl h1 { font-size: 16px; font-weight: 600; margin: 0; text-wrap: balance; }
+.ttl .files { color: var(--muted); font-size: 12px; margin-top: 2px; display: flex; flex-wrap: wrap; gap: 4px 10px; }
+.ttl .files b { font-weight: 500; color: var(--fg); word-break: break-all; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px 3px 6px; font-size: 12px; background: transparent; cursor: pointer; }
+.chip i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+.chip .n { font-family: var(--mono); font-variant-numeric: tabular-nums; color: var(--muted); }
+.chip[aria-pressed="false"] { opacity: .45; }
+.chip.del i { background: var(--del); } .chip.add i { background: var(--add); } .chip.mov i { background: var(--mov); }
+.tools { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.btn { border: 1px solid var(--line); background: var(--surface); border-radius: 6px; padding: 5px 10px; cursor: pointer; font-size: 13px; }
+.btn:hover { background: var(--hover); }
+.btn[aria-pressed="true"] { background: var(--accent); color: var(--surface); border-color: var(--accent); }
+.pos { font-family: var(--mono); font-size: 12px; color: var(--muted); min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; }
+.seg { display: none; }
+
+main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px 1fr 1fr; }
+main.nolist { grid-template-columns: 0 1fr 1fr; }
+aside { border-right: 1px solid var(--line); background: var(--surface); overflow-y: auto; min-width: 0; }
+main.nolist aside { display: none; }
+aside .hd { padding: 10px 14px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--surface); }
+.chg { padding: 10px 14px; border-bottom: 1px solid var(--line); cursor: pointer; display: grid; gap: 4px; }
+.chg:hover { background: var(--hover); }
+.chg.on { background: var(--hover); box-shadow: inset 3px 0 0 var(--accent); }
+.chg .meta { display: flex; gap: 6px; align-items: center; font-size: 11px; color: var(--muted); font-family: var(--mono); }
+.tag { font-family: var(--sans); font-size: 10px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; padding: 1px 6px; border-radius: 3px; color: #fff; }
+.tag.removed { background: var(--del); } .tag.added { background: var(--add); } .tag.moved { background: var(--mov); }
+.chg p { margin: 0; font-size: 12.5px; line-height: 1.45; overflow-wrap: anywhere; }
+.chg p.d { color: var(--del); text-decoration: line-through; text-decoration-thickness: 1px; }
+.chg p.a { color: var(--add); }
+.chg p.m { color: var(--mov); }
+
+.pane { overflow-y: auto; min-width: 0; position: relative; }
+.pane + .pane { border-left: 1px solid var(--line); }
+.phead { position: sticky; top: 0; z-index: 3; background: var(--bg); padding: 8px 16px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: 8px; }
+.phead span:last-child { text-transform: none; letter-spacing: 0; font-family: var(--mono); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pages { padding: 16px; display: grid; gap: 16px; justify-items: center; }
+.pg { position: relative; width: 100%; max-width: 860px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.18); }
+.pg img { display: block; width: 100%; height: auto; }
+.pg .no { position: absolute; right: 6px; bottom: 4px; font: 10px var(--mono); color: #8a93a3; }
+.hl { position: absolute; border-radius: 2px; mix-blend-mode: multiply; cursor: pointer; }
+.hl.del { background: var(--del-bg); } .hl.add { background: var(--add-bg); } .hl.mov { background: var(--mov-bg); }
+body.hide-del .hl.del, body.hide-add .hl.add, body.hide-mov .hl.mov { display: none; }
+/* paragraph outline shown on both sides when a highlight is pointed at or clicked */
+.ol { position: absolute; border: 2px solid var(--k); border-radius: 3px; pointer-events: none; z-index: 2; }
+.ol.del { --k: var(--del); } .ol.add { --k: var(--add); } .ol.mov { --k: var(--mov); }
+.ol.pin { box-shadow: 0 0 0 3px color-mix(in srgb, var(--k) 25%, transparent); }
+.flash { position: absolute; left: 0; right: 0; height: 3px; background: var(--accent); z-index: 2; pointer-events: none; animation: f 1.6s ease-out forwards; }
+@keyframes f { from { opacity: 1 } to { opacity: 0 } }
+@media (prefers-reduced-motion: reduce) { .flash { animation: none; opacity: .6 } }
+.empty { padding: 40px 16px; color: var(--muted); text-align: center; }
+
+@media (max-width: 900px) {
+  main, main.nolist { grid-template-columns: 1fr; }
+  aside { position: fixed; inset: auto 0 0 0; height: 55%; z-index: 20; border-top: 1px solid var(--line); border-right: 0; box-shadow: 0 -4px 20px rgba(0,0,0,.2); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  .seg { display: inline-flex; }
+  main[data-show="L"] #paneR, main[data-show="R"] #paneL { display: none; }
+  .pane + .pane { border-left: 0; }
+  .pages { padding: 10px; gap: 10px; }
+}
+</style>
+
+<header>
+  <div class="ttl">
+    <h1 id="title">Document comparison</h1>
+    <div class="files"><span>Original <b id="fL">&hellip;</b></span><span>Revised <b id="fR">&hellip;</b></span><span id="gen"></span></div>
+  </div>
+  <div class="legend" role="group" aria-label="Show or hide highlight types">
+    <button class="chip del" id="tDel" aria-pressed="true"><i></i>Removed <span class="n" id="nDel">0</span></button>
+    <button class="chip add" id="tAdd" aria-pressed="true"><i></i>Added <span class="n" id="nAdd">0</span></button>
+    <button class="chip mov" id="tMov" aria-pressed="true"><i></i>Moved <span class="n" id="nMov">0</span></button>
+  </div>
+  <div class="tools">
+    <span class="seg" role="group" aria-label="Document to show">
+      <button class="btn" id="showL" aria-pressed="false">Original</button>
+      <button class="btn" id="showR" aria-pressed="true">Revised</button>
+    </span>
+    <button class="btn" id="prev" aria-label="Previous change">&#9664; Prev</button>
+    <span class="pos" id="pos">&ndash; / &ndash;</span>
+    <button class="btn" id="next" aria-label="Next change">Next &#9654;</button>
+    <button class="btn" id="sync" aria-pressed="true" title="Scroll both documents together">Sync scroll</button>
+    <button class="btn" id="list" aria-pressed="true">Changes</button>
+  </div>
+</header>
+
+<main id="main" data-show="R">
+  <aside id="aside"><div class="hd" id="listHd">Changes</div><div id="items"><div class="empty">Loading comparison&hellip;</div></div></aside>
+  <section class="pane" id="paneL"><div class="phead"><span>Original</span><span id="hL"></span></div><div class="pages" id="pagesL"></div></section>
+  <section class="pane" id="paneR"><div class="phead"><span>Revised</span><span id="hR"></span></div><div class="pages" id="pagesR"></div></section>
+</main>
+
+<script>
+(async function () {
+  const $ = id => document.getElementById(id);
+  let D;
+  try { D = await (await fetch("data.json")).json(); }
+  catch (e) { $("items").innerHTML = '<div class="empty">The comparison data could not be loaded. Reload the page to try again.</div>'; return; }
+
+  $("title").textContent = D.title;
+  $("fL").textContent = D.left; $("fR").textContent = D.right;
+  $("hL").textContent = D.left; $("hR").textContent = D.right;
+  $("gen").textContent = "Compared " + D.generated;
+  const fmt = n => n.toLocaleString();
+  $("nDel").textContent = fmt(D.stats.removed) + " words";
+  $("nAdd").textContent = fmt(D.stats.added) + " words";
+  $("nMov").textContent = fmt(D.stats.moved) + " words";
+
+  const kindCls = { del: "del", add: "add", mov: "mov" };
+  function renderSide(side) {
+    const host = $("pages" + side), S = D[side], frag = document.createDocumentFragment(), els = [];
+    S.pages.forEach((p, i) => {
+      const pg = document.createElement("div");
+      pg.className = "pg"; pg.style.aspectRatio = p.w + " / " + p.h;
+      const img = document.createElement("img");
+      img.src = p.img; img.loading = i < 3 ? "eager" : "lazy"; img.alt = (side === "L" ? "Original" : "Revised") + " page " + (i + 1);
+      img.width = Math.round(p.w); img.height = Math.round(p.h);
+      pg.appendChild(img);
+      for (const [k, x, y, w, h, g] of S.boxes[i]) {
+        const b = document.createElement("div");
+        b.className = "hl " + kindCls[k];
+        if (g != null && g >= 0) b.dataset.g = g;
+        b.style.cssText = `left:${x}%;top:${y}%;width:${w}%;height:${h}%`;
+        pg.appendChild(b);
+      }
+      const no = document.createElement("span"); no.className = "no"; no.textContent = "p." + (i + 1); pg.appendChild(no);
+      frag.appendChild(pg); els.push(pg);
+    });
+    host.appendChild(frag);
+    return els;
+  }
+  const P = { L: renderSide("L"), R: renderSide("R") };
+  const pane = { L: $("paneL"), R: $("paneR") };
+
+  // page/fraction <-> pixel offset inside a pane
+  const toPx = (side, p, f) => { const el = P[side][Math.min(p, P[side].length - 1)]; return el ? el.offsetTop + f * el.offsetHeight : 0; };
+  function toUnit(side, px) {
+    const els = P[side];
+    for (let i = 0; i < els.length; i++) {
+      const el = els[i];
+      if (px < el.offsetTop + el.offsetHeight + 16 || i === els.length - 1) return i + Math.max(0, Math.min(1, (px - el.offsetTop) / el.offsetHeight));
+    }
+    return 0;
+  }
+  const A = D.anchors.map(a => [a[0] + a[1], a[2] + a[3]]);
+  function mapUnit(u, from) {
+    const fi = from === "L" ? 0 : 1, ti = 1 - fi;
+    if (!A.length) return u;
+    let lo = A[0], hi = A[A.length - 1];
+    if (u <= lo[fi]) return lo[ti] + (u - lo[fi]);
+    if (u >= hi[fi]) return hi[ti] + (u - hi[fi]);
+    let a = 0, b = A.length - 1;
+    while (b - a > 1) { const m = (a + b) >> 1; if (A[m][fi] <= u) a = m; else b = m; }
+    lo = A[a]; hi = A[b];
+    const span = hi[fi] - lo[fi];
+    return span <= 0 ? lo[ti] : lo[ti] + (u - lo[fi]) / span * (hi[ti] - lo[ti]);
+  }
+
+  let syncOn = true, lock = null, lockT;
+  let pinG = null, hoverG = null;   // highlight group pinned by a click / under the pointer
+  const G = D.groups || [];
+  const blockOf = (side, g) => { const gr = G[g]; if (!gr) return null; const b = gr[side === "L" ? 1 : 2]; return b >= 0 && D[side].blocks ? D[side].blocks[b] : null; };
+  function drawOutlines() {
+    document.querySelectorAll(".ol").forEach(e => e.remove());
+    const todo = [];
+    if (pinG != null) todo.push([pinG, true]);
+    if (hoverG != null && hoverG !== pinG) todo.push([hoverG, false]);
+    for (const [g, pin] of todo) for (const s of ["L", "R"]) {
+      const B = blockOf(s, g), pg = B && P[s][B[0]]; if (!pg) continue;
+      const o = document.createElement("div");
+      o.className = "ol " + G[g][0] + (pin ? " pin" : "");
+      o.style.cssText = `left:${B[1]}%;top:${B[2]}%;width:${B[3]}%;height:${B[4]}%`;
+      pg.appendChild(o);
+    }
+  }
+  // scroll one side so a group's paragraph sits near the top; false if that side has no paragraph for it
+  function scrollToGroup(s, g) {
+    const B = blockOf(s, g); if (!B) return false;
+    pane[s].scrollTop = toPx(s, B[0], B[2] / 100) - pane[s].clientHeight * 0.12;
+    return true;
+  }
+  function holdSync(ms) { lock = "both"; clearTimeout(lockT); lockT = setTimeout(() => lock = null, ms); }
+  function onScroll(from) {
+    // first real scroll after a click: drop the pinned outline and resync
+    if (pinG != null && lock !== "both") { pinG = null; drawOutlines(); }
+    if (!syncOn || lock === "both" || lock === (from === "L" ? "R" : "L")) return;
+    lock = from; clearTimeout(lockT); lockT = setTimeout(() => lock = null, 120);
+    const to = from === "L" ? "R" : "L", src = pane[from], dst = pane[to];
+    if (dst.offsetParent === null) return;
+    const mid = src.scrollTop + src.clientHeight * 0.35;
+    const u = mapUnit(toUnit(from, mid), from);
+    const p = Math.floor(u), f = u - p;
+    dst.scrollTop = toPx(to, p, f) - dst.clientHeight * 0.35;
+  }
+  pane.L.addEventListener("scroll", () => onScroll("L"), { passive: true });
+  pane.R.addEventListener("scroll", () => onScroll("R"), { passive: true });
+
+  // change list
+  const C = D.changes, items = $("items");
+  $("listHd").textContent = C.length ? `${fmt(C.length)} changes` : "No changes";
+  items.innerHTML = C.length ? "" : '<div class="empty">The two documents have the same text.</div>';
+  const label = { removed: "Removed", added: "Added", moved: "Moved" };
+  const esc = s => s.replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+  C.forEach((c, i) => {
+    const d = document.createElement("div");
+    d.className = "chg"; d.tabIndex = 0; d.dataset.i = i;
+    d.innerHTML = `<div class="meta">${c.k.map(k => `<span class="tag ${k}">${label[k]}</span>`).join("")}<span>#${i + 1} &middot; p.${c.L[0] + 1} &rarr; p.${c.R[0] + 1}</span></div>`
+      + (c.del ? `<p class="d">${esc(c.del)}</p>` : "")
+      + (c.add ? `<p class="a">${esc(c.add)}</p>` : "")
+      + (c.mov ? `<p class="m">${esc(c.mov)}</p>` : "");
+    d.addEventListener("click", () => go(i));
+    d.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(i); } });
+    items.appendChild(d);
+  });
+
+  let cur = -1;
+  function flash(side, p, f) {
+    const el = P[side][p]; if (!el) return;
+    const bar = document.createElement("div"); bar.className = "flash"; bar.style.top = (f * 100) + "%";
+    el.appendChild(bar); setTimeout(() => bar.remove(), 1700);
+  }
+  function select(i) {
+    cur = i;
+    $("pos").textContent = `${cur + 1} / ${C.length}`;
+    items.querySelectorAll(".chg.on").forEach(e => e.classList.remove("on"));
+    const it = items.children[cur]; if (it) { it.classList.add("on"); it.scrollIntoView({ block: "nearest" }); }
+  }
+  // jump both sides to a highlight group's paragraphs and outline them until the next scroll
+  function jumpGroup(g) {
+    holdSync(350);
+    for (const s of ["L", "R"]) if (!scrollToGroup(s, g)) {
+      const ci = G[g][3], c = C[ci]; if (c) pane[s].scrollTop = toPx(s, c[s][0], c[s][1]) - pane[s].clientHeight * 0.12;
+    }
+    pinG = g; drawOutlines();
+    if (G[g][3] >= 0) select(G[g][3]);
+  }
+  function go(i) {
+    if (!C.length) return;
+    cur = (i + C.length) % C.length;
+    const c = C[cur];
+    if (c.g != null && c.g >= 0 && G[c.g]) { jumpGroup(c.g); select(cur); }
+    else {
+      holdSync(350);
+      for (const s of ["L", "R"]) {
+        pane[s].scrollTop = toPx(s, c[s][0], c[s][1]) - pane[s].clientHeight * 0.3;
+        flash(s, c[s][0], c[s][1]);
+      }
+    }
+    $("pos").textContent = `${cur + 1} / ${C.length}`;
+    items.querySelectorAll(".chg.on").forEach(e => e.classList.remove("on"));
+    const it = items.children[cur]; if (it) { it.classList.add("on"); it.scrollIntoView({ block: "nearest" }); }
+    if (window.matchMedia("(max-width: 900px)").matches && document.activeElement && document.activeElement.classList.contains("chg")) setList(false);
+  }
+  // point at a highlight: outline its paragraph on both sides; click: line both sides up
+  const gOf = e => { const h = e.target.closest && e.target.closest(".hl[data-g]"); return h ? +h.dataset.g : null; };
+  for (const s of ["L", "R"]) {
+    const host = $("pages" + s);
+    host.addEventListener("mouseover", e => { const g = gOf(e); if (g !== hoverG) { hoverG = g; drawOutlines(); } });
+    host.addEventListener("mouseleave", () => { if (hoverG != null) { hoverG = null; drawOutlines(); } });
+    host.addEventListener("click", e => {
+      const g = gOf(e); if (g == null) return;
+      jumpGroup(g);
+      // phones show one side at a time: flip to the other side, already lined up
+      if (window.matchMedia("(max-width: 900px)").matches) show(s === "L" ? "R" : "L");
+    });
+  }
+
+  $("pos").innerHTML = C.length ? `&ndash; / ${C.length}` : "0 / 0";
+  $("next").onclick = () => go(cur + 1);
+  $("prev").onclick = () => go(cur - 1);
+  document.addEventListener("keydown", e => {
+    if (e.target.closest("input,textarea")) return;
+    if (e.key === "j" || e.key === "ArrowDown" && e.altKey) { e.preventDefault(); go(cur + 1); }
+    if (e.key === "k" || e.key === "ArrowUp" && e.altKey) { e.preventDefault(); go(cur - 1); }
+  });
+
+  const toggle = (btn, cls) => btn.onclick = () => {
+    const on = btn.getAttribute("aria-pressed") !== "true";
+    btn.setAttribute("aria-pressed", on); document.body.classList.toggle(cls, !on);
+  };
+  toggle($("tDel"), "hide-del"); toggle($("tAdd"), "hide-add"); toggle($("tMov"), "hide-mov");
+  $("sync").onclick = () => { syncOn = !syncOn; $("sync").setAttribute("aria-pressed", syncOn); };
+  const main = $("main");
+  function setList(on) { main.classList.toggle("nolist", !on); $("list").setAttribute("aria-pressed", on); }
+  if (window.matchMedia("(max-width: 900px)").matches) setList(false);
+  $("list").onclick = () => setList(main.classList.contains("nolist"));
+  function show(s) {
+    main.dataset.show = s; $("showL").setAttribute("aria-pressed", s === "L"); $("showR").setAttribute("aria-pressed", s === "R");
+    // a hidden pane can't scroll, so line it up now that it's visible
+    if (pinG != null) { holdSync(350); scrollToGroup(s, pinG); } else onScroll(s === "L" ? "R" : "L");
+  }
+  $("showL").onclick = () => show("L"); $("showR").onclick = () => show("R");
+})();
+</script>
