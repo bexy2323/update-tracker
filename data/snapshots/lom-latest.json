@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-10T01:28:07.412Z",
+  "fetched_at": "2026-12-10T05:27:22.553Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -34,6 +34,10 @@
         {
           "label": "Today 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec 04 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "P.U. (B) 523/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTIzLzIwMjZ8YTE1ZmYwOGM0MDE2NGU4NDc1NDFhYTRkMWE4MGFjOTBlOWZjMjdiNTFlY2FjYzg2OTI1MTQxYjY5ODIwNTQyNQ%3D%3D"
         },
         {
           "label": "P.U. (B) 509/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -165,6 +169,10 @@
         },
         {
           "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTIzLzIwMjZ8NWExZmMyOWU2OWE2MDFiZDI5MDdhM2VjNGYxM2U2YzhhNzc3MDFkODRhYWJhOTQ3ZDRlMDAwZjlkODEyZmZlOQ%3D%3D"
+        },
+        {
+          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTIyLzIwMjZ8Yzk3N2U4MDNlYThiZjllZDc2MjViNmY2ZDg0ODQ2YmRkNGFiZjBkNDE1ODJkYThhNzVlZjM4YTI1NWJmZGNmNg%3D%3D"
         },
         {
@@ -172,11 +180,7 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTIxLzIwMjZ8MWFlNWJmZThlM2Q1MGU3ZmU1ZGIwNDhhZTgyZWUxYWRhYjZjZWM4NTRiMTE1YzM2MWY4MDU5NzVmNDIwMjg5OQ%3D%3D"
         },
         {
-          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTIwLzIwMjZ8MmRmMWEyYjY0YzA4NDAwOWY5ZmI4ZjZmYzk2MDJiZTA2YTE3ZDFiOGQwOTQ5ZmVhZWQyNTJhN2YyOTdlODI4Yg%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 522/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 521/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 520/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
+          "label": "P.U. (B) 523/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 522/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 521/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -197,8 +201,8 @@
         "06 Dec",
         "05 Dec",
         "04 Dec",
-        "There is no record to display",
         "P.U. (B)",
+        "P.U. (B) 523/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 509/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 510/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 511/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -217,6 +221,7 @@
         "P.U. (B) 508/2026 - NOTICE TO THIRD PARTIES",
         "P.U. (B) 505/2026 - NOTICE TO THIRD PARTIES",
         "P.U. (B) 506/2026 - AMENDMENT OF FEES PRESCRIBED PURSUANT TO SECTION 140",
+        "There is no record to display",
         "P.U. (A)",
         "P.U. (A) 404/2026 - FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SARAWAK) ORDER 2026",
         "P.U. (B) 504/2026 - APPOINTMENT OF CHAIRMAN OF A DIVISION OF THE INDUSTRIAL COURT",
