@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-10T05:27:22.553Z",
+  "fetched_at": "2026-12-10T08:44:49.819Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -38,6 +38,42 @@
         {
           "label": "P.U. (B) 523/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTIzLzIwMjZ8YTE1ZmYwOGM0MDE2NGU4NDc1NDFhYTRkMWE4MGFjOTBlOWZjMjdiNTFlY2FjYzg2OTI1MTQxYjY5ODIwNTQyNQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 524/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTI0LzIwMjZ8NDQ4Y2M1ZWY5NGUzZjg5ZTE3OWFkMGNlZTA5YThkNzNhZTQyZDQ4NjYzYzJiNDRmNWQxZDVlODY0YWNmNmNhMg%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 525/2026 - NOTIFICATION OF VALUE OF CRUDE PETROLEUM OIL UNDER SECTION 12",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTI1LzIwMjZ8ZTMzNWQxMGI0NjMxZjkwYjYzZWMyNmJmZGYxYWE4MzkxMzJhNWY3MWJkZTNjYzYzZGY3MzA3ODhmZDNmNDAzOQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 526/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTI2LzIwMjZ8OWY3MGQwZTI2YTgzMDY0MDM2OTE2NjI5YzZlODNlM2Q1OTgwMjU0ODgzZjE1ZDllYTA0MTEzZWM4M2JmZmNkNQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 527/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTI3LzIwMjZ8ZTdlMWMzYzFhNDBiMjU5OGFmNzNiYmViNmY3YzkzNGVkMzdjNGNlMGFmMjU5OGFkZjI3MTM0ZDgyZDk2ZjA0NQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 528/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTI4LzIwMjZ8MDI3MWQxYzU2MzY4YTYyMDk2NWE2ZDZmOGViYjZjMDZlNjM2YWY1ZTgwZjE0YTcwNTFlYjNmMDg5NDgzOWViYQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 529/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTI5LzIwMjZ8ZmI1Y2UzNGY2NTc1Mzk5MWQ0ZDdkZWExNjQ3YWY0M2FkOTAxYTgyMDI4ZGZiYzJhNjgxZmIwMmFlNzdjNjA3ZA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 530/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTMwLzIwMjZ8YTgyNzg3OTZkYWQ3ZDRmZmE2ZmJkZGJmZmRjM2IzNjNlNDUyMTg5YzEyYTcxYTgxZmVlNzMwYjJjNDhiYjRhOQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 531/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTMxLzIwMjZ8YWY4NDNiODBhNWZjYzk4OTRlMTRkMTRkOTYzMmQzMTViMTQ3ZDQ0YjA0ZmRiOGVmZWEwM2Q5NGJkMzMwMjFmMA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 532/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTMyLzIwMjZ8N2E4NDdmYzkwZTkxOTE2ZDdjMjQ0YTJjZjY2NmQ1MzJhNDM4NDg1YzdhZmFjYTNmNjZlODg4Mjg1MWZmYjRkOQ%3D%3D"
         },
         {
           "label": "P.U. (B) 509/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -169,18 +205,18 @@
         },
         {
           "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTIzLzIwMjZ8NWExZmMyOWU2OWE2MDFiZDI5MDdhM2VjNGYxM2U2YzhhNzc3MDFkODRhYWJhOTQ3ZDRlMDAwZjlkODEyZmZlOQ%3D%3D"
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTMyLzIwMjZ8ODJiMDJjOWI2YzhhZGY1YzBkNGYzMjJkODZjZWY4ZTRlNGJiZTkxOTU5NmNiMzBiMjMwN2I0NmMxNTdkMTE5ZQ%3D%3D"
         },
         {
           "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTIyLzIwMjZ8Yzk3N2U4MDNlYThiZjllZDc2MjViNmY2ZDg0ODQ2YmRkNGFiZjBkNDE1ODJkYThhNzVlZjM4YTI1NWJmZGNmNg%3D%3D"
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTMxLzIwMjZ8OTMyNjcxZjgxOWI1YmMxNTgwOTg5YzYyZGFlZjYxYmQzYTJhZjI2OWEwNDNiYzRjMGE1NWVmYjgwYzA5MWMwZQ%3D%3D"
         },
         {
           "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTIxLzIwMjZ8MWFlNWJmZThlM2Q1MGU3ZmU1ZGIwNDhhZTgyZWUxYWRhYjZjZWM4NTRiMTE1YzM2MWY4MDU5NzVmNDIwMjg5OQ%3D%3D"
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTMwLzIwMjZ8NWQ5YTUwMjRmOWRlOTJiMzViMDg5OGIyNjg4MzA4MThkZTFiNTk4NzU4ZDZjMzA5ZjgzNjk5OTZiMDQ1MmRmYw%3D%3D"
         },
         {
-          "label": "P.U. (B) 523/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 522/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 521/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
+          "label": "P.U. (B) 532/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 531/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 530/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -203,6 +239,15 @@
         "04 Dec",
         "P.U. (B)",
         "P.U. (B) 523/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 524/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 525/2026 - NOTIFICATION OF VALUE OF CRUDE PETROLEUM OIL UNDER SECTION 12",
+        "P.U. (B) 526/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 527/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 528/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 529/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 530/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 531/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 532/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 509/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 510/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 511/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
