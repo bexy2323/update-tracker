@@ -1,38 +1,38 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-10T08:44:49.819Z",
+  "fetched_at": "2026-12-11T01:27:41.001Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
       "title": "Malaysia Federal Legislation",
       "items": [
         {
-          "label": "Today 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec 04 Dec",
+          "label": "Today 10 Dec 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-1"
         },
         {
-          "label": "Today 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec 04 Dec",
+          "label": "Today 10 Dec 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-2"
         },
         {
-          "label": "Today 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec 04 Dec",
+          "label": "Today 10 Dec 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-3"
         },
         {
-          "label": "Today 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec 04 Dec",
+          "label": "Today 10 Dec 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-4"
         },
         {
-          "label": "Today 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec 04 Dec",
+          "label": "Today 10 Dec 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-5"
         },
         {
-          "label": "Today 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec 04 Dec",
+          "label": "Today 10 Dec 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-6"
         },
         {
-          "label": "Today 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec 04 Dec",
+          "label": "Today 10 Dec 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
         },
         {
@@ -74,6 +74,22 @@
         {
           "label": "P.U. (B) 532/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTMyLzIwMjZ8N2E4NDdmYzkwZTkxOTE2ZDdjMjQ0YTJjZjY2NmQ1MzJhNDM4NDg1YzdhZmFjYTNmNjZlODg4Mjg1MWZmYjRkOQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 533/2026 - APPOINTMENT OF DEPUTY DIRECTOR GENERAL OF THE BOARD",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTMzLzIwMjZ8ZDBkNTAxNzliZmUyZGM5NWU3YWVjMWRhZTc0NDVjYmM2ZGM3OWQ3OTQwOWYyOTAyNDdhNDM3NDBmZGZmMjNkMQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 534/2026 - APPOINTMENT OF MEMBERS OF THE JUDICIAL APPOINTMENTS COMMISSION",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTM0LzIwMjZ8NjZlNTg4ZjA2ZWIyMDg2YjEwN2UyODE0YzcyODE4YzU3MjQwMTgxZjUyZDg0MWRjZWQxM2I5NTE1OWMyZDJiNw%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 535/2026 - REVOCATION OF NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTM1LzIwMjZ8YmYwODdjNjFiNzM5YmJkY2VmNTg0MGNkM2EzMjU0MTBiNTY2NzYzMjM4NTUxMjAxODU2ZmViYzJiZDk3OWFmZA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 536/2026 - NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTM2LzIwMjZ8YjllNGU2ZWYyZTM4ODE3Nzc5ZjllMmI2YmY3NzI2OGM4NmViZDMyNjdkOTI2ZTFhMzg0NTM3MWY0Mjg4NTUxZg%3D%3D"
         },
         {
           "label": "P.U. (B) 509/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -148,14 +164,6 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTA2LzIwMjZ8YTIwNmZlOGUyMWFjNTJhZTBjODFjMjdjOWVhMTIzOWExYzJhODYwMzBmODIyOTE4MjUxMGIyZjdhMmE5OWRhOQ%3D%3D"
         },
         {
-          "label": "P.U. (A) 404/2026 - FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SARAWAK) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDA0LzIwMjZ8YWJlNjIyNDkyM2MwMjUyOTg5NjVmMTJhYjEzMDdjNGFiMmQzNzU3YmY4ZTU1MmFiYTY5ZGM3OTJmNjFhNjdkMQ%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 504/2026 - APPOINTMENT OF CHAIRMAN OF A DIVISION OF THE INDUSTRIAL COURT",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTA0LzIwMjZ8NTA4ZmJhN2IwODA5NDczMmNkN2U2ZjYzNDU0Y2VmMWM5NjQ5M2MwZDE2MGIzYmQ2NWE3OTEwNTM3MjNiNjZiZA%3D%3D"
-        },
-        {
           "label": "SOCIAL WORK PROFESSION ACT 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg4fDBmMWVkNjE0MmQwOGI5YTExYzkxYWIwYzYzNWRkMzA1MmI5YTQzNzNmODU0MDkyODZiNmMyMWJjZTY2NDJiY2I%3D"
         },
@@ -204,19 +212,19 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
-          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTMyLzIwMjZ8ODJiMDJjOWI2YzhhZGY1YzBkNGYzMjJkODZjZWY4ZTRlNGJiZTkxOTU5NmNiMzBiMjMwN2I0NmMxNTdkMTE5ZQ%3D%3D"
+          "label": "NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTM2LzIwMjZ8MGZjZTJjNDhhN2U0MzM0OTlmMTE1YTIyZGY1ZWIwYjA3NWNkMzE2MzdhZDIzM2M4ZDdlYTBjZjM2ODA2Yjg5Ng%3D%3D"
         },
         {
-          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTMxLzIwMjZ8OTMyNjcxZjgxOWI1YmMxNTgwOTg5YzYyZGFlZjYxYmQzYTJhZjI2OWEwNDNiYzRjMGE1NWVmYjgwYzA5MWMwZQ%3D%3D"
+          "label": "REVOCATION OF NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTM1LzIwMjZ8MGE1MGZhN2Q3MDYwOTg5MGExM2FiYmYwYjM0MjRkYjM0NTUwZWZhZDczNTIzMWFhNzlhODg1OTc1MjIyYjdjNw%3D%3D"
         },
         {
-          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTMwLzIwMjZ8NWQ5YTUwMjRmOWRlOTJiMzViMDg5OGIyNjg4MzA4MThkZTFiNTk4NzU4ZDZjMzA5ZjgzNjk5OTZiMDQ1MmRmYw%3D%3D"
+          "label": "APPOINTMENT OF MEMBERS OF THE JUDICIAL APPOINTMENTS COMMISSION",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTM0LzIwMjZ8MzIwOTBkMjBhMjg3NTUxZWY2NTM1Y2FjMzczYWMzMjJlMWQ2YzhmY2JkNzhjMTk4NjAxMjA4MWVhNjJjZmQ2Yg%3D%3D"
         },
         {
-          "label": "P.U. (B) 532/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 531/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 530/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
+          "label": "P.U. (B) 536/2026 - NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE P.U. (B) 535/2026 - REVOCATION OF NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE P.U. (B) 534/2026 - APPOINTMENT OF MEMBERS OF THE JUDICIAL APPOINTMENTS COMMISSION See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -224,19 +232,20 @@
           "href": "https://lom.agc.gov.my/federal-constitution.php"
         },
         {
-          "label": "P.U. (A) 403/2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDAzLzIwMjZ8YzJkYWNhN2I1M2VjZTYyZGY3ODExYzgwMjYxZmI4OWMzNzcyOWFmODk3NWFlY2FmNzJkNjBiMTFlZWE5ZTEwMA%3D%3D"
+          "label": "P.U. (A) 205/2012",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgMjA1LzIwMTJ8NDBhZGMwODZmMDlmY2ZmYTFjZWZhNmU5NTU2YTExMWUxYzlmMmRjODUxYmNlMTk5YTU5ZTBiYzI2YmNhYWMyZA%3D%3D"
         }
       ],
       "lines": [
         "What's New",
         "Today",
+        "10 Dec",
         "09 Dec",
         "08 Dec",
         "07 Dec",
         "06 Dec",
         "05 Dec",
-        "04 Dec",
+        "There is no record to display",
         "P.U. (B)",
         "P.U. (B) 523/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 524/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -248,6 +257,10 @@
         "P.U. (B) 530/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 531/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 532/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 533/2026 - APPOINTMENT OF DEPUTY DIRECTOR GENERAL OF THE BOARD",
+        "P.U. (B) 534/2026 - APPOINTMENT OF MEMBERS OF THE JUDICIAL APPOINTMENTS COMMISSION",
+        "P.U. (B) 535/2026 - REVOCATION OF NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE",
+        "P.U. (B) 536/2026 - NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE",
         "P.U. (B) 509/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 510/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 511/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -266,10 +279,6 @@
         "P.U. (B) 508/2026 - NOTICE TO THIRD PARTIES",
         "P.U. (B) 505/2026 - NOTICE TO THIRD PARTIES",
         "P.U. (B) 506/2026 - AMENDMENT OF FEES PRESCRIBED PURSUANT TO SECTION 140",
-        "There is no record to display",
-        "P.U. (A)",
-        "P.U. (A) 404/2026 - FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SARAWAK) ORDER 2026",
-        "P.U. (B) 504/2026 - APPOINTMENT OF CHAIRMAN OF A DIVISION OF THE INDUSTRIAL COURT",
         "Principal Act",
         "Act 888 - SOCIAL WORK PROFESSION ACT 2026",
         "Act 887 - STATISTICS ACT 2026",
@@ -280,6 +289,7 @@
         "Act A1801 - COMPETITION COMMISSION (AMENDMENT) ACT 2026",
         "Act A1800 - COMPETITION (AMENDMENT) ACT 2026",
         "List of P.U. (A)",
+        "P.U. (A) 404/2026 - FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SARAWAK) ORDER 2026",
         "P.U. (A) 403/2026 - INCOME TAX (ACCELERATED CAPITAL ALLOWANCE) (MACHINERY AND EQUIPMENT INCLUDING INFORMATION AND COMMUNICATION TECHNOLOGY EQUIPMENT) RULES 2026",
         "P.U. (A) 402/2026 - LOCAL SPEED LIMIT (FEDERAL ROADS) (WEST MALAYSIA) (AMENDMENT) (NO. 3) ORDER 2026",
         "List of P.U. (B)",

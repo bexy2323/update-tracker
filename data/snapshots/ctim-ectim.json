@@ -1,7 +1,7 @@
 {
   "check_id": "ctim-ectim",
   "url": "https://www.ctim.org.my/",
-  "fetched_at": "2026-12-10T08:47:06.210Z",
+  "fetched_at": "2026-12-11T01:29:32.158Z",
   "pages": [
     {
       "url": "https://www.ctim.org.my/",
@@ -292,16 +292,16 @@
           "href": "https://www.ctim.org.my/membership-application/"
         },
         {
+          "label": "RMCD - Service Tax Policy No. 8/2026 - Construction or Renovation Works Services for Buildings and Facilities Related To Funeral Management (09122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F2123%2F7255444ce28939eaf8bba1da81d16650.pdf"
+        },
+        {
           "label": "RMCD - Service Tax Policy No. 7/2026 - Business-to-Business (B2B) Service Tax Exemption on Rental or Leasing Services (07122026)",
           "href": "https://www.ctim.org.my/download?file=%2F2123%2F277fb0b31970f25b3e50b7c6141b370b.pdf"
         },
         {
-          "label": "HASiL Media Release - Permohonan Bayaran Balik Duti Setem Bagi PO (01122026)",
-          "href": "https://www.ctim.org.my/download?file=%2F14%2Fa9a83c8ad86236b4d88852207762ee9b.pdf"
-        },
-        {
-          "label": "HASiL Media Release - Konsesi Penalti CP500 (30112026)",
-          "href": "https://www.ctim.org.my/download?file=%2F14%2F024699c8fc48b6f045595879118f9a53.pdf"
+          "label": "HASiL - Public Ruling No. 6/2026 - Tax Treatment of Legal and Professional Expenses (02122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2F12463a7785977c2a320d627fc203efcb.pdf"
         },
         {
           "label": "e-CTIM TECH-DT 103-2026 - Income Tax (Accelerated Capital Allowance) (Machinery and Equipment including ICT) Rules 2026 [P.U. (A) 403-2026].pdf",
@@ -356,17 +356,17 @@
         "APPLY",
         "TECHNICAL NEWS",
         "Service Tax 2018",
+        "RMCD - Service Tax Policy No. 8/2026 - Construction or Renovation Works Services for Buildings and Facilities Related To Funeral Management (09122026)",
+        "09 December 2026",
+        "RMCD - Service Tax Policy No. 8-2026 - Construction or Renovation Works Services for Buildings and Facilities Related To Funeral Management (09122026)",
         "RMCD - Service Tax Policy No. 7/2026 - Business-to-Business (B2B) Service Tax Exemption on Rental or Leasing Services (07122026)",
         "07 December 2026",
         "Technical Developments - Direct Taxation",
-        "HASiL Media Release - Permohonan Bayaran Balik Duti Setem Bagi PO (01122026)",
-        "01 December 2026",
-        "HASiL Media Release - Konsesi Penalti CP500 (30112026)",
-        "30 November 2026",
+        "HASiL - Public Ruling No. 6/2026 - Tax Treatment of Legal and Professional Expenses (02122026)",
+        "02 December 2026",
         "eCTIM",
         "e-CTIM",
         "e-CTIM TECH-DT 103-2026 - Income Tax (Accelerated Capital Allowance) (Machinery and Equipment including ICT) Rules 2026 [P.U. (A) 403-2026].pdf",
-        "09 December 2026",
         "e-CTIM TECH-DT 102-2026 - HASiL Media Release – Concession for CP500 Penalty Exemption for Year of Assessment 2026 Remains In Force.pdf",
         "08 December 2026",
         "e-CTIM TECH-DT 101-2026 - HASiL Media Release – Application for Refund of Stamp Duty for Stamped Purchase Orders and Quotations.pdf",
