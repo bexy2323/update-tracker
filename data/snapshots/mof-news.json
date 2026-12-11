@@ -1,7 +1,7 @@
 {
   "check_id": "mof-news",
   "url": "https://www.mof.gov.my/portal/en/news",
-  "fetched_at": "2026-12-11T01:28:05.756Z",
+  "fetched_at": "2026-12-11T05:28:31.888Z",
   "pages": [
     {
       "url": "https://www.mof.gov.my/portal/en/news",
@@ -22,6 +22,30 @@
         {
           "label": "fas fa-sitemap",
           "href": "https://www.mof.gov.my/portal/en/site-map"
+        },
+        {
+          "label": "Dewan Negara Records Appreciation For Amir Hamzah Press Citations 09 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/dewan-negara-records-appreciation-for-amir-hamzah"
+        },
+        {
+          "label": "Dewan Negara Records Appreciation For Amir Hamzah",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/dewan-negara-records-appreciation-for-amir-hamzah"
+        },
+        {
+          "label": "SJKP Approves Nearly 130,000 Housing Loan Applications Worth RM31.83 Bln Since 2008 Press Citations 09 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/sjkp-approves-nearly-130-000-housing-loan-applications-worth-rm31-83-bln-since-2008"
+        },
+        {
+          "label": "SJKP Approves Nearly 130,000 Housing Loan Applications Worth RM31.83 Bln Since 2008",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/sjkp-approves-nearly-130-000-housing-loan-applications-worth-rm31-83-bln-since-2008"
+        },
+        {
+          "label": "Unsubsidised diesel price drops five sen, RON95 unchanged Press Citations 09 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/unsubsidised-diesel-price-drops-five-sen-ron95-unchanged"
+        },
+        {
+          "label": "Unsubsidised diesel price drops five sen, RON95 unchanged",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/unsubsidised-diesel-price-drops-five-sen-ron95-unchanged"
         },
         {
           "label": "Anwar: Health Ministry Enforcement Allowance Increased To RM300 Press Citations 07 December 2026",
@@ -46,30 +70,6 @@
         {
           "label": "Government Increases Allocation To Strengthen Education, Human Capital On Pulau Tuba",
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/government-increases-allocation-to-strengthen-education-human-capital-on-pulau-tuba"
-        },
-        {
-          "label": "Perak Fishermen To Receive RM11.9 mln In Govt Aid, Incentives - Anwar Press Citations 05 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/perak-fishermen-to-receive-rm11-9-mln-in-govt-aid-incentives-anwar"
-        },
-        {
-          "label": "Perak Fishermen To Receive RM11.9 mln In Govt Aid, Incentives - Anwar",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/perak-fishermen-to-receive-rm11-9-mln-in-govt-aid-incentives-anwar"
-        },
-        {
-          "label": "MyPesara Carnival Connects Pensioners With Agencies, Services, Business Opportunities Press Citations 05 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/mypesara-carnival-connects-pensioners-with-agencies-services-business-opportunities"
-        },
-        {
-          "label": "MyPesara Carnival Connects Pensioners With Agencies, Services, Business Opportunities",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/mypesara-carnival-connects-pensioners-with-agencies-services-business-opportunities"
-        },
-        {
-          "label": "Retirees' Welfare Remains Among Government Priorities - Amir Hamzah Press Citations 05 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/retirees-welfare-remains-among-government-priorities-amir-hamzah"
-        },
-        {
-          "label": "Retirees' Welfare Remains Among Government Priorities - Amir Hamzah",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/retirees-welfare-remains-among-government-priorities-amir-hamzah"
         },
         {
           "label": "Press Release",
@@ -182,16 +182,16 @@
         "fas fa-sitemap",
         "Site Map",
         "NEWS & MEDIA",
-        "Anwar: Health Ministry Enforcement Allowance Increased To RM300",
+        "Dewan Negara Records Appreciation For Amir Hamzah",
         "Press Citations",
+        "09 December 2026",
+        "SJKP Approves Nearly 130,000 Housing Loan Applications Worth RM31.83 Bln Since 2008",
+        "Unsubsidised diesel price drops five sen, RON95 unchanged",
+        "Anwar: Health Ministry Enforcement Allowance Increased To RM300",
         "07 December 2026",
         "No Country Dares To Offer Petrol At M’sia’s Low Price - PM Anwar",
         "06 December 2026",
         "Government Increases Allocation To Strengthen Education, Human Capital On Pulau Tuba",
-        "Perak Fishermen To Receive RM11.9 mln In Govt Aid, Incentives - Anwar",
-        "05 December 2026",
-        "MyPesara Carnival Connects Pensioners With Agencies, Services, Business Opportunities",
-        "Retirees' Welfare Remains Among Government Priorities - Amir Hamzah",
         "Press Release",
         "Photos",
         "Videos",

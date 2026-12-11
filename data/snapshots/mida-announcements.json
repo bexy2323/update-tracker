@@ -1,7 +1,7 @@
 {
   "check_id": "mida-announcements",
   "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/",
-  "fetched_at": "2026-12-11T01:31:42.248Z",
+  "fetched_at": "2026-12-11T05:31:58.468Z",
   "pages": [
     {
       "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/",
@@ -36,8 +36,8 @@
           "href": "https://www.mida.gov.my/media-and-events/"
         },
         {
-          "label": "09 Dec 2026 Malaysian Suppliers To Gain Wider Access To Global Supply Chains Via Anchor Companies Read More",
-          "href": "https://www.mida.gov.my/media-release/malaysian-suppliers-to-gain-wider-access-to-global-supply-chains-via-anchor-companies/"
+          "label": "11 Dec 2026 MIDA’S NIS 2026 Concludes With 428 Business Matching Engagements And Two Automotive MoUs Read More",
+          "href": "https://www.mida.gov.my/media-release/midas-nis-2026-concludes-with-428-business-matching-engagements-and-two-automotive-mous/"
         },
         {
           "label": "Read More",
@@ -54,6 +54,10 @@
         {
           "label": "Read More",
           "href": "https://www.mida.gov.my/#whatsapp"
+        },
+        {
+          "label": "09 Dec 2026 Malaysian Suppliers To Gain Wider Access To Global Supply Chains Via Anchor Companies Read More",
+          "href": "https://www.mida.gov.my/media-release/malaysian-suppliers-to-gain-wider-access-to-global-supply-chains-via-anchor-companies/"
         },
         {
           "label": "01 Dec 2026 Miyoshi Oil & Fat Co., Ltd. Launches First Overseas Manufacturing Facility In Johor, Strengthening Malaysia-Japan Oleochemical Partnership Read More",
@@ -2905,9 +2909,11 @@
         "September",
         "Apply filter",
         "Announcement/Media Release",
+        "11 Dec 2026",
+        "MIDA’S NIS 2026 Concludes With 428 Business Matching Engagements And Two Automotive MoUs",
+        "Read More",
         "09 Dec 2026",
         "Malaysian Suppliers To Gain Wider Access To Global Supply Chains Via Anchor Companies",
-        "Read More",
         "01 Dec 2026",
         "Miyoshi Oil & Fat Co., Ltd. Launches First Overseas Manufacturing Facility In Johor, Strengthening Malaysia-Japan Oleochemical Partnership",
         "24 Nov 2026",

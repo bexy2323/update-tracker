@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-11T01:27:41.001Z",
+  "fetched_at": "2026-12-11T05:27:50.388Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -34,6 +34,10 @@
         {
           "label": "Today 10 Dec 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "P.U. (B) 537/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTM3LzIwMjZ8MDM3YmZjNTU0NWU5N2FkZTNhYTM4Yzc1NzliMzJiMzVkNzliYjVhODgxNjc0NDNkZjVjNmZhNmI4ZTIzN2FkYw%3D%3D"
         },
         {
           "label": "P.U. (B) 523/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -212,6 +216,10 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
+          "label": "APPOINTMENT OF DATE OF COMING INTO OPERATION",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTM3LzIwMjZ8MTI2YmZjYThkNThhNTIxZmNjNzUxZTRiNjE2NTY3ZjM5YTU4N2U1MGUwMDk5Y2VhODI1MWIyZWVjMjBhYWEwZQ%3D%3D"
+        },
+        {
           "label": "NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTM2LzIwMjZ8MGZjZTJjNDhhN2U0MzM0OTlmMTE1YTIyZGY1ZWIwYjA3NWNkMzE2MzdhZDIzM2M4ZDdlYTBjZjM2ODA2Yjg5Ng%3D%3D"
         },
@@ -220,11 +228,7 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTM1LzIwMjZ8MGE1MGZhN2Q3MDYwOTg5MGExM2FiYmYwYjM0MjRkYjM0NTUwZWZhZDczNTIzMWFhNzlhODg1OTc1MjIyYjdjNw%3D%3D"
         },
         {
-          "label": "APPOINTMENT OF MEMBERS OF THE JUDICIAL APPOINTMENTS COMMISSION",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTM0LzIwMjZ8MzIwOTBkMjBhMjg3NTUxZWY2NTM1Y2FjMzczYWMzMjJlMWQ2YzhmY2JkNzhjMTk4NjAxMjA4MWVhNjJjZmQ2Yg%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 536/2026 - NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE P.U. (B) 535/2026 - REVOCATION OF NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE P.U. (B) 534/2026 - APPOINTMENT OF MEMBERS OF THE JUDICIAL APPOINTMENTS COMMISSION See All...",
+          "label": "P.U. (B) 537/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION P.U. (B) 536/2026 - NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE P.U. (B) 535/2026 - REVOCATION OF NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -245,8 +249,8 @@
         "07 Dec",
         "06 Dec",
         "05 Dec",
-        "There is no record to display",
         "P.U. (B)",
+        "P.U. (B) 537/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
         "P.U. (B) 523/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 524/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 525/2026 - NOTIFICATION OF VALUE OF CRUDE PETROLEUM OIL UNDER SECTION 12",
@@ -279,6 +283,7 @@
         "P.U. (B) 508/2026 - NOTICE TO THIRD PARTIES",
         "P.U. (B) 505/2026 - NOTICE TO THIRD PARTIES",
         "P.U. (B) 506/2026 - AMENDMENT OF FEES PRESCRIBED PURSUANT TO SECTION 140",
+        "There is no record to display",
         "Principal Act",
         "Act 888 - SOCIAL WORK PROFESSION ACT 2026",
         "Act 887 - STATISTICS ACT 2026",
