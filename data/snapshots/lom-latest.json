@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-11T05:27:50.388Z",
+  "fetched_at": "2026-12-11T08:44:29.910Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -34,6 +34,10 @@
         {
           "label": "Today 10 Dec 09 Dec 08 Dec 07 Dec 06 Dec 05 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "889 - CYBERCRIMES ACT 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg5fGM5MjY2YmFkZDlhN2MwZDdjNTZlYTJhMTIzZGI5MmUxODBlNWFhNmZiNWI1NjllZDU4MDBmYWFkOTJiMWJlNTY%3D"
         },
         {
           "label": "P.U. (B) 537/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
@@ -168,6 +172,10 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTA2LzIwMjZ8YTIwNmZlOGUyMWFjNTJhZTBjODFjMjdjOWVhMTIzOWExYzJhODYwMzBmODIyOTE4MjUxMGIyZjdhMmE5OWRhOQ%3D%3D"
         },
         {
+          "label": "CYBERCRIMES ACT 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg5fGM5MjY2YmFkZDlhN2MwZDdjNTZlYTJhMTIzZGI5MmUxODBlNWFhNmZiNWI1NjllZDU4MDBmYWFkOTJiMWJlNTY%3D"
+        },
+        {
           "label": "SOCIAL WORK PROFESSION ACT 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg4fDBmMWVkNjE0MmQwOGI5YTExYzkxYWIwYzYzNWRkMzA1MmI5YTQzNzNmODU0MDkyODZiNmMyMWJjZTY2NDJiY2I%3D"
         },
@@ -176,11 +184,7 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg3fGU4N2RhY2NkODY2MDVkODNlYWNhODgwNGU2Y2Y3MjgxNGNkNzg0MjViZGEzZTcyMzQ1OWQ5YzQ3YzJlMmEyYTM%3D"
         },
         {
-          "label": "THE TITULAR SUPERIOR OF THE INSTITUTE OF THE MARIST BROTHERS OF THE SCHOOLS (INCORPORATION) ACT 1958 (Revised—2026)",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg2fDUzNjZjNTk5ZWFlNGQzNGQ0OGE4OGNhNGVlYTZiZDJjMjNkYjU0MmViMDMxZGVmMzJlOTkxNGU2NThkZTZmOWQ%3D"
-        },
-        {
-          "label": "Act 888 - SOCIAL WORK PROFESSION ACT 2026 Act 887 - STATISTICS ACT 2026 Act 886 - THE TITULAR SUPERIOR OF THE INSTITUTE OF THE MARIST BROTHERS OF THE SCHOOLS (INCORPORATION) ACT 1958 (Revised—2026) See All...",
+          "label": "Act 889 - CYBERCRIMES ACT 2026 Act 888 - SOCIAL WORK PROFESSION ACT 2026 Act 887 - STATISTICS ACT 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9b3JpZ2luYWwmbGFuZ3VhZ2U9Qkl8MmRmNDE2MGEzZjY4OGFjZmQyOTIyY2NmNWY5ZGQ1Y2RiMjljNThlZGQwMWI2NGNjYTEzNzEyNGRjZGRjYWM4NA%3D%3D"
         },
         {
@@ -249,6 +253,8 @@
         "07 Dec",
         "06 Dec",
         "05 Dec",
+        "Principal Act",
+        "889 - CYBERCRIMES ACT 2026",
         "P.U. (B)",
         "P.U. (B) 537/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
         "P.U. (B) 523/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -284,10 +290,9 @@
         "P.U. (B) 505/2026 - NOTICE TO THIRD PARTIES",
         "P.U. (B) 506/2026 - AMENDMENT OF FEES PRESCRIBED PURSUANT TO SECTION 140",
         "There is no record to display",
-        "Principal Act",
+        "Act 889 - CYBERCRIMES ACT 2026",
         "Act 888 - SOCIAL WORK PROFESSION ACT 2026",
         "Act 887 - STATISTICS ACT 2026",
-        "Act 886 - THE TITULAR SUPERIOR OF THE INSTITUTE OF THE MARIST BROTHERS OF THE SCHOOLS (INCORPORATION) ACT 1958 (Revised—2026)",
         "See All...",
         "Amendment Act",
         "Act A1802 - CONTROL OF PADI AND RICE (AMENDMENT) ACT 2026",
