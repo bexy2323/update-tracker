@@ -238,16 +238,15 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
       or part of the file name in the link). The team often logs an item before
       the tracker does. If it is there, just tell the user (section, row, No).
    3. **Pick the section** (the sheet's Excel tables):
-      - `IRB` (Table1): everything from HASiL/LHDN: public rulings, guidelines,
+      - `IRB` (Table1): everything from HASiL/LHDN (public rulings, guidelines,
         FAQs, media releases ("Media Release: <English title>"), filing programmes,
-        MyInvois/e-Invoice, forms.
+        MyInvois/e-Invoice, forms), plus Parlimen bills, MOF and MIDA items.
       - `Customs` (Customs (SST) / Excise Duty etc.): RMCD, MySST, Service Tax /
         Sales Tax Policies, customs guides.
       - `Gazette` (Federal Gazette): P.U.(A)/P.U.(B) orders. Title as
         "P.U. (A) NNN/2026 TITLE IN CAPITALS AS GAZETTED".
       - `Others` (court cases / news / etc.): court cases ("X v Director General
-        of Inland Revenue"), RDS Tax Focus ("RDS - <title>"), MOF, MIDA, Parlimen
-        bills and other news.
+        of Inland Revenue") and RDS Tax Focus ("RDS - <title>").
       - `CTIM`: CTIM circulars and technical updates.
       Write the title in the style of the rows already in that section: the
       document's own name and number, e.g. "Service Tax Policy No. 8/2026 - <title>",
