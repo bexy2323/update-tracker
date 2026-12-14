@@ -218,6 +218,76 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
    "new": "<link>", "comparison_link": "..."}`, then commit and push as in
    step 6.
 
+10. **Log the updates in the team's tracker workbook.** The team keeps every
+   update in "Year 2026 - Tax Updates - Publications.xlsx" on SharePoint
+   (Technical Team site, Shared Documents:
+   https://yycgroup.sharepoint.com/sites/TechnicalTeam494/Shared%20Documents/Year%202026%20-%20Tax%20Updates%20-%20Publications.xlsx?web=1),
+   sheet **"Updates 2026"**. Many people use and edit this file. Skip this step
+   when `updates.json` is `[]`. Only the updates in `updates.json` go in, not
+   everything the sheet's own scope covers.
+   1. **Download the latest copy** every time, because others edit it: Microsoft 365
+      connector `read_resource` on
+      `file:///b!2tr1_U5KbUSzcvpgt6pia63eOVcuVEFMgDzcIeYTPUodAOPo7wPtTKz_xhHnSOR7/016LAW25VL5YHVT75UIVHZPPP3ZXH6KBE4?as=file`
+      (driveId `b!2tr1_U5KbUSzcvpgt6pia63eOVcuVEFMgDzcIeYTPUodAOPo7wPtTKz_xhHnSOR7`,
+      itemId `016LAW25VL5YHVT75UIVHZPPP3ZXH6KBE4`; if that fails, find it with
+      `sharepoint_search` for "Year 2026 - Tax Updates - Publications").
+   2. **Check what is already there.** `python3 src/tracker_xlsx.py sections <xlsx>`
+      shows each section's last entry. For each update, run
+      `python3 src/tracker_xlsx.py find <xlsx> <identifier>` with its number or key
+      words (e.g. `"405/2026"`, `"service tax policy no 9/2026"`, `"canon opto"`,
+      or part of the file name in the link). The team often logs an item before
+      the tracker does. If it is there, just tell the user (section, row, No).
+   3. **Pick the section** (the sheet's Excel tables):
+      - `IRB` (Table1): everything from HASiL/LHDN: public rulings, guidelines,
+        FAQs, media releases ("Media Release: <English title>"), filing programmes,
+        MyInvois/e-Invoice, forms.
+      - `Customs` (Customs (SST) / Excise Duty etc.): RMCD, MySST, Service Tax /
+        Sales Tax Policies, customs guides.
+      - `Gazette` (Federal Gazette): P.U.(A)/P.U.(B) orders. Title as
+        "P.U. (A) NNN/2026 TITLE IN CAPITALS AS GAZETTED".
+      - `Others` (court cases / news / etc.): court cases ("X v Director General
+        of Inland Revenue"), RDS Tax Focus ("RDS - <title>"), MOF, MIDA, Parlimen
+        bills and other news.
+      - `CTIM`: CTIM circulars and technical updates.
+      Write the title in the style of the rows already in that section: the
+      document's own name and number, e.g. "Service Tax Policy No. 8/2026 - <title>",
+      "Public Ruling No. 6/2026 - <title>".
+   4. **Ask first.** Before writing, list in the chat the rows already in the sheet
+      and the proposed new rows (section, published date, title, link, and the
+      comparison link for column F if there is one), and ask with AskUserQuestion
+      ("Add these N rows to the Updates 2026 sheet?" with "Add" and "Don't add";
+      the user may also edit rows by typing). Write only after the user agrees.
+   5. **Write the rows.** Put them in a JSON file and run
+      `python3 src/tracker_xlsx.py add <xlsx> <out.xlsx> <rows.json>`:
+      `[{"section": "Customs", "date": "DD/MM/YYYY", "title": "...", "link": "<direct link>",
+      "remarks": "", "remarks_link": ""}]`.
+      - Column B: the publication date. Column C: the section's running number
+        (the script copies the section's formula, or the next number for Others).
+        Column D: the title, hyperlinked to the source document.
+      - Column E (Update Class): always leave blank; the team fills it.
+      - Column F (Remarks): leave blank, except when a step 9 comparison was
+        generated for the update. Then set `remarks` to the comparison link and
+        `remarks_link` to the same link.
+      The script fills the next empty pre-formatted row in the section's table
+      and changes nothing else in the workbook (images, other sheets, tables and
+      formulas stay as they are). If it says a table has no empty row left, tell
+      the user to add rows to that table in Excel; do not restructure the sheet.
+      Check the result with `python3 src/tracker_xlsx.py find <out.xlsx> ...`.
+   6. **Save in place on SharePoint.** Download the latest copy again and, if it
+      changed since step 1, re-run steps 2 and 5 on it so nobody's edits are lost.
+      Then replace the file with `sharepoint_update_file` (same driveId and itemId),
+      passing the file as a reference (`sha256:<hash>:<absolute path>`) with
+      `expectedBytes` set to its size. Never upload a copy elsewhere or under
+      another name. If the save is refused because the file is locked or open
+      for editing, say so and offer to try again later. SharePoint keeps the
+      version history.
+   7. Tell the user which rows were added (section, row, No) and record them in
+      `data/runs/<run-id>/tracker.json`: one object per update,
+      `{"index": <n>, "title": "...", "decision": "already in sheet | added | not added | skipped (no document yet)",
+      "section": "...", "row": <row>}`. Commit and push as in step 6.
+   A "coming soon" placeholder with no document and no date is not logged; log
+   it when the document is published.
+
 ## Rules
 
 - Never invent an update, a date or a link. If a document can't be opened, say
