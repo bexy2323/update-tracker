@@ -248,6 +248,10 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
       - `Others` (court cases / news / etc.): court cases ("X v Director General
         of Inland Revenue") and RDS Tax Focus ("RDS - <title>").
       - `CTIM`: CTIM circulars and technical updates.
+      If it is not clear which section an update belongs in (a source or type
+      not listed above, or it could fit more than one), do not guess: list it
+      in the chat as "section unclear", with the options it could fit, and ask
+      the user which section to use. Add it only after the user answers.
       Write the title in the style of the rows already in that section: the
       document's own name and number, e.g. "Service Tax Policy No. 8/2026 - <title>",
       "Public Ruling No. 6/2026 - <title>".
