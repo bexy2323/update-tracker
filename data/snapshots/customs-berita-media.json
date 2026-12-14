@@ -1,7 +1,7 @@
 {
   "check_id": "customs-berita-media",
   "url": "https://customs.gov.my/ms/arkib/liputan-media",
-  "fetched_at": "2026-12-11T08:45:32.419Z",
+  "fetched_at": "2026-12-14T01:28:04.694Z",
   "pages": [
     {
       "url": "https://customs.gov.my/ms/arkib/liputan-media",
@@ -636,12 +636,16 @@
           "href": "https://www.customs.gov.my/ms/prosedur/pekeliling-kewangan"
         },
         {
-          "label": "SyahbandarLaporan Tahunan JKDM",
+          "label": "SyahbandarLaporan Tahunan JKDM JPR Urusan Fungsian JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/syahbandar-2022"
         },
         {
           "label": "Laporan Tahunan JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/laporan-laporan-tahunan-jkdm"
+        },
+        {
+          "label": "JPR Urusan Fungsian JKDM",
+          "href": "https://www.customs.gov.my/ms/penerbitan/jpr-urusan-fungsian-jkdm"
         },
         {
           "label": "PengumumanLiputan & MediaTender & Sebut Harga",

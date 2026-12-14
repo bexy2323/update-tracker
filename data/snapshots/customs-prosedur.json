@@ -1,7 +1,7 @@
 {
   "check_id": "customs-prosedur",
   "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum",
-  "fetched_at": "2026-12-11T08:46:27.881Z",
+  "fetched_at": "2026-12-14T01:29:02.745Z",
   "pages": [
     {
       "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum",
@@ -588,12 +588,16 @@
           "href": "https://www.customs.gov.my/ms/prosedur/perkhidmatan-teknik"
         },
         {
-          "label": "SyahbandarLaporan Tahunan JKDM",
+          "label": "SyahbandarLaporan Tahunan JKDM JPR Urusan Fungsian JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/syahbandar-2022"
         },
         {
           "label": "Laporan Tahunan JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/laporan-laporan-tahunan-jkdm"
+        },
+        {
+          "label": "JPR Urusan Fungsian JKDM",
+          "href": "https://www.customs.gov.my/ms/penerbitan/jpr-urusan-fungsian-jkdm"
         },
         {
           "label": "PengumumanLiputan & MediaTender & Sebut Harga",
@@ -1995,12 +1999,16 @@
           "href": "https://www.customs.gov.my/ms/prosedur/perkhidmatan-teknik"
         },
         {
-          "label": "SyahbandarLaporan Tahunan JKDM",
+          "label": "SyahbandarLaporan Tahunan JKDM JPR Urusan Fungsian JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/syahbandar-2022"
         },
         {
           "label": "Laporan Tahunan JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/laporan-laporan-tahunan-jkdm"
+        },
+        {
+          "label": "JPR Urusan Fungsian JKDM",
+          "href": "https://www.customs.gov.my/ms/penerbitan/jpr-urusan-fungsian-jkdm"
         },
         {
           "label": "PengumumanLiputan & MediaTender & Sebut Harga",
@@ -2858,12 +2866,16 @@
           "href": "https://www.customs.gov.my/ms/prosedur/perkhidmatan-teknik"
         },
         {
-          "label": "SyahbandarLaporan Tahunan JKDM",
+          "label": "SyahbandarLaporan Tahunan JKDM JPR Urusan Fungsian JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/syahbandar-2022"
         },
         {
           "label": "Laporan Tahunan JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/laporan-laporan-tahunan-jkdm"
+        },
+        {
+          "label": "JPR Urusan Fungsian JKDM",
+          "href": "https://www.customs.gov.my/ms/penerbitan/jpr-urusan-fungsian-jkdm"
         },
         {
           "label": "PengumumanLiputan & MediaTender & Sebut Harga",
@@ -3616,12 +3628,16 @@
           "href": "https://www.customs.gov.my/ms/prosedur/perkhidmatan-teknik"
         },
         {
-          "label": "SyahbandarLaporan Tahunan JKDM",
+          "label": "SyahbandarLaporan Tahunan JKDM JPR Urusan Fungsian JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/syahbandar-2022"
         },
         {
           "label": "Laporan Tahunan JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/laporan-laporan-tahunan-jkdm"
+        },
+        {
+          "label": "JPR Urusan Fungsian JKDM",
+          "href": "https://www.customs.gov.my/ms/penerbitan/jpr-urusan-fungsian-jkdm"
         },
         {
           "label": "PengumumanLiputan & MediaTender & Sebut Harga",
@@ -4246,12 +4262,16 @@
           "href": "https://www.customs.gov.my/ms/prosedur/perkhidmatan-teknik"
         },
         {
-          "label": "SyahbandarLaporan Tahunan JKDM",
+          "label": "SyahbandarLaporan Tahunan JKDM JPR Urusan Fungsian JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/syahbandar-2022"
         },
         {
           "label": "Laporan Tahunan JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/laporan-laporan-tahunan-jkdm"
+        },
+        {
+          "label": "JPR Urusan Fungsian JKDM",
+          "href": "https://www.customs.gov.my/ms/penerbitan/jpr-urusan-fungsian-jkdm"
         },
         {
           "label": "PengumumanLiputan & MediaTender & Sebut Harga",
@@ -4874,12 +4894,16 @@
           "href": "https://www.customs.gov.my/ms/prosedur/perkhidmatan-teknik"
         },
         {
-          "label": "SyahbandarLaporan Tahunan JKDM",
+          "label": "SyahbandarLaporan Tahunan JKDM JPR Urusan Fungsian JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/syahbandar-2022"
         },
         {
           "label": "Laporan Tahunan JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/laporan-laporan-tahunan-jkdm"
+        },
+        {
+          "label": "JPR Urusan Fungsian JKDM",
+          "href": "https://www.customs.gov.my/ms/penerbitan/jpr-urusan-fungsian-jkdm"
         },
         {
           "label": "PengumumanLiputan & MediaTender & Sebut Harga",
@@ -5538,12 +5562,16 @@
           "href": "https://www.customs.gov.my/ms/prosedur/perkhidmatan-teknik"
         },
         {
-          "label": "SyahbandarLaporan Tahunan JKDM",
+          "label": "SyahbandarLaporan Tahunan JKDM JPR Urusan Fungsian JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/syahbandar-2022"
         },
         {
           "label": "Laporan Tahunan JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/laporan-laporan-tahunan-jkdm"
+        },
+        {
+          "label": "JPR Urusan Fungsian JKDM",
+          "href": "https://www.customs.gov.my/ms/penerbitan/jpr-urusan-fungsian-jkdm"
         },
         {
           "label": "PengumumanLiputan & MediaTender & Sebut Harga",
@@ -6158,12 +6186,16 @@
           "href": "https://www.customs.gov.my/ms/prosedur/perkastaman/kastam"
         },
         {
-          "label": "SyahbandarLaporan Tahunan JKDM",
+          "label": "SyahbandarLaporan Tahunan JKDM JPR Urusan Fungsian JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/syahbandar-2022"
         },
         {
           "label": "Laporan Tahunan JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/laporan-laporan-tahunan-jkdm"
+        },
+        {
+          "label": "JPR Urusan Fungsian JKDM",
+          "href": "https://www.customs.gov.my/ms/penerbitan/jpr-urusan-fungsian-jkdm"
         },
         {
           "label": "PengumumanLiputan & MediaTender & Sebut Harga",
@@ -6866,12 +6898,16 @@
           "href": "https://www.customs.gov.my/ms/prosedur/perkhidmatan-teknik"
         },
         {
-          "label": "SyahbandarLaporan Tahunan JKDM",
+          "label": "SyahbandarLaporan Tahunan JKDM JPR Urusan Fungsian JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/syahbandar-2022"
         },
         {
           "label": "Laporan Tahunan JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/laporan-laporan-tahunan-jkdm"
+        },
+        {
+          "label": "JPR Urusan Fungsian JKDM",
+          "href": "https://www.customs.gov.my/ms/penerbitan/jpr-urusan-fungsian-jkdm"
         },
         {
           "label": "PengumumanLiputan & MediaTender & Sebut Harga",
@@ -7496,12 +7532,16 @@
           "href": "https://www.customs.gov.my/ms/prosedur/perkhidmatan-teknik"
         },
         {
-          "label": "SyahbandarLaporan Tahunan JKDM",
+          "label": "SyahbandarLaporan Tahunan JKDM JPR Urusan Fungsian JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/syahbandar-2022"
         },
         {
           "label": "Laporan Tahunan JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/laporan-laporan-tahunan-jkdm"
+        },
+        {
+          "label": "JPR Urusan Fungsian JKDM",
+          "href": "https://www.customs.gov.my/ms/penerbitan/jpr-urusan-fungsian-jkdm"
         },
         {
           "label": "PengumumanLiputan & MediaTender & Sebut Harga",
@@ -8106,12 +8146,16 @@
           "href": "https://www.customs.gov.my/ms/prosedur/perkhidmatan-teknik"
         },
         {
-          "label": "SyahbandarLaporan Tahunan JKDM",
+          "label": "SyahbandarLaporan Tahunan JKDM JPR Urusan Fungsian JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/syahbandar-2022"
         },
         {
           "label": "Laporan Tahunan JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/laporan-laporan-tahunan-jkdm"
+        },
+        {
+          "label": "JPR Urusan Fungsian JKDM",
+          "href": "https://www.customs.gov.my/ms/penerbitan/jpr-urusan-fungsian-jkdm"
         },
         {
           "label": "PengumumanLiputan & MediaTender & Sebut Harga",
@@ -8761,12 +8805,16 @@
           "href": "https://www.customs.gov.my/ms/prosedur/perkhidmatan-teknik"
         },
         {
-          "label": "SyahbandarLaporan Tahunan JKDM",
+          "label": "SyahbandarLaporan Tahunan JKDM JPR Urusan Fungsian JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/syahbandar-2022"
         },
         {
           "label": "Laporan Tahunan JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/laporan-laporan-tahunan-jkdm"
+        },
+        {
+          "label": "JPR Urusan Fungsian JKDM",
+          "href": "https://www.customs.gov.my/ms/penerbitan/jpr-urusan-fungsian-jkdm"
         },
         {
           "label": "PengumumanLiputan & MediaTender & Sebut Harga",
@@ -9375,12 +9423,16 @@
           "href": "https://www.customs.gov.my/ms/prosedur/perkhidmatan-teknik"
         },
         {
-          "label": "SyahbandarLaporan Tahunan JKDM",
+          "label": "SyahbandarLaporan Tahunan JKDM JPR Urusan Fungsian JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/syahbandar-2022"
         },
         {
           "label": "Laporan Tahunan JKDM",
           "href": "https://www.customs.gov.my/ms/penerbitan/laporan-laporan-tahunan-jkdm"
+        },
+        {
+          "label": "JPR Urusan Fungsian JKDM",
+          "href": "https://www.customs.gov.my/ms/penerbitan/jpr-urusan-fungsian-jkdm"
         },
         {
           "label": "PengumumanLiputan & MediaTender & Sebut Harga",
