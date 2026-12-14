@@ -284,9 +284,16 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
       another name. If the save is refused because the file is locked or open
       for editing, say so and offer to try again later. SharePoint keeps the
       version history.
-   7. Tell the user which rows were added (section, row, No) and record them in
+   7. **Check the save held.** About 5 minutes after saving (use a Monitor or
+      background wait, not a foreground `sleep`), download the workbook again
+      and run `python3 src/tracker_xlsx.py find` for each added row. People may
+      have the file open while it is saved, and a later save from an older copy
+      can overwrite the new rows. If every row is still there, say so. If any
+      is missing, tell the user which ones (SharePoint's version history still
+      has them) and offer to add them again (back to step 4, on the latest copy).
+   8. Tell the user which rows were added (section, row, No) and record them in
       `data/runs/<run-id>/tracker.json`: one object per update,
-      `{"index": <n>, "title": "...", "decision": "already in sheet | added | not added | skipped (no document yet)",
+      `{"index": <n>, "title": "...", "decision": "already in sheet | added | not added | skipped (no document yet) | added then overwritten",
       "section": "...", "row": <row>}`. Commit and push as in step 6.
    A "coming soon" placeholder with no document and no date is not logged; log
    it when the document is published.
