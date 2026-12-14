@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-14T01:27:15.401Z",
+  "fetched_at": "2026-12-14T05:27:36.680Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -34,6 +34,14 @@
         {
           "label": "Today 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec 08 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "P.U. (A) 407/2026 - ONLINE SAFETY (APPOINTMENT AND REVOCATION OF APPOINTMENT OF CHAIRMAN OF THE ONLINE SAFETY APPEAL TRIBUNAL) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDA3LzIwMjZ8YjQwZDNiNWRlMmFiODU4MmViYjUxNmJhZWUyMzk4NTEyZTQyMTE2NTUyYzkxNjFmY2MzZjJkYTJlOGEwYjQ2NA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 539/2026 - NOTIFICATION OF VALUE OF CRUDE PALM OIL UNDER SECTION 12",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTM5LzIwMjZ8ZmNmNjBiNjI3NDVlMmJhMDMyOGVlNjVjNGZkMjgzMDI2YzQwMWU2MjdmYTUyMDczNGIyY2QzMWQ2MmQ3ZmQwOQ%3D%3D"
         },
         {
           "label": "P.U. (B) 538/2026 - NOTICE OF CONTESTED ELECTION LEGISLATIVE ASSEMBLY FOR THE STATE OF SARAWAK CORRIGENDUM",
@@ -208,6 +216,10 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
+          "label": "ONLINE SAFETY (APPOINTMENT AND REVOCATION OF APPOINTMENT OF CHAIRMAN OF THE ONLINE SAFETY APPEAL TRIBUNAL) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDA3LzIwMjZ8ODhiZTI0OTY2N2VhMTI2YjlhZGQxMGZjZTlkY2M1YjljOGEwNDY4MDUwNDU1NjM3NGFlMWY2ODcwZGRmNDBkOA%3D%3D"
+        },
+        {
           "label": "LEGAL AID AND PUBLIC DEFENCE REGULATIONS 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDA2LzIwMjZ8ODVhOGNkNzUyMGVjN2E1MTA2ZjNhY2ZkNWE1NDY0YTdmNDI5YzA5Mzk1NmZjZWM3ZjhlMTZmZTRhYTNjYWI4ZA%3D%3D"
         },
@@ -216,12 +228,12 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDA1LzIwMjZ8MjkwOGFlMTM0MGU0ZjQwNDBkNTJjYTUwYmMwYjM2MzRjMWE1OWQxMzY4MmZkYjk0OWQxZjQxOTY2OGE1NDk5OA%3D%3D"
         },
         {
-          "label": "FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SARAWAK) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDA0LzIwMjZ8M2Q2MjZjMzdkZWEwNDkyYjU1MGFlNTQxMjhhMjBjN2IwZmFjMjgyNWZlMDU3NTRmMmQ1NTEwNjMwODMzMTEzMA%3D%3D"
+          "label": "P.U. (A) 407/2026 - ONLINE SAFETY (APPOINTMENT AND REVOCATION OF APPOINTMENT OF CHAIRMAN OF THE ONLINE SAFETY APPEAL TRIBUNAL) ORDER 2026 P.U. (A) 406/2026 - LEGAL AID AND PUBLIC DEFENCE REGULATIONS 2026 P.U. (A) 405/2026 - CUSTOMS (AMENDMENT) (NO. 6) REGULATIONS 2026 See All...",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
-          "label": "P.U. (A) 406/2026 - LEGAL AID AND PUBLIC DEFENCE REGULATIONS 2026 P.U. (A) 405/2026 - CUSTOMS (AMENDMENT) (NO. 6) REGULATIONS 2026 P.U. (A) 404/2026 - FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SARAWAK) ORDER 2026 See All...",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
+          "label": "NOTIFICATION OF VALUE OF CRUDE PALM OIL UNDER SECTION 12",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTM5LzIwMjZ8NzAzY2YzOTBlZGM2MWRjNDkyYjdmYWMyM2JkMWI1YmRlNzk3ZWUxNzdlYmIxYWQ0ZmVhMDk2NmZlMDMyMDI3NQ%3D%3D"
         },
         {
           "label": "NOTICE OF CONTESTED ELECTION LEGISLATIVE ASSEMBLY FOR THE STATE OF SARAWAK CORRIGENDUM",
@@ -232,11 +244,7 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTM3LzIwMjZ8MTI2YmZjYThkNThhNTIxZmNjNzUxZTRiNjE2NTY3ZjM5YTU4N2U1MGUwMDk5Y2VhODI1MWIyZWVjMjBhYWEwZQ%3D%3D"
         },
         {
-          "label": "NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTM2LzIwMjZ8MGZjZTJjNDhhN2U0MzM0OTlmMTE1YTIyZGY1ZWIwYjA3NWNkMzE2MzdhZDIzM2M4ZDdlYTBjZjM2ODA2Yjg5Ng%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 538/2026 - NOTICE OF CONTESTED ELECTION LEGISLATIVE ASSEMBLY FOR THE STATE OF SARAWAK CORRIGENDUM P.U. (B) 537/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION P.U. (B) 536/2026 - NOTICE OF INTENTION TO DESIGNATE SITE AS HERITAGE SITE See All...",
+          "label": "P.U. (B) 539/2026 - NOTIFICATION OF VALUE OF CRUDE PALM OIL UNDER SECTION 12 P.U. (B) 538/2026 - NOTICE OF CONTESTED ELECTION LEGISLATIVE ASSEMBLY FOR THE STATE OF SARAWAK CORRIGENDUM P.U. (B) 537/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -257,12 +265,14 @@
         "10 Dec",
         "09 Dec",
         "08 Dec",
-        "There is no record to display",
+        "P.U. (A)",
+        "P.U. (A) 407/2026 - ONLINE SAFETY (APPOINTMENT AND REVOCATION OF APPOINTMENT OF CHAIRMAN OF THE ONLINE SAFETY APPEAL TRIBUNAL) ORDER 2026",
         "P.U. (B)",
+        "P.U. (B) 539/2026 - NOTIFICATION OF VALUE OF CRUDE PALM OIL UNDER SECTION 12",
+        "There is no record to display",
         "P.U. (B) 538/2026 - NOTICE OF CONTESTED ELECTION LEGISLATIVE ASSEMBLY FOR THE STATE OF SARAWAK CORRIGENDUM",
         "Principal Act",
         "889 - CYBERCRIMES ACT 2026",
-        "P.U. (A)",
         "P.U. (A) 405/2026 - CUSTOMS (AMENDMENT) (NO. 6) REGULATIONS 2026",
         "P.U. (A) 406/2026 - LEGAL AID AND PUBLIC DEFENCE REGULATIONS 2026",
         "P.U. (B) 537/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
@@ -305,7 +315,6 @@
         "Act A1801 - COMPETITION COMMISSION (AMENDMENT) ACT 2026",
         "Act A1800 - COMPETITION (AMENDMENT) ACT 2026",
         "List of P.U. (A)",
-        "P.U. (A) 404/2026 - FEDERAL CONSTITUTION (REVIEW OF SPECIAL GRANT UNDER ARTICLE 112D) (STATE OF SARAWAK) ORDER 2026",
         "List of P.U. (B)",
         "Top Hit (All Time)",
         "Views",

@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-12-14T01:23:00.615Z",
+  "fetched_at": "2026-12-14T05:23:06.601Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -2461,6 +2461,14 @@
           "image": true
         },
         {
+          "label": "Bil. 2/2027 Webinar e-Invois Anjuran HASiL Perak Bil. 2/2027 21 Januari 2027 (Khamis) 10:00 am – 12:00 pm Webinar melalui Ms.Teams Tarikh tutup: 18 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-perak-bil-2-2027/"
+        },
+        {
+          "label": "Bil. 1/2027 Taklimat e-Invois Anjuran HASiL Perak (Taiping) Bil. 1/2027 20 Januari 2027 (Khamis) 9:00 am – 1:00 pm Dewan HASiL, Aras 3, Menara HASiL Taiping, Perak Tarikh tutup: 19 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-anjuran-hasil-perak-taiping-bil-1-2027/"
+        },
+        {
           "label": "Bil. 1/2027 Webinar e-Invois Anjuran HASiL Perak Bil. 1/2027 14 Januari 2027 (Khamis) 10:00 am – 12:00 pm Webinar melalui Ms. Teams Tarikh tutup: 11 Januari 2027",
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-perak-bil-1-2027/"
         },
@@ -4013,10 +4021,20 @@
         "Skip to content",
         "e-Invoice",
         "e-Invoice Events",
+        "Bil. 2/2027",
+        "Webinar e-Invois Anjuran HASiL Perak Bil. 2/2027",
+        "21 Januari 2027 (Khamis)",
+        "10:00 am – 12:00 pm",
+        "Webinar melalui Ms.Teams",
+        "Tarikh tutup: 18 Januari 2027",
         "Bil. 1/2027",
+        "Taklimat e-Invois Anjuran HASiL Perak (Taiping) Bil. 1/2027",
+        "20 Januari 2027 (Khamis)",
+        "9:00 am – 1:00 pm",
+        "Dewan HASiL, Aras 3, Menara HASiL Taiping, Perak",
+        "Tarikh tutup: 19 Januari 2027",
         "Webinar e-Invois Anjuran HASiL Perak Bil. 1/2027",
         "14 Januari 2027 (Khamis)",
-        "10:00 am – 12:00 pm",
         "Webinar melalui Ms. Teams",
         "Tarikh tutup: 11 Januari 2027",
         "Bil. 27/2026",
@@ -4066,7 +4084,6 @@
         "Tarikh tutup: 10 Disember 2026",
         "Bil. 39/2026",
         "Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 39/2026",
-        "Webinar melalui Ms.Teams",
         "Bil. 15/2026",
         "Taklimat e-Invois @ Sarawak (Kuching) Bil. 15/2026",
         "14 Disember 2026 (Isnin)",
@@ -4416,8 +4433,6 @@
         "Taklimat e-Invois @ Johor (Johor Bahru) Bil. 39/2026",
         "Taklimat e-Invois @ HASiL Pahang (Kuantan) Bil. 40/2026",
         "Taklimat e-Invois Anjuran HASiL Perak (Taiping) Bil. 24/2026",
-        "9:00 am – 1:00 pm",
-        "Dewan HASiL, Aras 3, Menara HASiL Taiping, Perak",
         "Taklimat e-Invois Anjuran Bersama HASiL Negeri Sembilan & TEKUN Nasional",
         "Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 53/2026",
         "Tarikh tutup: 20 September 2026",
