@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-12-15T01:23:11.807Z",
+  "fetched_at": "2026-12-15T05:23:23.443Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -1942,6 +1942,11 @@
           "image": true
         },
         {
+          "label": "Info e-Invois - Transaksi wajib pengeluaran e-Invois",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Transaksi-wajib-pengeluaran-e-Invois-BM.png",
+          "image": true
+        },
+        {
           "label": "Carousel 2 - Praisi Maklumat 5",
           "href": "https://www.hasil.gov.my/wp-content/uploads/BM-Carousel-2-Praisi-Maklumat-5.jpg",
           "image": true
@@ -2339,6 +2344,11 @@
         {
           "label": "1-apa-itu-e-invois",
           "href": "https://www.hasil.gov.my/wp-content/uploads/1-apa-itu-e-invois.jpg",
+          "image": true
+        },
+        {
+          "label": "Info e-Invois - Transaksi wajib pengeluaran e-Invois",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Transaksi-wajib-pengeluaran-e-Invois-EN.png",
           "image": true
         },
         {

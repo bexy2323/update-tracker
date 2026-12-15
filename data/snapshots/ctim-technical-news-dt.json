@@ -1,7 +1,7 @@
 {
   "check_id": "ctim-technical-news-dt",
   "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/",
-  "fetched_at": "2026-12-15T01:29:33.287Z",
+  "fetched_at": "2026-12-15T05:29:40.958Z",
   "pages": [
     {
       "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/",
@@ -284,6 +284,10 @@
           "href": "https://www.ctim.org.my/"
         },
         {
+          "label": "14/12/2026 - Labuan FSA - Circular on the Implementation of Global Minimum Tax in Malaysia and Applicability to Labuan Entities (14122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2Ff83ca426113eb64d3f40254862014de8.pdf"
+        },
+        {
           "label": "20/10/2026 - HASiL - Operational Guidelines for Applications for Tax Clearance Letters for Companies, Limited Liability Partnerships and Labuan Entities (20102026)",
           "href": "https://www.ctim.org.my/download?file=%2F14%2F9680d2e4e5eb40b34109180da14c3b63.pdf"
         },
@@ -360,10 +364,6 @@
           "href": "https://www.ctim.org.my/download?file=%2F14%2Fdfa81df678dc6500edb81d0330a723f3.pdf"
         },
         {
-          "label": "30/06/2026 - HASiL - Garis Panduan Pengenaan Duti Setem Bagi Surat Cara Yang Tertakluk Kepada Jadual Pertama Akta Setem 1949 (30062026).pdf",
-          "href": "https://www.ctim.org.my/download?file=%2F14%2Ff4aa901a51e089e09219509627a45258.pdf"
-        },
-        {
           "label": "CONTACT US LOCATION MAPS PRIVACY POLICY TERMS & CONDITIONS",
           "href": "https://www.ctim.org.my/contact-us/"
         },
@@ -389,6 +389,7 @@
         "Media Releases",
         "Incentives",
         "Rulings / Frameworks",
+        "14/12/2026 - Labuan FSA - Circular on the Implementation of Global Minimum Tax in Malaysia and Applicability to Labuan Entities (14122026)",
         "20/10/2026 - HASiL - Operational Guidelines for Applications for Tax Clearance Letters for Companies, Limited Liability Partnerships and Labuan Entities (20102026)",
         "05/10/2026 - HASiL - Updated Guidelines on Applications for Approval by the DGIR under S.44(6) of the ITA 1967 for Houses of Worship Management Fund (05102026)",
         "29/09/2026 - HASiL - Guideline on Stamp Duty Imposed on Service Agreement Instruments (29 Sep 2026)",
@@ -408,7 +409,6 @@
         "03/07/2026 - HASiL - Guidelines for Claiming Deductions for Promotion of Export of Higher Education (03072026)",
         "01/07/2026 - HASiL - Guidelines for Application for Approval of the DGIR under S.44(11D) of the ITA 1967 for Endowment Fund, Form & Example (01072026).pdf",
         "30/06/2026 - HASiL - Infographic_Garis Panduan Pengenaan Duti Setem Bagi Surat Cara Yang Tertakluk Kepada Jadual Pertama Akta Setem 1949 (30062026).pdf",
-        "30/06/2026 - HASiL - Garis Panduan Pengenaan Duti Setem Bagi Surat Cara Yang Tertakluk Kepada Jadual Pertama Akta Setem 1949 (30062026).pdf",
         "chevron_right",
         "CONTACT US LOCATION MAPS PRIVACY POLICY TERMS & CONDITIONS",
         "© 2021 Chartered Tax Institute Of Malaysia. All Rights Reserved."
