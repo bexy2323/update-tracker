@@ -1,38 +1,38 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-14T08:44:48.910Z",
+  "fetched_at": "2026-12-15T01:27:45.891Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
       "title": "Malaysia Federal Legislation",
       "items": [
         {
-          "label": "Today 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec 08 Dec",
+          "label": "Today 14 Dec 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-1"
         },
         {
-          "label": "Today 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec 08 Dec",
+          "label": "Today 14 Dec 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-2"
         },
         {
-          "label": "Today 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec 08 Dec",
+          "label": "Today 14 Dec 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-3"
         },
         {
-          "label": "Today 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec 08 Dec",
+          "label": "Today 14 Dec 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-4"
         },
         {
-          "label": "Today 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec 08 Dec",
+          "label": "Today 14 Dec 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-5"
         },
         {
-          "label": "Today 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec 08 Dec",
+          "label": "Today 14 Dec 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-6"
         },
         {
-          "label": "Today 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec 08 Dec",
+          "label": "Today 14 Dec 13 Dec 12 Dec 11 Dec 10 Dec 09 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
         },
         {
@@ -180,14 +180,6 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTIyLzIwMjZ8OGQ1MjEzN2M0MWRlMTdkNThiZDBjMGZhZGVhZmE4YWExYmZkNDdjOTdiODE4YjUyMjg4MjE3NGY1NzI1NmY0ZA%3D%3D"
         },
         {
-          "label": "P.U. (B) 507/2026 - NOTICE TO THIRD PARTIES",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTA3LzIwMjZ8Y2Y0YWYxMjJjMzYzMDdmNzNhM2Q3ZmY1NTVjNDBhNmE5MzNmMWQ5NmE1Mjc1Yzc5NjE4NzNlNWY3MmE3ZDc1Nw%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 508/2026 - NOTICE TO THIRD PARTIES",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTA4LzIwMjZ8MTZkZDlkN2U1OTg4Yzc0OTU1NWFmNTZjYTg1ZTIwZWRlMDdiYjRhMGVkNGNlNDkwMTkwOTE2M2Q4ZWQ1ZmU0MA%3D%3D"
-        },
-        {
           "label": "CYBERCRIMES ACT 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg5fGM5MjY2YmFkZDlhN2MwZDdjNTZlYTJhMTIzZGI5MmUxODBlNWFhNmZiNWI1NjllZDU4MDBmYWFkOTJiMWJlNTY%3D"
         },
@@ -263,18 +255,18 @@
       "lines": [
         "What's New",
         "Today",
+        "14 Dec",
         "13 Dec",
         "12 Dec",
         "11 Dec",
         "10 Dec",
         "09 Dec",
-        "08 Dec",
+        "There is no record to display",
         "P.U. (A)",
         "P.U. (A) 407/2026 - ONLINE SAFETY (APPOINTMENT AND REVOCATION OF APPOINTMENT OF CHAIRMAN OF THE ONLINE SAFETY APPEAL TRIBUNAL) ORDER 2026",
         "P.U. (A) 408/2026 - MALAYSIA DEPOSIT INSURANCE CORPORATION (WAIVER OF PAYMENT OF PREMIUM OR LEVY) ORDER 2026",
         "P.U. (B)",
         "P.U. (B) 539/2026 - NOTIFICATION OF VALUE OF CRUDE PALM OIL UNDER SECTION 12",
-        "There is no record to display",
         "P.U. (B) 538/2026 - NOTICE OF CONTESTED ELECTION LEGISLATIVE ASSEMBLY FOR THE STATE OF SARAWAK CORRIGENDUM",
         "Principal Act",
         "889 - CYBERCRIMES ACT 2026",
@@ -309,8 +301,6 @@
         "P.U. (B) 520/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 521/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 522/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
-        "P.U. (B) 507/2026 - NOTICE TO THIRD PARTIES",
-        "P.U. (B) 508/2026 - NOTICE TO THIRD PARTIES",
         "Act 889 - CYBERCRIMES ACT 2026",
         "Act 888 - SOCIAL WORK PROFESSION ACT 2026",
         "Act 887 - STATISTICS ACT 2026",
@@ -323,7 +313,8 @@
         "List of P.U. (B)",
         "Top Hit (All Time)",
         "Views",
-        "Top Hit (Weekly)"
+        "Top Hit (Weekly)",
+        "Act 887 926"
       ]
     }
   ]
