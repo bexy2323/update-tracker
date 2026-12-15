@@ -1,0 +1,18 @@
+[
+  {
+    "index": 1,
+    "title": "e-Invoice infographic: e-Invoice implementation for transactions with buyers",
+    "decision": "not added",
+    "section": "IRB",
+    "row": null,
+    "note": "User chose not to log it"
+  },
+  {
+    "index": 2,
+    "title": "Labuan FSA: Circular on the Implementation of Global Minimum Tax in Malaysia and Applicability to Labuan Entities",
+    "decision": "not added",
+    "section": "CTIM",
+    "row": null,
+    "note": "User approved; save refused because the SharePoint file is locked (HTTP 423). Proposed row: CTIM row 520, No 19. Retry pending."
+  }
+]
