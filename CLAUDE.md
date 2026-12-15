@@ -298,6 +298,61 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
    A "coming soon" placeholder with no document and no date is not logged; log
    it when the document is published.
 
+11. **Save the new documents to the user's Desktop folders.** The Desktop
+   (`C:\Users\LimNikSern\OneDrive - YYC Holdings Sdn Bhd\Desktop`) is synced to
+   OneDrive (driveId `b!c72TvkM-p0iQSpPohUQim6-Rg752vbpMoHl0EhzLiXnwydZ5nc8WRab_iwwqHHQU`,
+   folder listing: `read_resource` on `file:///<driveId>/Desktop` or on a folder's uri).
+   Save only the updates the user approved for the Updates 2026 sheet in step 10
+   (the same set, even if the workbook save itself failed). **Ask first:** with
+   the step 10 question, list each item's proposed folder and file name, and save
+   only after the user agrees.
+   1. **Folder, following the layout already there** (list the folder first and
+      match its sub-folders and file naming; create a missing year folder with
+      `sharepoint_create_folder`):
+      - HASiL → `!!HASIL websites\` (folder id `014X4HVWAEPTDDPQHP4NGJYBVGA6ZMSPZP`):
+        `Public Ruling\<year>\` (named `PR6-2026 <title> <yyyymmdd>.pdf`),
+        `Guidelines`, `FAQs`, `Practice Note`, `Framework`, `Forms`, `RF Filing`,
+        `Key Media Release`, `GMT`, `Transfer Pricing`, `MITRS`, and
+        `E-Invoice\` (`Guidelines`, `General FAQ`, `Industry Specific FAQ`,
+        `MyInvois FAQ`, `ePOS`, `Framework`).
+      - RMCD / MySST → `!!SST\` (folder id `014X4HVWCIV3L6QZ67TREZZNUMDSBVNSAR`),
+        as mapped in that folder's `CLAUDE.md`: `Service Tax\Service Tax Policy\<year>\`,
+        `Sales Tax\Sales Tax Policies\<year>\`, `Sales Tax\Guideline\`,
+        `Service Tax\<industry folder>\` for industry guides, `Public Ruling\<year>\`,
+        `Guideline\`, `Audit Framework\`, `SST 02 Form\`.
+      - P.U.(A)/(B) → `!Federal Gazette\<year>\` (folder id `014X4HVWGGQQYEN4E2FRFZR4IO7ZRLL5EO`),
+        named `PUA <no>-<year> - <TITLE IN CAPITALS>.pdf` with the title cut so the
+        name is at most 128 characters before `.pdf`, as the existing files are.
+      - Anything else → the closest existing Desktop folder: MIDA → `MIDA`, bills →
+        `Bills`, Acts → `Act`, MOF / Budget → `Budget`, court cases → `Case studies`,
+        HRD Corp → `HRDCorp`, a Labuan FSA or CTIM item on a HASiL topic → that
+        topic's `!!HASIL websites` folder (e.g. GMT → `GMT`). If nothing fits,
+        ask the user.
+   2. **Download** the document (the `link`; PDFs and images with
+      `curl -sSL --retry 3 -A 'Mozilla/5.0 (X11; Linux x86_64) Chrome/130.0'`, into the
+      scratchpad) and check it is the right file (`pdfinfo`/`file`, and its title).
+   3. **Upload** with `sharepoint_upload_file` (driveId above, `parentItemId` = the
+      target folder's id, the file as a reference `sha256:<hash>:<absolute path>`,
+      `expectedBytes` = its size, `conflictBehavior: fail`). Never overwrite or
+      delete a file there; if the name exists, tell the user (it is likely
+      already saved).
+   4. **Keep the folder indexes up to date:**
+      - Gazette: add a row to `!Federal Gazette\_Gazette Download Index.xlsx`
+        (columns Year, Gazette `PUA NNN-YYYY`, Title, File `<year>\<file name>`,
+        Status `Downloaded`, Source used `Tracker link`, Tracker rows
+        `Updates 2026!D<row>` from step 10, Notes). Download it with `?as=file`,
+        add the row with a script that keeps the rest of the file as it is,
+        check it, and replace it with `sharepoint_update_file`.
+      - SST: update `!!SST\_Reference\SST_Malaysia_Industry_Reference.md` as its
+        `CLAUDE.md` section 8 says: add the new document's row and link, mark it
+        "LATEST", flag the version it replaces as superseded, bump
+        `last_updated`. Read the whole file first, change only those lines, and
+        save it with `sharepoint_update_file`. Do not move superseded PDFs.
+   5. Tell the user where each file was saved (full Desktop path) and record it in
+      `data/runs/<run-id>/desktop.json`: one object per item,
+      `{"index": <n>, "title": "...", "decision": "saved | already there | skipped | failed",
+      "path": "Desktop\\...", "indexes_updated": ["..."]}`. Commit and push as in step 6.
+
 ## Rules
 
 - Never invent an update, a date or a link. If a document can't be opened, say
