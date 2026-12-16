@@ -218,7 +218,7 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
    "new": "<link>", "comparison_link": "..."}`, then commit and push as in
    step 6.
 
-10. **Log the updates in the team's tracker workbook.** The team keeps every
+10. **Check the team's tracker workbook (read only).** The team keeps every
    update in "Year 2026 - Tax Updates - Publications.xlsx" on SharePoint
    (Technical Team site, Shared Documents:
    https://yycgroup.sharepoint.com/sites/TechnicalTeam494/Shared%20Documents/Year%202026%20-%20Tax%20Updates%20-%20Publications.xlsx?web=1),
@@ -255,46 +255,16 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
       Write the title in the style of the rows already in that section: the
       document's own name and number, e.g. "Service Tax Policy No. 8/2026 - <title>",
       "Public Ruling No. 6/2026 - <title>".
-   4. **Ask first.** Before writing, list in the chat the rows already in the sheet
-      and the proposed new rows (section, published date, title, link, and the
-      comparison link for column F if there is one), and ask with AskUserQuestion
-      ("Add these N rows to the Updates 2026 sheet?" with "Add" and "Don't add";
-      the user may also edit rows by typing). Write only after the user agrees.
-   5. **Write the rows.** Put them in a JSON file and run
-      `python3 src/tracker_xlsx.py add <xlsx> <out.xlsx> <rows.json>`:
-      `[{"section": "Customs", "date": "DD/MM/YYYY", "title": "...", "link": "<direct link>",
-      "remarks": "", "remarks_link": ""}]`.
-      - Column B: the publication date. Column C: the section's running number
-        (the script copies the section's formula, or the next number for Others).
-        Column D: the title, hyperlinked to the source document.
-      - Column E (Update Class): always leave blank; the team fills it.
-      - Column F (Remarks): leave blank, except when a step 9 comparison was
-        generated for the update. Then set `remarks` to the comparison link and
-        `remarks_link` to the same link.
-      The script fills the next empty pre-formatted row in the section's table
-      and changes nothing else in the workbook (images, other sheets, tables and
-      formulas stay as they are). If it says a table has no empty row left, tell
-      the user to add rows to that table in Excel; do not restructure the sheet.
-      Check the result with `python3 src/tracker_xlsx.py find <out.xlsx> ...`.
-   6. **Save in place on SharePoint.** Download the latest copy again and, if it
-      changed since step 1, re-run steps 2 and 5 on it so nobody's edits are lost.
-      Then replace the file with `sharepoint_update_file` (same driveId and itemId),
-      passing the file as a reference (`sha256:<hash>:<absolute path>`) with
-      `expectedBytes` set to its size. Never upload a copy elsewhere or under
-      another name. If the save is refused because the file is locked or open
-      for editing, say so and offer to try again later. SharePoint keeps the
-      version history.
-   7. **Check the save held.** About 5 minutes after saving (use a Monitor or
-      background wait, not a foreground `sleep`), download the workbook again
-      and run `python3 src/tracker_xlsx.py find` for each added row. People may
-      have the file open while it is saved, and a later save from an older copy
-      can overwrite the new rows. If every row is still there, say so. If any
-      is missing, tell the user which ones (SharePoint's version history still
-      has them) and offer to add them again (back to step 4, on the latest copy).
-   8. Tell the user which rows were added (section, row, No) and record them in
-      `data/runs/<run-id>/tracker.json`: one object per update,
-      `{"index": <n>, "title": "...", "decision": "already in sheet | added | not added | skipped (no document yet) | added then overwritten",
-      "section": "...", "row": <row>}`. Commit and push as in step 6.
+   4. **Never write to the workbook.** The user asked (16 Dec 2026) that the
+      tracker stop saving to this Excel file: do not run `tracker_xlsx.py add`,
+      `sharepoint_update_file` or any other write on it, and do not offer to.
+      The team keys rows in by hand. Instead, in the chat, list the updates
+      already in the sheet (section, row, No) and, for each one that is not,
+      the row to key in: section, published date, title in the section's
+      style, link, and the step 9 comparison link for column F if there is
+      one. Record this in `data/runs/<run-id>/tracker.json`: one object per
+      update, `{"index": <n>, "title": "...", "decision": "already in sheet | to key in manually",
+      "section": "..."}`.
    A "coming soon" placeholder with no document and no date is not logged; log
    it when the document is published.
 
@@ -302,10 +272,12 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
    (`C:\Users\LimNikSern\OneDrive - YYC Holdings Sdn Bhd\Desktop`) is synced to
    OneDrive (driveId `b!c72TvkM-p0iQSpPohUQim6-Rg752vbpMoHl0EhzLiXnwydZ5nc8WRab_iwwqHHQU`,
    folder listing: `read_resource` on `file:///<driveId>/Desktop` or on a folder's uri).
-   Save only the updates the user approved for the Updates 2026 sheet in step 10
-   (the same set, even if the workbook save itself failed). **Ask first:** with
-   the step 10 question, list each item's proposed folder and file name, and save
-   only after the user agrees.
+   Offer the updates in `updates.json` that have a document (skip ones with no
+   file, e.g. a "coming soon" placeholder). **Ask first:** list each item's
+   proposed folder and file name and ask with AskUserQuestion (one item:
+   "Save <title> to <folder>?" with "Save" and "Don't save"; two or more: a
+   `multiSelect` "Which documents should I save to your Desktop?"). Save only
+   what the user picks.
    1. **Folder, following the layout already there** (list the folder first and
       match its sub-folders and file naming; create a missing year folder with
       `sharepoint_create_folder`):
@@ -340,7 +312,7 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
       - Gazette: add a row to `!Federal Gazette\_Gazette Download Index.xlsx`
         (columns Year, Gazette `PUA NNN-YYYY`, Title, File `<year>\<file name>`,
         Status `Downloaded`, Source used `Tracker link`, Tracker rows
-        `Updates 2026!D<row>` from step 10, Notes). Download it with `?as=file`,
+        `Updates 2026!D<row>` if step 10 found it in the sheet, else blank, Notes). Download it with `?as=file`,
         add the row with a script that keeps the rest of the file as it is,
         check it, and replace it with `sharepoint_update_file`.
       - SST: update `!!SST\_Reference\SST_Malaysia_Industry_Reference.md` as its
