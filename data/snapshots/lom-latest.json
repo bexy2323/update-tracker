@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-16T05:28:38.823Z",
+  "fetched_at": "2026-12-16T08:44:45.610Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -289,7 +289,7 @@
         "Top Hit (All Time)",
         "Views",
         "Top Hit (Weekly)",
-        "Act 887 887"
+        "Act 887 911"
       ]
     }
   ]
