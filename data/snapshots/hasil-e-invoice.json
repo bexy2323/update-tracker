@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-12-17T01:23:19.428Z",
+  "fetched_at": "2026-12-17T05:23:06.144Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -2483,6 +2483,18 @@
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-perak-bil-1-2027/"
         },
         {
+          "label": "Bil. 03/2027 Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 03/2027 12 Januari 2027 (Selasa) 9:30 am – 1:00 pm Mutiara I, Menara HASiL Pulau Pinang, Pulau Pinang Tarikh tutup: 10 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-pulau-pinang-georgetown-bil-03-2027/"
+        },
+        {
+          "label": "Bil. 02/2027 Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 02/2027 7 Januari 2027 (Khamis) 9:30 am – 1:00 pm Bilik Mesyuarat, Tingkat 2, Wisma HASiL Bukit Mertajam, Pulau Pinang Tarikh tutup: 5 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-pulau-pinang-bukit-mertajam-bil-02-2027/"
+        },
+        {
+          "label": "Bil. 01/2027 Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 01/2027 5 Januari 2027 (Selasa) 9:30 am – 1:00 pm Mutiara I, Menara HASiL Pulau Pinang, Pulau Pinang Tarikh tutup: 3 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-pulau-pinang-georgetown-bil-01-2027/"
+        },
+        {
           "label": "Bil. 27/2026 Webinar e-Invois Anjuran HASiL Sarawak Bil. 27/2026 29 Disember 2026 (Selasa) 9:00 am – 11:30 am Ms. Teams Tarikh tutup: 24 Disember 2026",
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-sarawak-bil-27-2026/"
         },
@@ -4047,6 +4059,21 @@
         "14 Januari 2027 (Khamis)",
         "Webinar melalui Ms. Teams",
         "Tarikh tutup: 11 Januari 2027",
+        "Bil. 03/2027",
+        "Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 03/2027",
+        "12 Januari 2027 (Selasa)",
+        "9:30 am – 1:00 pm",
+        "Mutiara I, Menara HASiL Pulau Pinang, Pulau Pinang",
+        "Tarikh tutup: 10 Januari 2027",
+        "Bil. 02/2027",
+        "Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 02/2027",
+        "7 Januari 2027 (Khamis)",
+        "Bilik Mesyuarat, Tingkat 2, Wisma HASiL Bukit Mertajam, Pulau Pinang",
+        "Tarikh tutup: 5 Januari 2027",
+        "Bil. 01/2027",
+        "Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 01/2027",
+        "5 Januari 2027 (Selasa)",
+        "Tarikh tutup: 3 Januari 2027",
         "Bil. 27/2026",
         "Webinar e-Invois Anjuran HASiL Sarawak Bil. 27/2026",
         "29 Disember 2026 (Selasa)",
@@ -4082,8 +4109,6 @@
         "Tarikh tutup: 11 Disember 2026",
         "Bil. 62/2026",
         "Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 62/2026",
-        "9:30 am – 1:00 pm",
-        "Bilik Mesyuarat, Tingkat 2, Wisma HASiL Bukit Mertajam, Pulau Pinang",
         "Bil. 30/2026",
         "Webinar e-Invois Anjuran HASiL WP Putrajaya (Cheras) Bil. 30/2026",
         "15 Disember 2026 (Selasa)",
@@ -4110,7 +4135,6 @@
         "Bil. 61/2026",
         "Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 61/2026",
         "9 Disember 2026 (Rabu)",
-        "Mutiara I, Menara HASiL Pulau Pinang, Pulau Pinang",
         "Tarikh tutup: 7 Disember 2026",
         "Bil. 37/2026",
         "Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 37/2026",
