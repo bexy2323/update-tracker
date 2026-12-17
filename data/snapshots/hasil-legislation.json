@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-legislation",
   "url": "https://www.hasil.gov.my/en/perundangan/akta/",
-  "fetched_at": "2026-12-17T05:27:20.013Z",
+  "fetched_at": "2026-12-17T08:44:25.909Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/perundangan/akta/",
@@ -1296,6 +1296,10 @@
         {
           "label": "Utilisation of Company Income Tax Credit as a Set-Off (Available in Malay Only) (29.92 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/GPHDN_1_2008.pdf"
+        },
+        {
+          "label": "Guidelines (208.40 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20261217-Guidelines-Types-Of-Serious-Diseases-For-The-Purpose-Of-Paragraph-461g-Of-The-Income-Tax-Act-1967.pdf"
         },
         {
           "label": "Guidelines (661.70 KB)",

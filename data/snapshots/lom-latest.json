@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-17T05:27:24.968Z",
+  "fetched_at": "2026-12-17T08:44:31.014Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -34,6 +34,30 @@
         {
           "label": "Today 16 Dec 15 Dec 14 Dec 13 Dec 12 Dec 11 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "P.U. (A) 416/2026 - EMPLOYEES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDE2LzIwMjZ8YjE1NmVkNjRmNGQ2OTk2NDhhNThjODNhZWViODM5MGY0N2FkZTVjMDM0NjIzNzY5NDYwODRkMzQzN2IwODk1Yg%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 417/2026 - SELF-EMPLOYMENT SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDE3LzIwMjZ8MmZiNmExYTViMDZhODcwZTg4MWY5NzQ1OTM3OTM1YTBjZmMzYWNkYjE3MjhmNzkwZjBiNzllNzA2Yzk0MmY3Yg%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 418/2026 - EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (SUPPLY) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDE4LzIwMjZ8NjdiYjQzNmY0OWM1YzNlMjZmMGEzYTg5YjVjM2UzMTc3MTE2MmFkMjEwMjBjNGM2ODQ3NWNjYTExNzUzZDNkYw%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 419/2026 - HOUSEWIVES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDE5LzIwMjZ8N2NiNTliNTVlOGUzZTE0N2E0ZjZhMWYwNjdhN2I5NmM4YmI5ZTQxOGZiYTM5NzU4MDIxMzMxZjgyMzM0NDgzZA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 543/2026 - AUTHORIZATION UNDER PARAGRAPH 120(1)(e)",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTQzLzIwMjZ8ODA5MTY2NjJhYWM1MzdiNDAwNGE3MTYxNmU5NzcxYTcyZjQ2ZWMwOWNkMTAyOWRlYTU5YjA4YzA1YWQ1ODg2MA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 544/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTQ0LzIwMjZ8NjkzNDVmMDQ1NDQ5MzkwNTlmNjZjMDQyMzFmNGJhYWEwYTg0ZmNmNWJmMDVkZWEzZDI5M2ZlYzZmNWVmMzI3MQ%3D%3D"
         },
         {
           "label": "P.U. (A) 413/2026 - POISONS (AMENDMENT OF POISONS LIST) ORDER 2026",
@@ -140,35 +164,35 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
-          "label": "CONTROL OF SMOKING PRODUCTS FOR PUBLIC HEALTH (CONTROL OF SALE) (AMENDMENT) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDE1LzIwMjZ8MWM2NzQ4MWI1YzEwNTI1YTIxZmUxOGZlNDg4N2Y2M2U3M2UzZGMxN2JjNjIyOWEyZjVmZjIyNjkyYzcyMTI2YQ%3D%3D"
+          "label": "HOUSEWIVES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDE5LzIwMjZ8NDBlNjIyZDc3YzE0MjMxNWU3ZmUxMmE1NzFlZWI1NTZjYzI0YTNkY2M2ZTBjN2ZhMWYyYzQ0ZDgxNGYzODk3Yw%3D%3D"
         },
         {
-          "label": "CONTROL OF SMOKING PRODUCTS FOR PUBLIC HEALTH (PACKAGING AND LABELLING) (AMENDMENT) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDE0LzIwMjZ8NGM0MjEyMWRhNWVlMTYxMGIyZjgxMjk1YTRlZmNkNGRiMGU4MWI4MDAyYzZmODBlYjA1YmNkMDk2MGUwYWY4ZA%3D%3D"
+          "label": "EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (SUPPLY) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDE4LzIwMjZ8MGUzMGJlYTJjNGM3YzNlN2I5YmFiYzlkNmU2ZjJmODE2NDM3NzY0MjMwNDlmYTU4NDYzYzI2ZmIxZDRhZTNkMQ%3D%3D"
         },
         {
-          "label": "POISONS (AMENDMENT OF POISONS LIST) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDEzLzIwMjZ8N2NkNzI2OTAxN2Q4MzE0ZTEwNzg4OGI2ZDk0NTcyZDFmYTMyM2ZkYmNkYTE4NjE3YjJiMmYzYWI4M2RhMDFiNQ%3D%3D"
+          "label": "SELF-EMPLOYMENT SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDE3LzIwMjZ8Y2I2MmNmNzQ3YmI5YWM1OTJmMThmYTI2M2Q0ZDE2OTlkMDYzYTkwYjc0ZmJmMTEzYzczZTE0NzdjZWM1ODRlOA%3D%3D"
         },
         {
-          "label": "P.U. (A) 415/2026 - CONTROL OF SMOKING PRODUCTS FOR PUBLIC HEALTH (CONTROL OF SALE) (AMENDMENT) REGULATIONS 2026 P.U. (A) 414/2026 - CONTROL OF SMOKING PRODUCTS FOR PUBLIC HEALTH (PACKAGING AND LABELLING) (AMENDMENT) REGULATIONS 2026 P.U. (A) 413/2026 - POISONS (AMENDMENT OF POISONS LIST) ORDER 2026 See All...",
+          "label": "P.U. (A) 419/2026 - HOUSEWIVES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026 P.U. (A) 418/2026 - EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (SUPPLY) REGULATIONS 2026 P.U. (A) 417/2026 - SELF-EMPLOYMENT SOCIAL SECURITY (SUPPLY) REGULATIONS 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
+        },
+        {
+          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTQ0LzIwMjZ8MTM0NmEzN2I2MjE1ZjM4ZGU0MjdlMzZlNDYxNzlkNzEyOTI4YjQ4ODMwODIxNDI2ZDg2YzM5MmE2YTMzNzkyMA%3D%3D"
+        },
+        {
+          "label": "AUTHORIZATION UNDER PARAGRAPH 120(1)(e)",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTQzLzIwMjZ8NTVhOWI1YjU2MWJiOTdlMGM1MjA1NDc4MWFhZmU4MzM0ZWNlNmE0NTY2ZGU1NGZhNTYwMTQ3OGI0OTM3YTVhNQ%3D%3D"
         },
         {
           "label": "APPOINTMENT OF MEMBER OF THE COMPETITION COMMISSION",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTQyLzIwMjZ8NmYzZDhiZjBkMTUzMTc3MTQwOWUwOGQwOWU1MDU4ODg4MzUwNjQ5MTE1ZmRiZGQzZDdiOGJiZjNjOWY1ZjNlMA%3D%3D"
         },
         {
-          "label": "NOTICE TO THIRD PARTIES",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTQxLzIwMjZ8NGRjOGU1OTYwMjI4OGIxMmEyMjdiNWNhN2E0MzEwYTQzYTVjZDM4ZmY0ZjI5MWRhZTFjMzIwYzM1MGY5MjAyNg%3D%3D"
-        },
-        {
-          "label": "NOTIFICATION UNDER SUBSECTION 10(7)",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTQwLzIwMjZ8MjVkYjQ4NmQxNWM1ZDIzMzIyNGIxNzFjYjU2MjIxZDAwNDFjMzNkNzYzZmNhYjMwYTc2OTUzZjAxNGUzZjkxOQ%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 542/2026 - APPOINTMENT OF MEMBER OF THE COMPETITION COMMISSION P.U. (B) 541/2026 - NOTICE TO THIRD PARTIES P.U. (B) 540/2026 - NOTIFICATION UNDER SUBSECTION 10(7) See All...",
+          "label": "P.U. (B) 544/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 543/2026 - AUTHORIZATION UNDER PARAGRAPH 120(1)(e) P.U. (B) 542/2026 - APPOINTMENT OF MEMBER OF THE COMPETITION COMMISSION See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -189,12 +213,17 @@
         "13 Dec",
         "12 Dec",
         "11 Dec",
-        "There is no record to display",
         "P.U. (A)",
+        "P.U. (A) 416/2026 - EMPLOYEES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
+        "P.U. (A) 417/2026 - SELF-EMPLOYMENT SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
+        "P.U. (A) 418/2026 - EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (SUPPLY) REGULATIONS 2026",
+        "P.U. (A) 419/2026 - HOUSEWIVES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
+        "P.U. (B)",
+        "P.U. (B) 543/2026 - AUTHORIZATION UNDER PARAGRAPH 120(1)(e)",
+        "P.U. (B) 544/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (A) 413/2026 - POISONS (AMENDMENT OF POISONS LIST) ORDER 2026",
         "P.U. (A) 414/2026 - CONTROL OF SMOKING PRODUCTS FOR PUBLIC HEALTH (PACKAGING AND LABELLING) (AMENDMENT) REGULATIONS 2026",
         "P.U. (A) 415/2026 - CONTROL OF SMOKING PRODUCTS FOR PUBLIC HEALTH (CONTROL OF SALE) (AMENDMENT) REGULATIONS 2026",
-        "P.U. (B)",
         "P.U. (B) 540/2026 - NOTIFICATION UNDER SUBSECTION 10(7)",
         "P.U. (B) 541/2026 - NOTICE TO THIRD PARTIES",
         "P.U. (B) 542/2026 - APPOINTMENT OF MEMBER OF THE COMPETITION COMMISSION",
@@ -205,6 +234,7 @@
         "P.U. (A) 407/2026 - ONLINE SAFETY (APPOINTMENT AND REVOCATION OF APPOINTMENT OF CHAIRMAN OF THE ONLINE SAFETY APPEAL TRIBUNAL) ORDER 2026",
         "P.U. (A) 408/2026 - MALAYSIA DEPOSIT INSURANCE CORPORATION (WAIVER OF PAYMENT OF PREMIUM OR LEVY) ORDER 2026",
         "P.U. (B) 539/2026 - NOTIFICATION OF VALUE OF CRUDE PALM OIL UNDER SECTION 12",
+        "There is no record to display",
         "P.U. (B) 538/2026 - NOTICE OF CONTESTED ELECTION LEGISLATIVE ASSEMBLY FOR THE STATE OF SARAWAK CORRIGENDUM",
         "Principal Act",
         "889 - CYBERCRIMES ACT 2026",
@@ -224,7 +254,7 @@
         "Top Hit (All Time)",
         "Views",
         "Top Hit (Weekly)",
-        "Act 574 946"
+        "Act 574 977"
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-12-17T05:23:06.144Z",
+  "fetched_at": "2026-12-17T08:40:15.657Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -2475,23 +2475,35 @@
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-perak-bil-2-2027/"
         },
         {
+          "label": "Bil. 6/2027 Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 6/2027 21 Januari 2027 (Khamis) 9:30 am – 1:00 pm Bilik Mesyuarat, Tingkat 2, Wisma HASiL Bukit Mertajam, Pulau Pinang Tarikh tutup: 19 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-pulau-pinang-bukit-mertajam-bil-6-2027/"
+        },
+        {
           "label": "Bil. 1/2027 Taklimat e-Invois Anjuran HASiL Perak (Taiping) Bil. 1/2027 20 Januari 2027 (Khamis) 9:00 am – 1:00 pm Dewan HASiL, Aras 3, Menara HASiL Taiping, Perak Tarikh tutup: 19 Januari 2027",
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-anjuran-hasil-perak-taiping-bil-1-2027/"
+        },
+        {
+          "label": "Bil. 5/2027 Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 5/2027 19 Januari 2027 (Selasa) 9:30 am – 1:00 pm Mutiara I, Menara HASiL Pulau Pinang, Pulau Pinang Tarikh tutup: 17 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-pulau-pinang-georgetown-bil-05-2027/"
         },
         {
           "label": "Bil. 1/2027 Webinar e-Invois Anjuran HASiL Perak Bil. 1/2027 14 Januari 2027 (Khamis) 10:00 am – 12:00 pm Webinar melalui Ms. Teams Tarikh tutup: 11 Januari 2027",
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-perak-bil-1-2027/"
         },
         {
-          "label": "Bil. 03/2027 Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 03/2027 12 Januari 2027 (Selasa) 9:30 am – 1:00 pm Mutiara I, Menara HASiL Pulau Pinang, Pulau Pinang Tarikh tutup: 10 Januari 2027",
+          "label": "Bil. 4/2027 Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 4/2027 14 Januari 2027 (Khamis) 9:30 am – 1:00 pm Bilik Mesyuarat, Tingkat 2, Wisma HASiL Bukit Mertajam, Pulau Pinang Tarikh tutup: 12 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-pulau-pinang-bukit-mertajam-bil-04-2027/"
+        },
+        {
+          "label": "Bil. 3/2027 Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 3/2027 12 Januari 2027 (Selasa) 9:30 am – 1:00 pm Mutiara I, Menara HASiL Pulau Pinang, Pulau Pinang Tarikh tutup: 10 Januari 2027",
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-pulau-pinang-georgetown-bil-03-2027/"
         },
         {
-          "label": "Bil. 02/2027 Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 02/2027 7 Januari 2027 (Khamis) 9:30 am – 1:00 pm Bilik Mesyuarat, Tingkat 2, Wisma HASiL Bukit Mertajam, Pulau Pinang Tarikh tutup: 5 Januari 2027",
+          "label": "Bil. 2/2027 Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 2/2027 7 Januari 2027 (Khamis) 9:30 am – 1:00 pm Bilik Mesyuarat, Tingkat 2, Wisma HASiL Bukit Mertajam, Pulau Pinang Tarikh tutup: 5 Januari 2027",
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-pulau-pinang-bukit-mertajam-bil-02-2027/"
         },
         {
-          "label": "Bil. 01/2027 Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 01/2027 5 Januari 2027 (Selasa) 9:30 am – 1:00 pm Mutiara I, Menara HASiL Pulau Pinang, Pulau Pinang Tarikh tutup: 3 Januari 2027",
+          "label": "Bil. 1/2027 Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 1/2027 5 Januari 2027 (Selasa) 9:30 am – 1:00 pm Mutiara I, Menara HASiL Pulau Pinang, Pulau Pinang Tarikh tutup: 3 Januari 2027",
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-pulau-pinang-georgetown-bil-01-2027/"
         },
         {
@@ -4049,29 +4061,36 @@
         "10:00 am – 12:00 pm",
         "Webinar melalui Ms.Teams",
         "Tarikh tutup: 18 Januari 2027",
+        "Bil. 6/2027",
+        "Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 6/2027",
+        "9:30 am – 1:00 pm",
+        "Bilik Mesyuarat, Tingkat 2, Wisma HASiL Bukit Mertajam, Pulau Pinang",
+        "Tarikh tutup: 19 Januari 2027",
         "Bil. 1/2027",
         "Taklimat e-Invois Anjuran HASiL Perak (Taiping) Bil. 1/2027",
         "20 Januari 2027 (Khamis)",
         "9:00 am – 1:00 pm",
         "Dewan HASiL, Aras 3, Menara HASiL Taiping, Perak",
-        "Tarikh tutup: 19 Januari 2027",
+        "Bil. 5/2027",
+        "Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 5/2027",
+        "19 Januari 2027 (Selasa)",
+        "Mutiara I, Menara HASiL Pulau Pinang, Pulau Pinang",
+        "Tarikh tutup: 17 Januari 2027",
         "Webinar e-Invois Anjuran HASiL Perak Bil. 1/2027",
         "14 Januari 2027 (Khamis)",
         "Webinar melalui Ms. Teams",
         "Tarikh tutup: 11 Januari 2027",
-        "Bil. 03/2027",
-        "Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 03/2027",
+        "Bil. 4/2027",
+        "Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 4/2027",
+        "Tarikh tutup: 12 Januari 2027",
+        "Bil. 3/2027",
+        "Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 3/2027",
         "12 Januari 2027 (Selasa)",
-        "9:30 am – 1:00 pm",
-        "Mutiara I, Menara HASiL Pulau Pinang, Pulau Pinang",
         "Tarikh tutup: 10 Januari 2027",
-        "Bil. 02/2027",
-        "Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 02/2027",
+        "Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 2/2027",
         "7 Januari 2027 (Khamis)",
-        "Bilik Mesyuarat, Tingkat 2, Wisma HASiL Bukit Mertajam, Pulau Pinang",
         "Tarikh tutup: 5 Januari 2027",
-        "Bil. 01/2027",
-        "Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 01/2027",
+        "Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 1/2027",
         "5 Januari 2027 (Selasa)",
         "Tarikh tutup: 3 Januari 2027",
         "Bil. 27/2026",
