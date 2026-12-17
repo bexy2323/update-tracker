@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-announcements-media",
   "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
-  "fetched_at": "2026-12-16T08:39:07.386Z",
+  "fetched_at": "2026-12-17T01:21:59.372Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
@@ -14,10 +14,6 @@
         {
           "label": "Media Release 04 Dec 2026 MA. SIVANESAN DILANTIK SEBAGAI ANGGOTA LEMBAGA HASIL CYBERJAYA, 4 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) ingin memaklumkan pelantikan YBrs. Encik Ma. Sivanesan A/L Marimuthu @ Muthiah, Setiausaha Bahagian Cukai, Kementerian Kewangan Malaysia sebagai Anggota Lembaga HASiL berkuat kuasa mulai 1 Disember 2026. Click here to download",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIyOA%3D%3D"
-        },
-        {
-          "label": "Announcement 02 Dec 2026 HASIL NEWS SPECIAL EDITION CELEBRATING 30 YEARS OF HASIL Please be informed that HASiL News Special Edition Celebrating 30 Years of HASiL can now be downloaded from HASiL Official Portal. Click here to download",
-          "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMTg%3D"
         },
         {
           "label": "Media Release 01 Dec 2026 KONVOKESYEN AKADEMI PERCUKAIAN MALAYSIA (APM) KE-8: 699 PEGAWAI HASIL TERIMA PENGIKTIRAFAN PROFESIONAL BANGI, 1 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) terus memperkukuh pembangunan modal insan bagi melahirkan warga kerja yang kompeten, profesional dan berintegriti, selaras dengan keperluan mendepani landskap percukaian yang semakin dinamik serta perke",
@@ -108,7 +104,7 @@
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMDY%3D"
         },
         {
-          "label": "Announcement 23 Sep 2026 Notice of System Maintenance Activities Please be informed that several HASiL systems will be temporarily unavailable to facilitate system maintenance activities. The system downtime schedule is as follows: HASiL e-Appointment Portal Unavailable from 21 September 2026 (Monday), 10:00 PM Until further notice Tax Evasion Reporting Portal (e-Pelarian Cukai) Unavailable from 2",
+          "label": "Announcement 23 Sep 2026 NOTICE OF SYSTEM MAINTENANCE ACTIVITIES Please be informed that several HASiL systems will be temporarily unavailable to facilitate system maintenance activities. The system downtime schedule is as follows: HASiL e-Appointment Portal Unavailable from 21 September 2026 (Monday), 10:00 PM Until further notice Tax Evasion Reporting Portal (e-Pelarian Cukai) Unavailable from 2",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMDM%3D"
         },
         {
@@ -462,10 +458,6 @@
         "04 Dec 2026",
         "MA. SIVANESAN DILANTIK SEBAGAI ANGGOTA LEMBAGA HASIL",
         "CYBERJAYA, 4 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) ingin memaklumkan pelantikan YBrs. Encik Ma. Sivanesan A/L Marimuthu @ Muthiah, Setiausaha Bahagian Cukai, Kementerian Kewangan Malaysia sebagai Anggota Lembaga HASiL berkuat kuasa mulai 1 Disember 2026. Click here to download",
-        "Announcement",
-        "02 Dec 2026",
-        "HASIL NEWS SPECIAL EDITION CELEBRATING 30 YEARS OF HASIL",
-        "Please be informed that HASiL News Special Edition Celebrating 30 Years of HASiL can now be downloaded from HASiL Official Portal. Click here to download",
         "01 Dec 2026",
         "KONVOKESYEN AKADEMI PERCUKAIAN MALAYSIA (APM) KE-8: 699 PEGAWAI HASIL TERIMA PENGIKTIRAFAN PROFESIONAL",
         "BANGI, 1 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) terus memperkukuh pembangunan modal insan bagi melahirkan warga kerja yang kompeten, profesional dan berintegriti, selaras dengan keperluan mendepani landskap percukaian yang semakin dinamik serta perkembangan teknologi. Click here to download",
@@ -483,6 +475,7 @@
         "23 Nov 2026",
         "HASIL PERKUKUH KERJASAMA INDUSTRI, PERMUDAH PEMATUHAN CUKAI DAN TINGKAT KEYAKINAN KOMUNITI PERNIAGAAN",
         "CYBERJAYA, 23 NOVEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) terus memperkukuh kecekapan pentadbiran cukai, khususnya urusan bayaran balik lebihan cukai, pelaksanaan e-Invois dan kemudahan pematuhan bagi memastikan persekitaran percukaian negara kekal responsif terhadap keperluan komuniti perniagaan. Click here to download",
+        "Announcement",
         "06 Nov 2026",
         "NOTICE OF TEMPORARY SERVICE DISRUPTION DUE TO SCHEDULED MAINTENANCE",
         "Please be informed that the HASiL Official Portal will experience temporary service disruption due to scheduled maintenance as follows: Start Date/Time : 6 November 2026, Friday / 10.00 p.m End Date/Time : 7 November 2026, Saturday / 12.00 a.m We apologise for any inconvenience caused. Your cooperation and understanding are greatly appreciated. Thank you.",
@@ -525,7 +518,10 @@
         "HASIL PERKUKUH JARINGAN MEDIA SABAH, TINGKAT KEFAHAMAN DAN KEPERCAYAAN MASYARAKAT",
         "KOTA KINABALU – Usaha mendekatkan maklumat percukaian kepada masyarakat terus diperkasa oleh Lembaga Hasil Dalam Negeri Malaysia (HASiL) melalui kerjasama berterusan dengan pengamal media di Sabah, khususnya dalam memastikan perkembangan dan perubahan sistem percukaian dapat difahami dengan tepat dan jelas oleh rakyat. Click here to download",
         "25 Sep 2026",
-        "Please be informed that Technical Guidelines: Guidelines on Capital Gains Tax for Unlisted Shares can now be downloaded from HASiL Official Portal. Click here to download"
+        "Please be informed that Technical Guidelines: Guidelines on Capital Gains Tax for Unlisted Shares can now be downloaded from HASiL Official Portal. Click here to download",
+        "23 Sep 2026",
+        "NOTICE OF SYSTEM MAINTENANCE ACTIVITIES",
+        "Please be informed that several HASiL systems will be temporarily unavailable to facilitate system maintenance activities. The system downtime schedule is as follows: HASiL e-Appointment Portal Unavailable from 21 September 2026 (Monday), 10:00 PM Until further notice Tax Evasion Reporting Portal (e-Pelarian Cukai) Unavailable from 21 September 2026 (Monday), 10:00 PM Until further notice Customer…"
       ]
     }
   ]

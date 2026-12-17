@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-12-16T08:40:24.093Z",
+  "fetched_at": "2026-12-17T01:23:19.428Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -123,7 +123,7 @@
           "href": "https://www.hasil.gov.my/wp-content/uploads/IRBM-e-Invoice-Guideline.pdf"
         },
         {
-          "label": "e-Invoice Specific Guideline Version 4.9 (published on 7 September 2026) Download (1.58 MB)",
+          "label": "e-Invoice Specific Guideline Version 4.10 (published on 16 December 2026) Download (2.88 MB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/IRBM-e-Invoice-Specific-Guideline.pdf"
         }
       ],
@@ -136,8 +136,8 @@
         "Download",
         "(876.19 KB)",
         "e-Invoice Specific Guideline",
-        "Version 4.9 (published on 7 September 2026)",
-        "(1.58 MB)"
+        "Version 4.10 (published on 16 December 2026)",
+        "(2.88 MB)"
       ]
     },
     {
@@ -150,7 +150,7 @@
           "image": true
         },
         {
-          "label": "General Frequently Asked Questions Download (1.31 MB)",
+          "label": "General Frequently Asked Questions Updated Download (2.53 MB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm-e-invoice-general-faqs.pdf"
         },
         {
@@ -166,8 +166,8 @@
           "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm_industry-specific-faqs_telecommunication_microsite_bi-1.pdf"
         },
         {
-          "label": "e-Commerce Download (60.26 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm_industry-specific-faqs_e-commerce_microsite_bi-1.pdf"
+          "label": "e-Commerce Updated Download (124.29 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm_industry-specific-faqs_e-commerce_microsite_bi.pdf"
         },
         {
           "label": "Petroleum Operations Download (85.39 KB)",
@@ -208,8 +208,9 @@
         "FAQ",
         "General",
         "General Frequently Asked Questions",
+        "Updated",
         "Download",
-        "(1.31 MB)",
+        "(2.53 MB)",
         "Industry (Specific)",
         "Healthcare",
         "(64.75 KB)",
@@ -218,7 +219,7 @@
         "Telecommunication",
         "(38.88 KB)",
         "e-Commerce",
-        "(60.26 KB)",
+        "(124.29 KB)",
         "Petroleum Operations",
         "(85.39 KB)",
         "Insurance and Takaful",
@@ -236,7 +237,6 @@
         "Watch",
         "MyInvois Portal",
         "MyInvois Portal FAQs",
-        "Updated",
         "(358.58 KB)"
       ]
     },
