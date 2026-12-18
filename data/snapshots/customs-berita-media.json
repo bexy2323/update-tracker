@@ -1,7 +1,7 @@
 {
   "check_id": "customs-berita-media",
   "url": "https://customs.gov.my/ms/arkib/liputan-media",
-  "fetched_at": "2026-12-18T01:28:13.244Z",
+  "fetched_at": "2026-12-18T05:28:01.861Z",
   "pages": [
     {
       "url": "https://customs.gov.my/ms/arkib/liputan-media",
@@ -72,6 +72,18 @@
           "href": "https://www.customs.gov.my/ms/arkib/tender-sebut-harga"
         },
         {
+          "label": "JKDM PERKUKUH KERJASAMA PERKASTAMAN DENGAN REPUBLIK TAJIKISTAN MENERUSI PEMETERAIAN MoU",
+          "href": "https://www.customs.gov.my/ms/arkib/liputan-media/liputan-media/jkdm-perkukuh-kerjasama-perkastaman-dengan-republik-tajikistan-menerusi-pemeteraian-mou"
+        },
+        {
+          "label": "JKDM–LHDNM PERKUKUH KERJASAMA STRATEGIK, PERTINGKAT KECEKAPAN PUNGUTAN HASIL DARIPADA PLATFORM E-DAGANG",
+          "href": "https://www.customs.gov.my/ms/arkib/liputan-media/liputan-media/jkdm-lhdnm-perkukuh-kerjasama-strategik-pertingkat-kecekapan-pungutan-hasil-daripada-platform-e-dagang"
+        },
+        {
+          "label": "JKDM KOMITED MEMPERKASA SINERGI KERAJAAN DAN INDUSTRI DALAM MESYUARAT TECHNICAL WORKING GROUP ON TAXATION (TWGT) BIL. 4/2026",
+          "href": "https://www.customs.gov.my/ms/arkib/liputan-media/liputan-media/jkdm-komited-memperkasa-sinergi-kerajaan-dan-industri-dalam-mesyuarat-technical-working-group-on-taxation-twgt-bil-4-2026"
+        },
+        {
           "label": "𝐌𝐄𝐌𝐏𝐄𝐑𝐊𝐔𝐊𝐔𝐇 𝐉𝐀𝐋𝐈𝐍𝐀𝐍, 𝐌𝐄𝐌𝐏𝐄𝐑𝐊𝐀𝐒𝐀 𝐊𝐄𝐑𝐉𝐀𝐒𝐀𝐌𝐀! - 𝐌𝐄𝐒𝐘𝐔𝐀𝐑𝐀𝐓 𝐁𝐈𝐋𝐀𝐓𝐄𝐑𝐀𝐋 𝐊𝐄-𝟐𝟐 𝐉𝐊𝐃𝐌 – 𝐃𝐉𝐁𝐂 𝐈𝐍𝐃𝐎𝐍𝐄𝐒𝐈𝐀",
           "href": "https://www.customs.gov.my/ms/arkib/liputan-media/liputan-media/memperkukuh-jalinan-memperkasa-kerjasama-mesyuarat-bilateral-ke-22-jkdm-djbc-indonesia"
         },
@@ -138,18 +150,6 @@
         {
           "label": "THE 13TH MASTER EXEMPTION LIST (MEL) WORKING GROUP MEETING AND 15TH E-JDA CUSTOMS WORKING GROUP MEETING FOR THE JOINT DEVELOPMENT AREA (JDA)",
           "href": "https://www.customs.gov.my/ms/arkib/liputan-media/liputan-media/the-13th-master-exemption-list-mel-working-group-meeting-and-15th-e-jda-customs-working-group-meeting-for-the-joint-development-area-jda"
-        },
-        {
-          "label": "KUNJUNGAN HORMAT PESURUHJAYA TINGGI KANADA KE MALAYSIA DAN CANADA BORDER SERVICES AGENCY (CBSA) KEPADA KETUA PENGARAH KASTAM",
-          "href": "https://www.customs.gov.my/ms/arkib/liputan-media/liputan-media/kunjungan-hormat-pesuruhjaya-tinggi-kanada-ke-malaysia-dan-canada-border-services-agency-cbsa-kepada-ketua-pengarah-kastam"
-        },
-        {
-          "label": "JKDM IBU PEJABAT TUMPASKAN SINDIKET PENGEDARAN DADAH ANTARABANGSA MELIBATKAN RAMPASAN 4.83 TAN DADAH BERNILAI RM300.72 JUTA",
-          "href": "https://www.customs.gov.my/ms/arkib/liputan-media/liputan-media/jkdm-ibu-pejabat-tumpaskan-sindiket-pengedaran-dadah-antarabangsa-melibatkan-rampasan-4-83-tan-dadah-bernilai-rm300-72-juta"
-        },
-        {
-          "label": "MAJLIS SEMBAH MENGHADAP KETUA PENGARAH KASTAM KE HADAPAN YANG MAHA MULIA (YMM) TENGKU MAHKOTA KELANTAN",
-          "href": "https://www.customs.gov.my/ms/arkib/liputan-media/liputan-media/majlis-sembah-menghadap-ketua-pengarah-kastam-ke-hadapan-yang-maha-mulia-ymm-tengku-mahkota-kelantan"
         },
         {
           "label": "Utama",
@@ -664,6 +664,9 @@
         "Papar #",
         "Semua",
         "TAJUK TARIKH TERBITAN BILANGAN KUNJUNGAN",
+        "JKDM PERKUKUH KERJASAMA PERKASTAMAN DENGAN REPUBLIK TAJIKISTAN MENERUSI PEMETERAIAN MoU",
+        "JKDM–LHDNM PERKUKUH KERJASAMA STRATEGIK, PERTINGKAT KECEKAPAN PUNGUTAN HASIL DARIPADA PLATFORM E-DAGANG",
+        "JKDM KOMITED MEMPERKASA SINERGI KERAJAAN DAN INDUSTRI DALAM MESYUARAT TECHNICAL WORKING GROUP ON TAXATION (TWGT) BIL. 4/2026",
         "𝐌𝐄𝐌𝐏𝐄𝐑𝐊𝐔𝐊𝐔𝐇 𝐉𝐀𝐋𝐈𝐍𝐀𝐍, 𝐌𝐄𝐌𝐏𝐄𝐑𝐊𝐀𝐒𝐀 𝐊𝐄𝐑𝐉𝐀𝐒𝐀𝐌𝐀! - 𝐌𝐄𝐒𝐘𝐔𝐀𝐑𝐀𝐓 𝐁𝐈𝐋𝐀𝐓𝐄𝐑𝐀𝐋 𝐊𝐄-𝟐𝟐 𝐉𝐊𝐃𝐌 – 𝐃𝐉𝐁𝐂 𝐈𝐍𝐃𝐎𝐍𝐄𝐒𝐈𝐀",
         "MEMPERKUKUH JALINAN, MEMPERKASA KERJASAMA - MESYUARAT BILATERAL KE-22 JKDM - DJBC INDONESIA",
         "NAZIRAN PTS BAHAGIAN CDN: STRATEGI MANTAP, PELAKSANAAN TELITI",
@@ -681,9 +684,6 @@
         "KUNJUNGAN HORMAT DELEGASI HOMELAND SECURITY INVESTIGATIONS (HSI) & U.S. CUSTOMS AND BORDER PROTECTION (USCBP) PERKUKUH KERJASAMA STRATEGIK KASTAM DAN KESELAMATAN SEMPADAN",
         "RUNDINGAN ASEAN–INDIA TRADE IN GOODS AGREEMENT SUB-COMMITTEE ON CUSTOMS PROCEDURES AND TRADE FACILITATION (AITIGA SC-CPTF)",
         "THE 13TH MASTER EXEMPTION LIST (MEL) WORKING GROUP MEETING AND 15TH E-JDA CUSTOMS WORKING GROUP MEETING FOR THE JOINT DEVELOPMENT AREA (JDA)",
-        "KUNJUNGAN HORMAT PESURUHJAYA TINGGI KANADA KE MALAYSIA DAN CANADA BORDER SERVICES AGENCY (CBSA) KEPADA KETUA PENGARAH KASTAM",
-        "JKDM IBU PEJABAT TUMPASKAN SINDIKET PENGEDARAN DADAH ANTARABANGSA MELIBATKAN RAMPASAN 4.83 TAN DADAH BERNILAI RM300.72 JUTA",
-        "MAJLIS SEMBAH MENGHADAP KETUA PENGARAH KASTAM KE HADAPAN YANG MAHA MULIA (YMM) TENGKU MAHKOTA KELANTAN",
         "Laman 1 daripada 5"
       ]
     }
