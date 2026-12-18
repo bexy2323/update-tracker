@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-18T05:27:20.303Z",
+  "fetched_at": "2026-12-18T08:43:45.407Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -38,6 +38,10 @@
         {
           "label": "A1177 - ELECTION OFFENCES (AMENDMENT)ACT 2002",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZ0eXBlPWFtZW5kbWVudCZhY3Q9QTExNzd8NWExMzY2MTRmN2QzOGY2NTZmMDE4OTYwYTI2MzVjY2Q2OGYxNGE3NTMxOGEzYzBkNTc5NDg4NjM1M2Q5M2FkYg%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 421/2026 - LEMBAGA PEMBANGUNAN INDUSTRI PEMBINAAN MALAYSIA (RATE OF LEVY) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDIxLzIwMjZ8ZGI1ZDI1NTE1YjdjMDg5MGNlMjY0ZDhiODc5YTU3YzZkODFjYmU0ZTkxY2U4OGM0MDQyMGE1NzE4NjI3NDViYw%3D%3D"
         },
         {
           "label": "P.U. (B) 545/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
@@ -156,6 +160,10 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
+          "label": "LEMBAGA PEMBANGUNAN INDUSTRI PEMBINAAN MALAYSIA (RATE OF LEVY) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDIxLzIwMjZ8NTRkN2M0YThkYWRjMzdmNGY3OTY2NTRjYTg0NzBkMTQ1Njg1NTNjNmM1MmI5MWRiMjM4OTUzYzhjMTkyZmI5MA%3D%3D"
+        },
+        {
           "label": "HOUSEWIVES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDE5LzIwMjZ8NDBlNjIyZDc3YzE0MjMxNWU3ZmUxMmE1NzFlZWI1NTZjYzI0YTNkY2M2ZTBjN2ZhMWYyYzQ0ZDgxNGYzODk3Yw%3D%3D"
         },
@@ -164,11 +172,7 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDE4LzIwMjZ8MGUzMGJlYTJjNGM3YzNlN2I5YmFiYzlkNmU2ZjJmODE2NDM3NzY0MjMwNDlmYTU4NDYzYzI2ZmIxZDRhZTNkMQ%3D%3D"
         },
         {
-          "label": "SELF-EMPLOYMENT SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDE3LzIwMjZ8Y2I2MmNmNzQ3YmI5YWM1OTJmMThmYTI2M2Q0ZDE2OTlkMDYzYTkwYjc0ZmJmMTEzYzczZTE0NzdjZWM1ODRlOA%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 419/2026 - HOUSEWIVES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026 P.U. (A) 418/2026 - EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (SUPPLY) REGULATIONS 2026 P.U. (A) 417/2026 - SELF-EMPLOYMENT SOCIAL SECURITY (SUPPLY) REGULATIONS 2026 See All...",
+          "label": "P.U. (A) 421/2026 - LEMBAGA PEMBANGUNAN INDUSTRI PEMBINAAN MALAYSIA (RATE OF LEVY) (NO. 2) ORDER 2026 P.U. (A) 419/2026 - HOUSEWIVES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026 P.U. (A) 418/2026 - EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (SUPPLY) REGULATIONS 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
@@ -207,9 +211,10 @@
         "12 Dec",
         "Amendment Act",
         "A1177 - ELECTION OFFENCES (AMENDMENT)ACT 2002",
+        "P.U. (A)",
+        "P.U. (A) 421/2026 - LEMBAGA PEMBANGUNAN INDUSTRI PEMBINAAN MALAYSIA (RATE OF LEVY) (NO. 2) ORDER 2026",
         "P.U. (B)",
         "P.U. (B) 545/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
-        "P.U. (A)",
         "P.U. (A) 416/2026 - EMPLOYEES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
         "P.U. (A) 417/2026 - SELF-EMPLOYMENT SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
         "P.U. (A) 418/2026 - EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (SUPPLY) REGULATIONS 2026",
