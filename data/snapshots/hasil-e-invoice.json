@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-12-21T01:23:18.571Z",
+  "fetched_at": "2026-12-21T05:23:04.347Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -166,8 +166,8 @@
           "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm_industry-specific-faqs_telecommunication_microsite_bi-1.pdf"
         },
         {
-          "label": "e-Commerce Updated Download (124.29 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm_industry-specific-faqs_e-commerce_microsite_bi.pdf"
+          "label": "e-Commerce Updated Download (125.34 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm_industry-specific-faqs_e-commerce_microsite_bi-1.pdf"
         },
         {
           "label": "Petroleum Operations Download (85.39 KB)",
@@ -219,7 +219,7 @@
         "Telecommunication",
         "(38.88 KB)",
         "e-Commerce",
-        "(124.29 KB)",
+        "(125.34 KB)",
         "Petroleum Operations",
         "(85.39 KB)",
         "Insurance and Takaful",
@@ -2495,6 +2495,18 @@
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-pulau-pinang-bukit-mertajam-bil-04-2027/"
         },
         {
+          "label": "Bil. 1/2027 Taklimat e-Invois @ Selangor (Klang) Bil.1/2027 14 Januari 2027 (Khamis) 9:30 am – 12:30 pm Bilik Latihan Aras 1, HASiL Satelit Klang, Selangor Tarikh tutup: 12 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-selangor-klang-bil-1-2027/"
+        },
+        {
+          "label": "Bil. 1/2027 Taklimat e-Invois @ Selangor (Petaling Jaya) Bil. 1/2027 13 Januari 2027 (Rabu) 9:30 am – 12:30 pm Dewan Persidangan Sri Intan, Tingkat 20, Menara HASiL Petaling Jaya, Selangor Tarikh tutup: 11 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-selangor-petaling-jaya-bil-1-2027/"
+        },
+        {
+          "label": "Bil. 1/2027 Taklimat e-Invois @ Selangor (Shah Alam) Bil. 1/2027 12 Januari 2027 (Selasa) 9:30 am – 12:30 pm Bilik Mesyuarat Orkid, Aras 7, Menara HASiL Shah Alam, Selangor Tarikh tutup: 10 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-selangor-shah-alam-bil-1-2027/"
+        },
+        {
           "label": "Bil. 3/2027 Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 3/2027 12 Januari 2027 (Selasa) 9:30 am – 1:00 pm Mutiara I, Menara HASiL Pulau Pinang, Pulau Pinang Tarikh tutup: 10 Januari 2027",
           "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-pulau-pinang-georgetown-bil-03-2027/"
         },
@@ -4083,10 +4095,18 @@
         "Bil. 4/2027",
         "Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 4/2027",
         "Tarikh tutup: 12 Januari 2027",
+        "Taklimat e-Invois @ Selangor (Klang) Bil.1/2027",
+        "9:30 am – 12:30 pm",
+        "Bilik Latihan Aras 1, HASiL Satelit Klang, Selangor",
+        "Taklimat e-Invois @ Selangor (Petaling Jaya) Bil. 1/2027",
+        "13 Januari 2027 (Rabu)",
+        "Dewan Persidangan Sri Intan, Tingkat 20, Menara HASiL Petaling Jaya, Selangor",
+        "Taklimat e-Invois @ Selangor (Shah Alam) Bil. 1/2027",
+        "12 Januari 2027 (Selasa)",
+        "Bilik Mesyuarat Orkid, Aras 7, Menara HASiL Shah Alam, Selangor",
+        "Tarikh tutup: 10 Januari 2027",
         "Bil. 3/2027",
         "Taklimat e-Invois @ Pulau Pinang (Georgetown) Bil. 3/2027",
-        "12 Januari 2027 (Selasa)",
-        "Tarikh tutup: 10 Januari 2027",
         "Taklimat e-Invois @ Pulau Pinang (Bukit Mertajam) Bil. 2/2027",
         "7 Januari 2027 (Khamis)",
         "Tarikh tutup: 5 Januari 2027",
@@ -4106,7 +4126,6 @@
         "Bil. 32/2026",
         "Webinar e-Invois Anjuran HASiL WP Putrajaya (Cheras) Bil. 32/2026",
         "22 Disember 2026 (Selasa)",
-        "9:30 am – 12:30 pm",
         "Tarikh tutup: 20 Disember 2026",
         "Bil. 26/2026",
         "Webinar e-Invois Anjuran HASiL Sarawak Bil. 26/2026",
@@ -4206,7 +4225,6 @@
         "Tarikh tutup: 20 November 2026",
         "Bil. 14/2026",
         "Taklimat e-Invois @ Selangor (Klang) Bil. 14/2026",
-        "Bilik Latihan Aras 1, HASiL Satelit Klang, Selangor",
         "Bil. 5/2026",
         "Taklimat e-Invois Anjuran HASiL WP Putrajaya (Bangi) Bil. 5/2026",
         "9:15 am – 1:30 pm",
@@ -4221,7 +4239,6 @@
         "Tarikh tutup: 18 November 2026",
         "Taklimat e-Invois @ Selangor (Shah Alam) Bil. 14/2026",
         "19 November 2026 (Khamis)",
-        "Bilik Mesyuarat Orkid, Aras 7, Menara HASiL Shah Alam, Selangor",
         "Tarikh tutup: 17 November 2026",
         "Bil. 34/2026",
         "Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 34/2026",
