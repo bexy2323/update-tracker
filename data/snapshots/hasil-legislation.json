@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-legislation",
   "url": "https://www.hasil.gov.my/en/perundangan/akta/",
-  "fetched_at": "2026-12-21T05:27:09.503Z",
+  "fetched_at": "2026-12-21T08:44:09.794Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/perundangan/akta/",
@@ -2122,7 +2122,15 @@
           "href": "https://www.hasil.gov.my/wp-content/uploads/TaksiranSendiriPanduanPercukaianBagiKoperasi_Bm.pdf"
         },
         {
-          "label": "Guidelines on Advance Ruling (198.91 KB)",
+          "label": "Guidelines (241.22 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Guidelines-on-Advance-Rulings-2026.pdf"
+        },
+        {
+          "label": "Form (228.26 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Form-KA-Pin.-1_2026.pdf"
+        },
+        {
+          "label": "Guidelines (198.91 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/Guidelines_Advance_Ruling_10062016.pdf"
         }
       ],

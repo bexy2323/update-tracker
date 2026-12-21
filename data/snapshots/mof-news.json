@@ -1,7 +1,7 @@
 {
   "check_id": "mof-news",
   "url": "https://www.mof.gov.my/portal/en/news",
-  "fetched_at": "2026-12-21T05:27:38.266Z",
+  "fetched_at": "2026-12-21T08:44:38.323Z",
   "pages": [
     {
       "url": "https://www.mof.gov.my/portal/en/news",
@@ -22,6 +22,14 @@
         {
           "label": "fas fa-sitemap",
           "href": "https://www.mof.gov.my/portal/en/site-map"
+        },
+        {
+          "label": "RON97 , Unsubsidised RON95 Prices Drop 5 Sen, Diesel Down By 15 Sen - MOF Press Citations 16 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/ron97-unsubsidised-ron95-prices-drop-5-sen-diesel-down-by-15-sen-mof"
+        },
+        {
+          "label": "RON97 , Unsubsidised RON95 Prices Drop 5 Sen, Diesel Down By 15 Sen - MOF",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/ron97-unsubsidised-ron95-prices-drop-5-sen-diesel-down-by-15-sen-mof"
         },
         {
           "label": "Amir Hamzah Hopes To Play A Continued Role In National Development Press Citations 11 December 2026",
@@ -62,14 +70,6 @@
         {
           "label": "Cabinet Pays Tribute To Outgoing Finance Minister Ii Amir Hamzah",
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/cabinet-pays-tribute-to-outgoing-finance-minister-ii-amir-hamzah"
-        },
-        {
-          "label": "Dewan Negara Records Appreciation For Amir Hamzah Press Citations 09 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/dewan-negara-records-appreciation-for-amir-hamzah"
-        },
-        {
-          "label": "Dewan Negara Records Appreciation For Amir Hamzah",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/dewan-negara-records-appreciation-for-amir-hamzah"
         },
         {
           "label": "Press Release",
@@ -182,15 +182,16 @@
         "fas fa-sitemap",
         "Site Map",
         "NEWS & MEDIA",
-        "Amir Hamzah Hopes To Play A Continued Role In National Development",
+        "RON97 , Unsubsidised RON95 Prices Drop 5 Sen, Diesel Down By 15 Sen - MOF",
         "Press Citations",
+        "16 December 2026",
+        "Amir Hamzah Hopes To Play A Continued Role In National Development",
         "11 December 2026",
         "Amir Hamzah Ends Tenure At At Finance Ministry With Special Farewell Ceremony",
         "PM Anwar Expresses Appreciation For Amir Hamzah's Dedicated Service, Contributions To MADANI Govt",
         "Amir Hamzah The Man Who Built The Foundation For A Resilient Malaysia",
         "Cabinet Pays Tribute To Outgoing Finance Minister Ii Amir Hamzah",
         "09 December 2026",
-        "Dewan Negara Records Appreciation For Amir Hamzah",
         "Press Release",
         "Photos",
         "Videos",
