@@ -1,43 +1,51 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-18T08:43:45.407Z",
+  "fetched_at": "2026-12-21T01:27:23.141Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
       "title": "Malaysia Federal Legislation",
       "items": [
         {
-          "label": "Today 17 Dec 16 Dec 15 Dec 14 Dec 13 Dec 12 Dec",
+          "label": "Today 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec 15 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-1"
         },
         {
-          "label": "Today 17 Dec 16 Dec 15 Dec 14 Dec 13 Dec 12 Dec",
+          "label": "Today 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec 15 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-2"
         },
         {
-          "label": "Today 17 Dec 16 Dec 15 Dec 14 Dec 13 Dec 12 Dec",
+          "label": "Today 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec 15 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-3"
         },
         {
-          "label": "Today 17 Dec 16 Dec 15 Dec 14 Dec 13 Dec 12 Dec",
+          "label": "Today 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec 15 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-4"
         },
         {
-          "label": "Today 17 Dec 16 Dec 15 Dec 14 Dec 13 Dec 12 Dec",
+          "label": "Today 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec 15 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-5"
         },
         {
-          "label": "Today 17 Dec 16 Dec 15 Dec 14 Dec 13 Dec 12 Dec",
+          "label": "Today 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec 15 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-6"
         },
         {
-          "label": "Today 17 Dec 16 Dec 15 Dec 14 Dec 13 Dec 12 Dec",
+          "label": "Today 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec 15 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "P.U. (A) 422/2026 - INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON THE EXCHANGE OF GloBE INFORMATION) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDIyLzIwMjZ8N2Y3M2RjMGM5MWE3Y2Y2YmYxZjk1OTQ1ZjM5YjA3MzJjMjA5NTg0ZmI5MDBiZGM3OGIxYjQxNDkwMGU0NTMxMw%3D%3D"
         },
         {
           "label": "A1177 - ELECTION OFFENCES (AMENDMENT)ACT 2002",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZ0eXBlPWFtZW5kbWVudCZhY3Q9QTExNzd8NWExMzY2MTRmN2QzOGY2NTZmMDE4OTYwYTI2MzVjY2Q2OGYxNGE3NTMxOGEzYzBkNTc5NDg4NjM1M2Q5M2FkYg%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 420/2026 - ROAD TRANSPORT (PROHIBITION OF USE OF ROAD) (FEDERAL ROADS) (NO. 8) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDIwLzIwMjZ8M2NkOTMzZjlhZjQ3Y2RkM2ZmOWRhZDQyY2M5MDUzZDFiZGM3ZWM4MTg5ZWVhNGZmNWM1Y2QyOGNiMTQ3MTU3Mg%3D%3D"
         },
         {
           "label": "P.U. (A) 421/2026 - LEMBAGA PEMBANGUNAN INDUSTRI PEMBINAAN MALAYSIA (RATE OF LEVY) (NO. 2) ORDER 2026",
@@ -46,6 +54,38 @@
         {
           "label": "P.U. (B) 545/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTQ1LzIwMjZ8ZDM1NGI4NDQ2ZmJkMjAyYjhjODhkOWU5NDdlZGJjMjZlODA4ZTg2Mjg0NDNhMGRhMzM0ZGZlMDQwMjI1ZWNjOA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 546/2026 - NOTIFICATION OF VALUE OF PALM KERNEL UNDER SECTION 12",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTQ2LzIwMjZ8ZGNjZWZjMDQ1ODhiM2E3NzUxZWZiODBkMTkwZWI1NzRjNmM2MGYyNmYzZDJiMWJlZTU0ZGIyNjg0NzE4NjQwOA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 547/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTQ3LzIwMjZ8Yjg0NDljOWJiMzljMTAyYjdlY2VjYTFkYTJkNDMwZmRiZjM0NGYxNzdmMjIxNDFmOTBmZGM1MTU0ZWY1ZmE1OQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 548/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTQ4LzIwMjZ8NzljZjMxZDJkZDkwM2Y2ZjQ5MmVhMmQ3NjFhYjg0NTc4MDdkZDc2YjkwYTBmNDFkYjQyYThlZWZmMjAxNDNlNg%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 549/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTQ5LzIwMjZ8ZTIwYjBlMGZlOWRjNGRhNjgzMTA5ODVkMzFhM2E3ZDMwNjAwMjQzNDJmYTYwNzY2NzE3YTFlNjE0MWJhNDU5Zg%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 550/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTUwLzIwMjZ8MzUyOWRmMjViZjlmODgxZDgyMWZlNTZlYjc5ZmI1NjAxZDdkYjJjYWMxYzI1YzdmZDA2MThiNDg2OTUxMjM2Mg%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 551/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTUxLzIwMjZ8NDg1ZTUwNGVjMzFkMGUzMTVhNTljNjVmMzRmZTJmYWUxMzEzZDgxMDhjNzhjYWQ0MjgzODdkYjhhMjFjN2Y0Mg%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 552/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTUyLzIwMjZ8ODg2M2Y2NGE1MTlmYWY1ODc1NmE1YmIwMGZkNmEyNTQzYjkxYTEyYjc3MTc4NDQ5YzMzYjYyMDA2ZDYzMDhhMw%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 553/2026 - LIST OF REGISTERED VETERINARY SURGEONS ISSUED WITH ANNUAL PRACTICING CERTIFICATE FOR THE YEAR 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTUzLzIwMjZ8MmQzMzc1YmRhZTc4ZmJmMTQwZjJkODdlMDEzNzk4NjY2NTMzMzg1NmY1OWMwZWRkMzk1MWQzMTI1YTE0MDRhNw%3D%3D"
         },
         {
           "label": "P.U. (A) 416/2026 - EMPLOYEES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
@@ -112,22 +152,6 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDEyLzIwMjZ8NTQ0NzQxNjc3MjM4YWQwOTU2MGQ0ZWJlZWJlNGJjYjEzOWUyMzM1M2EzYTU4NDEwNGYzYTg3YjliNTVlMDI2MA%3D%3D"
         },
         {
-          "label": "P.U. (A) 407/2026 - ONLINE SAFETY (APPOINTMENT AND REVOCATION OF APPOINTMENT OF CHAIRMAN OF THE ONLINE SAFETY APPEAL TRIBUNAL) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDA3LzIwMjZ8YjQwZDNiNWRlMmFiODU4MmViYjUxNmJhZWUyMzk4NTEyZTQyMTE2NTUyYzkxNjFmY2MzZjJkYTJlOGEwYjQ2NA%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 408/2026 - MALAYSIA DEPOSIT INSURANCE CORPORATION (WAIVER OF PAYMENT OF PREMIUM OR LEVY) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDA4LzIwMjZ8N2M1MmQ5MmVhNTM3ZWY3ZWFlYzc1MDI4NWIxOTJlYzU1ZjI3ODAzYWI2YjY2ZWJjYTg1MzJkNTk2MjA1NDNiNw%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 539/2026 - NOTIFICATION OF VALUE OF CRUDE PALM OIL UNDER SECTION 12",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTM5LzIwMjZ8ZmNmNjBiNjI3NDVlMmJhMDMyOGVlNjVjNGZkMjgzMDI2YzQwMWU2MjdmYTUyMDczNGIyY2QzMWQ2MmQ3ZmQwOQ%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 538/2026 - NOTICE OF CONTESTED ELECTION LEGISLATIVE ASSEMBLY FOR THE STATE OF SARAWAK CORRIGENDUM",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTM4LzIwMjZ8NjE0MmY3MTI0OTU3ZjhmN2NiZTE2MmZmMTJmZmExYTZkNTA5OWJiYzM5MzIxYjJkNWI0YWQ2OWJkZWIwNjgzNg%3D%3D"
-        },
-        {
           "label": "CYBERCRIMES ACT 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg5fGM5MjY2YmFkZDlhN2MwZDdjNTZlYTJhMTIzZGI5MmUxODBlNWFhNmZiNWI1NjllZDU4MDBmYWFkOTJiMWJlNTY%3D"
         },
@@ -160,35 +184,35 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
+          "label": "INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON THE EXCHANGE OF GloBE INFORMATION) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDIyLzIwMjZ8NjQxYTRmMGRjMDYxNTJjZTM2YzY2N2YzNjNiNjJjNmJlNDRjYjE1NjhiMGI4MGY3Y2NhZjUyOTRjYTY0NjI5ZA%3D%3D"
+        },
+        {
           "label": "LEMBAGA PEMBANGUNAN INDUSTRI PEMBINAAN MALAYSIA (RATE OF LEVY) (NO. 2) ORDER 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDIxLzIwMjZ8NTRkN2M0YThkYWRjMzdmNGY3OTY2NTRjYTg0NzBkMTQ1Njg1NTNjNmM1MmI5MWRiMjM4OTUzYzhjMTkyZmI5MA%3D%3D"
         },
         {
-          "label": "HOUSEWIVES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDE5LzIwMjZ8NDBlNjIyZDc3YzE0MjMxNWU3ZmUxMmE1NzFlZWI1NTZjYzI0YTNkY2M2ZTBjN2ZhMWYyYzQ0ZDgxNGYzODk3Yw%3D%3D"
+          "label": "ROAD TRANSPORT (PROHIBITION OF USE OF ROAD) (FEDERAL ROADS) (NO. 8) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDIwLzIwMjZ8NDRkYzllNjE5MDA5MzM2M2RiOTllZjBlNDBmMDQwOTM5NWRiMDVmZGM3OGM2NzRlZTU0MjM2YzQ3MzRiNTEzMw%3D%3D"
         },
         {
-          "label": "EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (SUPPLY) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDE4LzIwMjZ8MGUzMGJlYTJjNGM3YzNlN2I5YmFiYzlkNmU2ZjJmODE2NDM3NzY0MjMwNDlmYTU4NDYzYzI2ZmIxZDRhZTNkMQ%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 421/2026 - LEMBAGA PEMBANGUNAN INDUSTRI PEMBINAAN MALAYSIA (RATE OF LEVY) (NO. 2) ORDER 2026 P.U. (A) 419/2026 - HOUSEWIVES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026 P.U. (A) 418/2026 - EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (SUPPLY) REGULATIONS 2026 See All...",
+          "label": "P.U. (A) 422/2026 - INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON THE EXCHANGE OF GloBE INFORMATION) ORDER 2026 P.U. (A) 421/2026 - LEMBAGA PEMBANGUNAN INDUSTRI PEMBINAAN MALAYSIA (RATE OF LEVY) (NO. 2) ORDER 2026 P.U. (A) 420/2026 - ROAD TRANSPORT (PROHIBITION OF USE OF ROAD) (FEDERAL ROADS) (NO. 8) ORDER 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
-          "label": "APPOINTMENT OF DATE OF COMING INTO OPERATION",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTQ1LzIwMjZ8YTVlZTczNjMyOGU2NTVhZDRiYTY3ZTU2N2VkNzNlZGRjOTM3MGFhNzk5N2Q2Yjg4N2RhNWM1NTY3ZGYwMWE2OQ%3D%3D"
+          "label": "LIST OF REGISTERED VETERINARY SURGEONS ISSUED WITH ANNUAL PRACTICING CERTIFICATE FOR THE YEAR 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTUzLzIwMjZ8NjA2OWUxNTgwOGNhOWFlZDQ3OWYxMjZlOTlmNmUzOTQ3Mjg5NDI4ZmNhZWJiNDEyOTYyNDgwOWQ2YzY3NGE4Nw%3D%3D"
         },
         {
           "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTQ0LzIwMjZ8MTM0NmEzN2I2MjE1ZjM4ZGU0MjdlMzZlNDYxNzlkNzEyOTI4YjQ4ODMwODIxNDI2ZDg2YzM5MmE2YTMzNzkyMA%3D%3D"
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTUyLzIwMjZ8ZWQyZTEzNmEzMmY3YmIxMjlhY2Q0MDRjOGQzNDk2NjU2MWM1Yjc5YzQyNThlODQyMTE1NGY4OTIyMjhiYTI2MA%3D%3D"
         },
         {
-          "label": "AUTHORIZATION UNDER PARAGRAPH 120(1)(e)",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTQzLzIwMjZ8NTVhOWI1YjU2MWJiOTdlMGM1MjA1NDc4MWFhZmU4MzM0ZWNlNmE0NTY2ZGU1NGZhNTYwMTQ3OGI0OTM3YTVhNQ%3D%3D"
+          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTUxLzIwMjZ8ZjcyNjE1MzkxNGIwZDYzZGRjN2IyMTdmN2NjMDk0MmUyZDA5ZGRkNzhhY2EwYTc1MGM0NTdmNmZlMzJiZDA0ZQ%3D%3D"
         },
         {
-          "label": "P.U. (B) 545/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION P.U. (B) 544/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 543/2026 - AUTHORIZATION UNDER PARAGRAPH 120(1)(e) See All...",
+          "label": "P.U. (B) 553/2026 - LIST OF REGISTERED VETERINARY SURGEONS ISSUED WITH ANNUAL PRACTICING CERTIFICATE FOR THE YEAR 2026 P.U. (B) 552/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 551/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -203,18 +227,29 @@
       "lines": [
         "What's New",
         "Today",
+        "20 Dec",
+        "19 Dec",
+        "18 Dec",
         "17 Dec",
         "16 Dec",
         "15 Dec",
-        "14 Dec",
-        "13 Dec",
-        "12 Dec",
+        "P.U. (A)",
+        "P.U. (A) 422/2026 - INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON THE EXCHANGE OF GloBE INFORMATION) ORDER 2026",
+        "There is no record to display",
         "Amendment Act",
         "A1177 - ELECTION OFFENCES (AMENDMENT)ACT 2002",
-        "P.U. (A)",
+        "P.U. (A) 420/2026 - ROAD TRANSPORT (PROHIBITION OF USE OF ROAD) (FEDERAL ROADS) (NO. 8) ORDER 2026",
         "P.U. (A) 421/2026 - LEMBAGA PEMBANGUNAN INDUSTRI PEMBINAAN MALAYSIA (RATE OF LEVY) (NO. 2) ORDER 2026",
         "P.U. (B)",
         "P.U. (B) 545/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
+        "P.U. (B) 546/2026 - NOTIFICATION OF VALUE OF PALM KERNEL UNDER SECTION 12",
+        "P.U. (B) 547/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 548/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 549/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 550/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 551/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 552/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 553/2026 - LIST OF REGISTERED VETERINARY SURGEONS ISSUED WITH ANNUAL PRACTICING CERTIFICATE FOR THE YEAR 2026",
         "P.U. (A) 416/2026 - EMPLOYEES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
         "P.U. (A) 417/2026 - SELF-EMPLOYMENT SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
         "P.U. (A) 418/2026 - EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (SUPPLY) REGULATIONS 2026",
@@ -231,11 +266,6 @@
         "P.U. (A) 410/2026 - FEED (MANUFACTURE AND SALE OF FEED OR FEED ADDITIVE) (AMENDMENT) REGULATIONS 2026",
         "P.U. (A) 411/2026 - ISLAMIC FINANCIAL SERVICES (LABUAN GENERAL TAKAFUL BUSINESS IN RELATION TO PROPERTY OR LIABILITY) (EXEMPTION) ORDER 2026",
         "P.U. (A) 412/2026 - FINANCIAL SERVICES (LABUAN GENERAL INSURANCE BUSINESS IN RELATION TO PROPERTY OR LIABILITY) (EXEMPTION) ORDER 2026",
-        "P.U. (A) 407/2026 - ONLINE SAFETY (APPOINTMENT AND REVOCATION OF APPOINTMENT OF CHAIRMAN OF THE ONLINE SAFETY APPEAL TRIBUNAL) ORDER 2026",
-        "P.U. (A) 408/2026 - MALAYSIA DEPOSIT INSURANCE CORPORATION (WAIVER OF PAYMENT OF PREMIUM OR LEVY) ORDER 2026",
-        "P.U. (B) 539/2026 - NOTIFICATION OF VALUE OF CRUDE PALM OIL UNDER SECTION 12",
-        "There is no record to display",
-        "P.U. (B) 538/2026 - NOTICE OF CONTESTED ELECTION LEGISLATIVE ASSEMBLY FOR THE STATE OF SARAWAK CORRIGENDUM",
         "Principal Act",
         "Act 889 - CYBERCRIMES ACT 2026",
         "Act 888 - SOCIAL WORK PROFESSION ACT 2026",
