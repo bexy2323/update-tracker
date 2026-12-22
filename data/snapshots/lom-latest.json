@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-22T01:27:32.453Z",
+  "fetched_at": "2026-12-22T05:27:10.349Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -36,8 +36,40 @@
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
         },
         {
+          "label": "P.U. (A) 425/2026 - EDUCATION (COMPULSORY EDUCATION) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDI1LzIwMjZ8NmE3YTRiZTQ0YzA2MDY3YmQ3ZjZlM2Y5YWI0MjNlNTk5NGUwZGZlMGZmYzljNDBkYTA4ZTI0ZmNiNTNhM2JkZQ%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 426/2026 - FEDERAL ROADS (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDI2LzIwMjZ8OGZhOWM5ZWRjZGUwNmE4ZGFjZTM5MGM4N2NjMDMyNGUwZTQ3ZTY5ZDMxMTgxNTMyNWYyNTRkY2QxMTViNTlmMQ%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 427/2026 - SPEED LIMIT (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDI3LzIwMjZ8YzI3OGFiZjNhNzljMzg5ZmJlNWU0OGVjYTQ1YzQ0ZjRiYmJjMjEwMjdiYTY2ZDY2ODBjM2ZjNmM1Yjg5NWIxNQ%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 428/2026 - SERVICE TAX (AMENDMENT) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDI4LzIwMjZ8MDE4ZWEyNmMyNzI4MmJiNzY5MDJjZTU3ZTgxNzYyZGY4MzM1YjZiZWU0MzEzYzc2MGYyMjIzY2Q5ZmU1OTM0Yw%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 429/2026 - SERVICE TAX (RATE OF TAX) (AMENDMENT) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDI5LzIwMjZ8M2RlNGExY2Q0MzExMzYzMDk5YjMyMTliMzhhMzljM2UzZjA0YzFjMTJkNjJkYzZmNjMwMjRjNjJlMjcxOTkxYg%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 430/2026 - SERVICE TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDMwLzIwMjZ8NjIxMTA3YTk1YTk0Njg4NTJjYWYzNTgwOTQ0MDMzYjVhYmI5ZTAxMmNmZjkxM2FmZmU4NWQ2M2ZiNjk5OGVmMg%3D%3D"
+        },
+        {
           "label": "P.U. (B) 557/2026 - DECLARATION AND REVOCATION OF DECLARATION UNDER SECTION 67",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTU3LzIwMjZ8YjNiYzZhNDljNDcxZTYyYWEzYjY5OWE3OTEyM2FmOTE0NWU1ODkwN2VkYjJiOTQwN2Y1ZDBhYTFmZDIyZjlkYQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 558/2026 - NOTICE TO THIRD PARTIES",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTU4LzIwMjZ8YmI0MTVhNWNmNzM1NjBmN2NlMDI0ZGE0ZWUwMmQwYjEwZjRkY2U1MDQ2OTNlNGVhNTgxN2ZiY2ExOTEwZDMzYQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 559/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTU5LzIwMjZ8YmNiNmU0ZGMzYTAwY2ZhZjI0ZGYyYWNiMDk4Y2QwYmExY2I4Zjk4MWE2NjcxOTJhYzVhY2Y0NDdlNjVkNTg4NQ%3D%3D"
         },
         {
           "label": "P.U. (A) 422/2026 - INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON THE EXCHANGE OF GloBE INFORMATION) ORDER 2026",
@@ -192,35 +224,35 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
-          "label": "CAPITAL MARKETS AND SERVICES (REGISTRATION OF PROSPECTUS AND DEPOSIT OF INFORMATION MEMORANDUM) (EXEMPTION) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDI0LzIwMjZ8OGM0N2VmZjY2NjkwNzc4MTdmZGY1NjNiN2IwMDVlNDExNWUzMGIzMzUzZGQ0MTUxMDJhZDQzZmY2Y2IzZjFiNQ%3D%3D"
+          "label": "SERVICE TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDMwLzIwMjZ8ZWViOTgwMjY4MWQ5YzAyNTYzOWJjNWYwM2U1Yjc2ODRhMjg3OTMwZDU4MzhiMGYxOTcwMDUxODA1NDJkOTc4Mg%3D%3D"
         },
         {
-          "label": "CAPITAL MARKETS AND SERVICES (AMENDMENT OF SCHEDULES 5, 6 AND 7) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDIzLzIwMjZ8Y2FjYTE0NGNmN2I2MDljOGRlNzE2OGJiOTNkZWE5MDZkYTllNWJmMGVhZDMwMWMzYmUyNTNjM2RlNzFkY2M3Yg%3D%3D"
+          "label": "SERVICE TAX (RATE OF TAX) (AMENDMENT) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDI5LzIwMjZ8MTE1ZDJlMWNmZDI3YzhiMjEzM2JlOGNiNTcwZjEzMDhlYjMxM2UxNjYzNTkzZGQ2MTAxNjViMTViNmFiYmNiMA%3D%3D"
         },
         {
-          "label": "INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON THE EXCHANGE OF GloBE INFORMATION) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDIyLzIwMjZ8NjQxYTRmMGRjMDYxNTJjZTM2YzY2N2YzNjNiNjJjNmJlNDRjYjE1NjhiMGI4MGY3Y2NhZjUyOTRjYTY0NjI5ZA%3D%3D"
+          "label": "SERVICE TAX (AMENDMENT) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDI4LzIwMjZ8NzMxZDEzZTQzNTFiMGRlMWVjM2NlYWEyZWM5ZjAxZmIwNWFiNzFhN2IyMWNlN2QwMDcxMjFmYTVhM2YyYzA4Mw%3D%3D"
         },
         {
-          "label": "P.U. (A) 424/2026 - CAPITAL MARKETS AND SERVICES (REGISTRATION OF PROSPECTUS AND DEPOSIT OF INFORMATION MEMORANDUM) (EXEMPTION) REGULATIONS 2026 P.U. (A) 423/2026 - CAPITAL MARKETS AND SERVICES (AMENDMENT OF SCHEDULES 5, 6 AND 7) ORDER 2026 P.U. (A) 422/2026 - INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON THE EXCHANGE OF GloBE INFORMATION) ORDER 2026 See All...",
+          "label": "P.U. (A) 430/2026 - SERVICE TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) ORDER 2026 P.U. (A) 429/2026 - SERVICE TAX (RATE OF TAX) (AMENDMENT) (NO. 2) ORDER 2026 P.U. (A) 428/2026 - SERVICE TAX (AMENDMENT) REGULATIONS 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
+        },
+        {
+          "label": "APPOINTMENT OF DATE OF COMING INTO OPERATION",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTU5LzIwMjZ8NTQ4MDA0YmQ5ZDZkNWNiMDI3MTczZGVlOTQ2N2U4YWQyZDE3N2RmNWE5MDg4Njk3ZTkzOGE3YzAxMjA4Njg4ZA%3D%3D"
+        },
+        {
+          "label": "NOTICE TO THIRD PARTIES",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTU4LzIwMjZ8MDcwNjhlMGVhNjBlYjVlMTBmMzkyZGVlODIxMDUwNjAyYTI2YmY0ODhiMTI4YzkzMjcyY2Y2NGQ1MTYzMzI5NQ%3D%3D"
         },
         {
           "label": "DECLARATION AND REVOCATION OF DECLARATION UNDER SECTION 67",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTU3LzIwMjZ8YTA1OTI2Njg1MmRkZDU1M2Q1ZmYxZTY5ZWFlNzk2YmNkYmNjZTJhNzBiNzJhNWQ2NmE4MzdkZmRiYWFmMzU3Mg%3D%3D"
         },
         {
-          "label": "TEMPORARY EXERCISE OF MINISTERIAL FUNCTIONS",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTU2LzIwMjZ8MjA3MjRiZDgxODMyNTY4ODM3ZTQ1YmU1MDU5ZmI3ODJhN2UyZTRkNTFjZjc0OTMyNDJlMTNkNDk0ZGI0MDliYQ%3D%3D"
-        },
-        {
-          "label": "RESULTS OF CONTESTED ELECTION AND STATEMENTS OF THE POLL AFTER THE OFFICIAL ADDITION OF VOTES STATE CONSTITUENCIES FOR THE STATE OF SARAWAK",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTU1LzIwMjZ8NzU3M2E1ODExNzQ0MzM5MjZkYjU2M2Y1MTY0ZTRlNjk3ZmExODQ0YTM4NzcxODc0OTExYzQ1MTFmMmYzZTM2NQ%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 557/2026 - DECLARATION AND REVOCATION OF DECLARATION UNDER SECTION 67 P.U. (B) 556/2026 - TEMPORARY EXERCISE OF MINISTERIAL FUNCTIONS P.U. (B) 555/2026 - RESULTS OF CONTESTED ELECTION AND STATEMENTS OF THE POLL AFTER THE OFFICIAL ADDITION OF VOTES STATE CONSTITUENCIES FOR THE STATE OF SARAWAK See All...",
+          "label": "P.U. (B) 559/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION P.U. (B) 558/2026 - NOTICE TO THIRD PARTIES P.U. (B) 557/2026 - DECLARATION AND REVOCATION OF DECLARATION UNDER SECTION 67 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -241,9 +273,17 @@
         "18 Dec",
         "17 Dec",
         "16 Dec",
+        "P.U. (A)",
+        "P.U. (A) 425/2026 - EDUCATION (COMPULSORY EDUCATION) ORDER 2026",
+        "P.U. (A) 426/2026 - FEDERAL ROADS (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) ORDER 2026",
+        "P.U. (A) 427/2026 - SPEED LIMIT (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) (NO. 2) ORDER 2026",
+        "P.U. (A) 428/2026 - SERVICE TAX (AMENDMENT) REGULATIONS 2026",
+        "P.U. (A) 429/2026 - SERVICE TAX (RATE OF TAX) (AMENDMENT) (NO. 2) ORDER 2026",
+        "P.U. (A) 430/2026 - SERVICE TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) ORDER 2026",
         "P.U. (B)",
         "P.U. (B) 557/2026 - DECLARATION AND REVOCATION OF DECLARATION UNDER SECTION 67",
-        "P.U. (A)",
+        "P.U. (B) 558/2026 - NOTICE TO THIRD PARTIES",
+        "P.U. (B) 559/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
         "P.U. (A) 422/2026 - INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON THE EXCHANGE OF GloBE INFORMATION) ORDER 2026",
         "P.U. (A) 423/2026 - CAPITAL MARKETS AND SERVICES (AMENDMENT OF SCHEDULES 5, 6 AND 7) ORDER 2026",
         "P.U. (A) 424/2026 - CAPITAL MARKETS AND SERVICES (REGISTRATION OF PROSPECTUS AND DEPOSIT OF INFORMATION MEMORANDUM) (EXEMPTION) REGULATIONS 2026",
