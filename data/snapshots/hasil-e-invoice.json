@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-12-21T08:40:13.108Z",
+  "fetched_at": "2026-12-22T01:23:20.721Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -1942,6 +1942,16 @@
           "image": true
         },
         {
+          "label": "Info e-Invois - Persediaan FECPP 2",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Persediaan-FECPP-2-BM.png",
+          "image": true
+        },
+        {
+          "label": "Info e-Invois - Persediaan FECPP 1",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Persediaan-FECPP-1-BM.png",
+          "image": true
+        },
+        {
           "label": "Info e-Invois - Transaksi wajib pengeluaran e-Invois",
           "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Transaksi-wajib-pengeluaran-e-Invois-BM.png",
           "image": true
@@ -2344,6 +2354,16 @@
         {
           "label": "1-apa-itu-e-invois",
           "href": "https://www.hasil.gov.my/wp-content/uploads/1-apa-itu-e-invois.jpg",
+          "image": true
+        },
+        {
+          "label": "Info e-Invois - Preparation of FECPP 2",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Preparation-of-FECPP-2-EN.jpg",
+          "image": true
+        },
+        {
+          "label": "Info e-Invois - Preparation of FECPP 1",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Info-e-Invois-Preparation-of-FECPP-1-EN.jpg",
           "image": true
         },
         {

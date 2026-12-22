@@ -1,39 +1,43 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-21T08:44:15.491Z",
+  "fetched_at": "2026-12-22T01:27:32.453Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
       "title": "Malaysia Federal Legislation",
       "items": [
         {
-          "label": "Today 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec 15 Dec",
+          "label": "Today 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-1"
         },
         {
-          "label": "Today 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec 15 Dec",
+          "label": "Today 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-2"
         },
         {
-          "label": "Today 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec 15 Dec",
+          "label": "Today 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-3"
         },
         {
-          "label": "Today 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec 15 Dec",
+          "label": "Today 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-4"
         },
         {
-          "label": "Today 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec 15 Dec",
+          "label": "Today 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-5"
         },
         {
-          "label": "Today 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec 15 Dec",
+          "label": "Today 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-6"
         },
         {
-          "label": "Today 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec 15 Dec",
+          "label": "Today 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "P.U. (B) 557/2026 - DECLARATION AND REVOCATION OF DECLARATION UNDER SECTION 67",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTU3LzIwMjZ8YjNiYzZhNDljNDcxZTYyYWEzYjY5OWE3OTEyM2FmOTE0NWU1ODkwN2VkYjJiOTQwN2Y1ZDBhYTFmZDIyZjlkYQ%3D%3D"
         },
         {
           "label": "P.U. (A) 422/2026 - INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON THE EXCHANGE OF GloBE INFORMATION) ORDER 2026",
@@ -54,6 +58,10 @@
         {
           "label": "P.U. (B) 555/2026 - RESULTS OF CONTESTED ELECTION AND STATEMENTS OF THE POLL AFTER THE OFFICIAL ADDITION OF VOTES STATE CONSTITUENCIES FOR THE STATE OF SARAWAK",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTU1LzIwMjZ8NWFhMzRhYTVhNjE2MzdiZDJlNTdiYzAwMDZkZGQzNzg0OTVlMDExZWFkZDM5ODVjMjI0ZTQ2NWJkZjBhNGE3Yw%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 556/2026 - TEMPORARY EXERCISE OF MINISTERIAL FUNCTIONS",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTU2LzIwMjZ8M2I1NTk4OTBkOTIyZWIwZGQ5NzhlODljNDVmYjFlMDc4YWNjMjM0Mzg1NDJhNmU1NWZlYWIwZDQxNzAwN2UzOQ%3D%3D"
         },
         {
           "label": "A1177 - ELECTION OFFENCES (AMENDMENT)ACT 2002",
@@ -152,22 +160,6 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTQyLzIwMjZ8YzhkZWIwYzllNDQ4MjRiZThiNTJlYmJmYzk4Y2FiNWUwN2RmZDQ0Y2Q4Zjk3MWViOTE4NWY5ZDQ0ZjE0MTEzOQ%3D%3D"
         },
         {
-          "label": "P.U. (A) 409/2026 - MALAYSIA-THAILAND JOINT AUTHORITY (PAYMENTS OF ROYALTY AND OTHER PROCEEDS FROM PETROLEUM PRODUCTION TO THE GOVERNMENTS) (AMENDMENT) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDA5LzIwMjZ8YzE5ZmQzZjI1ZTQ4NTZjNzhkMWUwYmRjYmEwNzcyYWUxNWE5ODI3ZjI2YmEwMmVjN2E0MDkwMGRkODRjNDY5Yw%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 410/2026 - FEED (MANUFACTURE AND SALE OF FEED OR FEED ADDITIVE) (AMENDMENT) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDEwLzIwMjZ8M2NkOTQ4MTk1NmY2Njg5N2E3NjMzN2JiOGQ5OWZmMzg2YzNiNDZlYmE3MDc2ZjUxNGVmYzJhZmE4NWMzNWQ0Zg%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 411/2026 - ISLAMIC FINANCIAL SERVICES (LABUAN GENERAL TAKAFUL BUSINESS IN RELATION TO PROPERTY OR LIABILITY) (EXEMPTION) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDExLzIwMjZ8NGVjZDY3M2RmNDk2MTc2YmVjZDJkM2U4YjcwMTkxMDY3YzQ1N2FjNmFmNjIyMjRhYjc1ZmVjZWFhYWY4YTAzYQ%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 412/2026 - FINANCIAL SERVICES (LABUAN GENERAL INSURANCE BUSINESS IN RELATION TO PROPERTY OR LIABILITY) (EXEMPTION) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDEyLzIwMjZ8NTQ0NzQxNjc3MjM4YWQwOTU2MGQ0ZWJlZWJlNGJjYjEzOWUyMzM1M2EzYTU4NDEwNGYzYTg3YjliNTVlMDI2MA%3D%3D"
-        },
-        {
           "label": "CYBERCRIMES ACT 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg5fGM5MjY2YmFkZDlhN2MwZDdjNTZlYTJhMTIzZGI5MmUxODBlNWFhNmZiNWI1NjllZDU4MDBmYWFkOTJiMWJlNTY%3D"
         },
@@ -216,19 +208,19 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
+          "label": "DECLARATION AND REVOCATION OF DECLARATION UNDER SECTION 67",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTU3LzIwMjZ8YTA1OTI2Njg1MmRkZDU1M2Q1ZmYxZTY5ZWFlNzk2YmNkYmNjZTJhNzBiNzJhNWQ2NmE4MzdkZmRiYWFmMzU3Mg%3D%3D"
+        },
+        {
+          "label": "TEMPORARY EXERCISE OF MINISTERIAL FUNCTIONS",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTU2LzIwMjZ8MjA3MjRiZDgxODMyNTY4ODM3ZTQ1YmU1MDU5ZmI3ODJhN2UyZTRkNTFjZjc0OTMyNDJlMTNkNDk0ZGI0MDliYQ%3D%3D"
+        },
+        {
           "label": "RESULTS OF CONTESTED ELECTION AND STATEMENTS OF THE POLL AFTER THE OFFICIAL ADDITION OF VOTES STATE CONSTITUENCIES FOR THE STATE OF SARAWAK",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTU1LzIwMjZ8NzU3M2E1ODExNzQ0MzM5MjZkYjU2M2Y1MTY0ZTRlNjk3ZmExODQ0YTM4NzcxODc0OTExYzQ1MTFmMmYzZTM2NQ%3D%3D"
         },
         {
-          "label": "APPOINTMENT OF REGISTRAR OF THE INDUSTRIAL COURT",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTU0LzIwMjZ8MzdhNDU4MjY0MWVkNDA0MWJlMDc5NmU4YzNjZjRmOGY1MDYxOWY5MDI3YmY1Yzc3NzA4MWFjNzUxNDg4NjZiNQ%3D%3D"
-        },
-        {
-          "label": "LIST OF REGISTERED VETERINARY SURGEONS ISSUED WITH ANNUAL PRACTICING CERTIFICATE FOR THE YEAR 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTUzLzIwMjZ8NjA2OWUxNTgwOGNhOWFlZDQ3OWYxMjZlOTlmNmUzOTQ3Mjg5NDI4ZmNhZWJiNDEyOTYyNDgwOWQ2YzY3NGE4Nw%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 555/2026 - RESULTS OF CONTESTED ELECTION AND STATEMENTS OF THE POLL AFTER THE OFFICIAL ADDITION OF VOTES STATE CONSTITUENCIES FOR THE STATE OF SARAWAK P.U. (B) 554/2026 - APPOINTMENT OF REGISTRAR OF THE INDUSTRIAL COURT P.U. (B) 553/2026 - LIST OF REGISTERED VETERINARY SURGEONS ISSUED WITH ANNUAL PRACTICING CERTIFICATE FOR THE YEAR 2026 See All...",
+          "label": "P.U. (B) 557/2026 - DECLARATION AND REVOCATION OF DECLARATION UNDER SECTION 67 P.U. (B) 556/2026 - TEMPORARY EXERCISE OF MINISTERIAL FUNCTIONS P.U. (B) 555/2026 - RESULTS OF CONTESTED ELECTION AND STATEMENTS OF THE POLL AFTER THE OFFICIAL ADDITION OF VOTES STATE CONSTITUENCIES FOR THE STATE OF SARAWAK See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -243,19 +235,21 @@
       "lines": [
         "What's New",
         "Today",
+        "21 Dec",
         "20 Dec",
         "19 Dec",
         "18 Dec",
         "17 Dec",
         "16 Dec",
-        "15 Dec",
+        "P.U. (B)",
+        "P.U. (B) 557/2026 - DECLARATION AND REVOCATION OF DECLARATION UNDER SECTION 67",
         "P.U. (A)",
         "P.U. (A) 422/2026 - INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON THE EXCHANGE OF GloBE INFORMATION) ORDER 2026",
         "P.U. (A) 423/2026 - CAPITAL MARKETS AND SERVICES (AMENDMENT OF SCHEDULES 5, 6 AND 7) ORDER 2026",
         "P.U. (A) 424/2026 - CAPITAL MARKETS AND SERVICES (REGISTRATION OF PROSPECTUS AND DEPOSIT OF INFORMATION MEMORANDUM) (EXEMPTION) REGULATIONS 2026",
-        "P.U. (B)",
         "P.U. (B) 554/2026 - APPOINTMENT OF REGISTRAR OF THE INDUSTRIAL COURT",
         "P.U. (B) 555/2026 - RESULTS OF CONTESTED ELECTION AND STATEMENTS OF THE POLL AFTER THE OFFICIAL ADDITION OF VOTES STATE CONSTITUENCIES FOR THE STATE OF SARAWAK",
+        "P.U. (B) 556/2026 - TEMPORARY EXERCISE OF MINISTERIAL FUNCTIONS",
         "There is no record to display",
         "Amendment Act",
         "A1177 - ELECTION OFFENCES (AMENDMENT)ACT 2002",
@@ -282,10 +276,6 @@
         "P.U. (B) 540/2026 - NOTIFICATION UNDER SUBSECTION 10(7)",
         "P.U. (B) 541/2026 - NOTICE TO THIRD PARTIES",
         "P.U. (B) 542/2026 - APPOINTMENT OF MEMBER OF THE COMPETITION COMMISSION",
-        "P.U. (A) 409/2026 - MALAYSIA-THAILAND JOINT AUTHORITY (PAYMENTS OF ROYALTY AND OTHER PROCEEDS FROM PETROLEUM PRODUCTION TO THE GOVERNMENTS) (AMENDMENT) REGULATIONS 2026",
-        "P.U. (A) 410/2026 - FEED (MANUFACTURE AND SALE OF FEED OR FEED ADDITIVE) (AMENDMENT) REGULATIONS 2026",
-        "P.U. (A) 411/2026 - ISLAMIC FINANCIAL SERVICES (LABUAN GENERAL TAKAFUL BUSINESS IN RELATION TO PROPERTY OR LIABILITY) (EXEMPTION) ORDER 2026",
-        "P.U. (A) 412/2026 - FINANCIAL SERVICES (LABUAN GENERAL INSURANCE BUSINESS IN RELATION TO PROPERTY OR LIABILITY) (EXEMPTION) ORDER 2026",
         "Principal Act",
         "Act 889 - CYBERCRIMES ACT 2026",
         "Act 888 - SOCIAL WORK PROFESSION ACT 2026",
