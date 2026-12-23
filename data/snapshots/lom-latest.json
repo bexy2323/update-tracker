@@ -1,38 +1,38 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-22T08:45:07.888Z",
+  "fetched_at": "2026-12-23T01:27:00.902Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
       "title": "Malaysia Federal Legislation",
       "items": [
         {
-          "label": "Today 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec",
+          "label": "Today 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-1"
         },
         {
-          "label": "Today 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec",
+          "label": "Today 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-2"
         },
         {
-          "label": "Today 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec",
+          "label": "Today 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-3"
         },
         {
-          "label": "Today 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec",
+          "label": "Today 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-4"
         },
         {
-          "label": "Today 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec",
+          "label": "Today 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-5"
         },
         {
-          "label": "Today 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec",
+          "label": "Today 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-6"
         },
         {
-          "label": "Today 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec 16 Dec",
+          "label": "Today 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
         },
         {
@@ -74,6 +74,10 @@
         {
           "label": "P.U. (A) 434/2026 - FEDERAL ROADS (PRIVATE MANAGEMENT) (COLLECTION OF TOLLS) (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) ORDER 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDM0LzIwMjZ8ODQ3MDZmNDA4OGRhNDk5ZjhmYWEzMWZjODA1NmQyYmMxY2RiMDUwNjgzYTVlYTg4ZjhhOThhYzA5MTk5Zjk1NA%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 435/2026 - FREE ZONES (AMENDMENT) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDM1LzIwMjZ8ZWEzY2JlNGJhMjczNjg1ODMxOTYzN2RhZjYwYTQ5YmMxZWQ4Y2FkODRkYjNiMDIyMmU5Yjg2YmIyY2MwNGQ3ZA%3D%3D"
         },
         {
           "label": "P.U. (B) 557/2026 - DECLARATION AND REVOCATION OF DECLARATION UNDER SECTION 67",
@@ -188,30 +192,6 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTQ0LzIwMjZ8NjkzNDVmMDQ1NDQ5MzkwNTlmNjZjMDQyMzFmNGJhYWEwYTg0ZmNmNWJmMDVkZWEzZDI5M2ZlYzZmNWVmMzI3MQ%3D%3D"
         },
         {
-          "label": "P.U. (A) 413/2026 - POISONS (AMENDMENT OF POISONS LIST) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDEzLzIwMjZ8YjdiNzJiN2U3NmQ2MjVlZWJkNzA3NDAwZmZlOWVlYWVmYWFkNTEwZGFjZTRjNjY1NjA4NzczMzRjOGUwY2VkMQ%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 414/2026 - CONTROL OF SMOKING PRODUCTS FOR PUBLIC HEALTH (PACKAGING AND LABELLING) (AMENDMENT) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDE0LzIwMjZ8MGIxMTk0NjQzOGZkNTY0YTY0MDc1MGE2NDg3ZmQxYmU1ZWVmYjIwZTI5MzVmOGM1NTRmZmIzYmFkNmY4YTYwOA%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 415/2026 - CONTROL OF SMOKING PRODUCTS FOR PUBLIC HEALTH (CONTROL OF SALE) (AMENDMENT) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDE1LzIwMjZ8MWIzMThkNGQ1NzMwNDViMjI3ODg1YjkwNTY1OGUzMjUzMTExZTcyNWU1ZDJjYjU5NjM3YzliYzk4ZDFiZjkwMg%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 540/2026 - NOTIFICATION UNDER SUBSECTION 10(7)",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTQwLzIwMjZ8MmJiYmIyYTBlNmE0MTljNDk5ZTUzZjA2ODI1NmFhZDIxNDU4MTg3ZjgxODQwNmVlODgxMDAwZTA5OTgyZjhiNA%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 541/2026 - NOTICE TO THIRD PARTIES",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTQxLzIwMjZ8YzUwYzhhYjZhZGFkY2Y2YTAxMjQ4OGJlMTQzNmMxNjgyMmU3NWQ1NzYzMDIyMjhlZTA2MDE0ODU5YTZhNjQ0Yw%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 542/2026 - APPOINTMENT OF MEMBER OF THE COMPETITION COMMISSION",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTQyLzIwMjZ8YzhkZWIwYzllNDQ4MjRiZThiNTJlYmJmYzk4Y2FiNWUwN2RmZDQ0Y2Q4Zjk3MWViOTE4NWY5ZDQ0ZjE0MTEzOQ%3D%3D"
-        },
-        {
           "label": "CYBERCRIMES ACT 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg5fGM5MjY2YmFkZDlhN2MwZDdjNTZlYTJhMTIzZGI5MmUxODBlNWFhNmZiNWI1NjllZDU4MDBmYWFkOTJiMWJlNTY%3D"
         },
@@ -244,6 +224,10 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
+          "label": "FREE ZONES (AMENDMENT) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDM1LzIwMjZ8OTJmOGM0MTRkZWVjM2ViZWQ5ZjkwNGQyYmFiMWU0YTc3ZTBlNmZiOTUzNTYyNjFiZTdiYjI5NTFiZDI3YTlhNw%3D%3D"
+        },
+        {
           "label": "FEDERAL ROADS (PRIVATE MANAGEMENT) (COLLECTION OF TOLLS) (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) ORDER 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDM0LzIwMjZ8MTc4OGI4NjNlOWZmNTkyZjBlNWQ2N2ZiMmQwMjRkNjMxZDAyYjJiNzMyOTBmYWRhOTQ4N2NmOTQ2ZTA0NTBhZA%3D%3D"
         },
@@ -252,11 +236,7 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDMzLzIwMjZ8ZjE5MWFiZDQxNjBlZjg1MmFjNjdlYzc2ZjA3ZDU3M2FlNjJiNTBkMmU0NmQ1YjJmNDA1MjJjMTU0NDY4MzliMw%3D%3D"
         },
         {
-          "label": "PRICE CONTROL AND ANTI-PROFITEERING (DETERMINATION OF MAXIMUM PRICE) (NO. 5) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDMyLzIwMjZ8ZWE5NzdlYTE3YTkwMWQ3OWNiNmFjZjA2OWNmZjc3OGIyZWMxOGJkZmU2MDhiNzgyZjcxNjRmMmJhYzdhM2I4Yw%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 434/2026 - FEDERAL ROADS (PRIVATE MANAGEMENT) (COLLECTION OF TOLLS) (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) ORDER 2026 P.U. (A) 433/2026 - PRICE CONTROL AND ANTI-PROFITEERING (PRICE MARKING OF PRICE-CONTROLLED GOODS) (NO. 5) ORDER 2026 P.U. (A) 432/2026 - PRICE CONTROL AND ANTI-PROFITEERING (DETERMINATION OF MAXIMUM PRICE) (NO. 5) ORDER 2026 See All...",
+          "label": "P.U. (A) 435/2026 - FREE ZONES (AMENDMENT) REGULATIONS 2026 P.U. (A) 434/2026 - FEDERAL ROADS (PRIVATE MANAGEMENT) (COLLECTION OF TOLLS) (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) ORDER 2026 P.U. (A) 433/2026 - PRICE CONTROL AND ANTI-PROFITEERING (PRICE MARKING OF PRICE-CONTROLLED GOODS) (NO. 5) ORDER 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
@@ -287,12 +267,13 @@
       "lines": [
         "What's New",
         "Today",
+        "22 Dec",
         "21 Dec",
         "20 Dec",
         "19 Dec",
         "18 Dec",
         "17 Dec",
-        "16 Dec",
+        "There is no record to display",
         "P.U. (A)",
         "P.U. (A) 425/2026 - EDUCATION (COMPULSORY EDUCATION) ORDER 2026",
         "P.U. (A) 426/2026 - FEDERAL ROADS (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) ORDER 2026",
@@ -304,6 +285,7 @@
         "P.U. (A) 432/2026 - PRICE CONTROL AND ANTI-PROFITEERING (DETERMINATION OF MAXIMUM PRICE) (NO. 5) ORDER 2026",
         "P.U. (A) 433/2026 - PRICE CONTROL AND ANTI-PROFITEERING (PRICE MARKING OF PRICE-CONTROLLED GOODS) (NO. 5) ORDER 2026",
         "P.U. (A) 434/2026 - FEDERAL ROADS (PRIVATE MANAGEMENT) (COLLECTION OF TOLLS) (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) ORDER 2026",
+        "P.U. (A) 435/2026 - FREE ZONES (AMENDMENT) REGULATIONS 2026",
         "P.U. (B)",
         "P.U. (B) 557/2026 - DECLARATION AND REVOCATION OF DECLARATION UNDER SECTION 67",
         "P.U. (B) 558/2026 - NOTICE TO THIRD PARTIES",
@@ -315,7 +297,6 @@
         "P.U. (B) 554/2026 - APPOINTMENT OF REGISTRAR OF THE INDUSTRIAL COURT",
         "P.U. (B) 555/2026 - RESULTS OF CONTESTED ELECTION AND STATEMENTS OF THE POLL AFTER THE OFFICIAL ADDITION OF VOTES STATE CONSTITUENCIES FOR THE STATE OF SARAWAK",
         "P.U. (B) 556/2026 - TEMPORARY EXERCISE OF MINISTERIAL FUNCTIONS",
-        "There is no record to display",
         "Amendment Act",
         "A1177 - ELECTION OFFENCES (AMENDMENT)ACT 2002",
         "P.U. (A) 420/2026 - ROAD TRANSPORT (PROHIBITION OF USE OF ROAD) (FEDERAL ROADS) (NO. 8) ORDER 2026",
@@ -335,12 +316,6 @@
         "P.U. (A) 419/2026 - HOUSEWIVES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
         "P.U. (B) 543/2026 - AUTHORIZATION UNDER PARAGRAPH 120(1)(e)",
         "P.U. (B) 544/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
-        "P.U. (A) 413/2026 - POISONS (AMENDMENT OF POISONS LIST) ORDER 2026",
-        "P.U. (A) 414/2026 - CONTROL OF SMOKING PRODUCTS FOR PUBLIC HEALTH (PACKAGING AND LABELLING) (AMENDMENT) REGULATIONS 2026",
-        "P.U. (A) 415/2026 - CONTROL OF SMOKING PRODUCTS FOR PUBLIC HEALTH (CONTROL OF SALE) (AMENDMENT) REGULATIONS 2026",
-        "P.U. (B) 540/2026 - NOTIFICATION UNDER SUBSECTION 10(7)",
-        "P.U. (B) 541/2026 - NOTICE TO THIRD PARTIES",
-        "P.U. (B) 542/2026 - APPOINTMENT OF MEMBER OF THE COMPETITION COMMISSION",
         "Principal Act",
         "Act 889 - CYBERCRIMES ACT 2026",
         "Act 888 - SOCIAL WORK PROFESSION ACT 2026",
