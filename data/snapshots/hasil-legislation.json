@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-legislation",
   "url": "https://www.hasil.gov.my/en/perundangan/akta/",
-  "fetched_at": "2026-12-23T01:26:56.180Z",
+  "fetched_at": "2026-12-23T05:27:55.350Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/perundangan/akta/",
@@ -2122,7 +2122,7 @@
           "href": "https://www.hasil.gov.my/wp-content/uploads/TaksiranSendiriPanduanPercukaianBagiKoperasi_Bm.pdf"
         },
         {
-          "label": "Guidelines (241.22 KB)",
+          "label": "Guidelines (228.64 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/Guidelines-on-Advance-Rulings-2026.pdf"
         },
         {
@@ -2403,6 +2403,10 @@
         {
           "label": "Expand All",
           "href": "https://www.hasil.gov.my/en/perundangan/kes-cukai/"
+        },
+        {
+          "label": "Anshin Steel Processor Sdn Bhd & Anshin Steel Service Centre Sdn Bhd v. Collector of Stamp Duties Case Report>> (314.55 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20261215-REVENEWS-ANSHIN-STEEL-PROCESSOR-SDN-BHD-ANSHIN-STEEL-SERVICE-CENTRE-SDN-BHD.pdf"
         },
         {
           "label": "Canon Opto (Malaysia) Sdn Bhd v Director General of Inland Revenue Case Report>> (295.38 KB)",
@@ -3924,6 +3928,10 @@
         "Expand All",
         "List of Recent Tax Case",
         "Section Case Title Category Date Issued",
+        "Item 32(a) First Schedule Stamp Act 1949 & Stamp Duty (Remission) (No. 2) Order 2012 [P.U. (A) 258/2012]",
+        "Anshin Steel Processor Sdn Bhd & Anshin Steel Service Centre Sdn Bhd v. Collector of Stamp Duties",
+        "Case Report>> (314.55 KB)",
+        "Stamp Duty Appeal 22.12.2026",
         "Paragraph 71, Schedul 3 Income Tax Act 1967",
         "Canon Opto (Malaysia) Sdn Bhd v Director General of Inland Revenue",
         "Case Report>> (295.38 KB)",
