@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-legislation",
   "url": "https://www.hasil.gov.my/en/perundangan/akta/",
-  "fetched_at": "2026-12-24T05:27:15.741Z",
+  "fetched_at": "2026-12-24T08:44:22.828Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/perundangan/akta/",
@@ -60,6 +60,10 @@
         {
           "label": "Expand All",
           "href": "https://www.hasil.gov.my/en/perundangan/ketetapan-umum/"
+        },
+        {
+          "label": "Original (560.65 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/PUBLIC-RULING-NO.-7.2026_APPEAL-AGAINST-AN-ASSESSMENT-AND-APPLICATION-FOR-RELIEF.pdf"
         },
         {
           "label": "Original (300.25 KB)",
@@ -834,7 +838,7 @@
           "href": "https://www.hasil.gov.my/wp-content/uploads/PR2_2004_Add2.pdf"
         },
         {
-          "label": "Tambahan 1 (53.08 KB)",
+          "label": "Addendum 1 (53.08 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/PR2_2005_Add1.pdf"
         },
         {
@@ -846,7 +850,7 @@
           "href": "https://www.hasil.gov.my/wp-content/uploads/PR4_2005_Add2.pdf"
         },
         {
-          "label": "Tambahan 1 (70.51 KB)",
+          "label": "Addendum 1 (70.51 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/PR4_05_Add1.pdf"
         },
         {
@@ -1094,7 +1098,8 @@
         "List of Public Rulings",
         "Expand All",
         "Year 2026",
-        "REF. NO Public Ruling Title Date Issued Notes",
+        "Reference No Public Ruling Title Date Issued Notes",
+        "No. 7/2026 Appeal Against an Assessment and Application for Relief 24.12.2026 Original (560.65 KB)",
         "No. 6/2026 Tax Treatment Of Legal And Professional Expenses 02.12.2026 Original (300.25 KB)",
         "No. 5/2026 Taxation Of A Resident Individual part I - Gifts Or Contributions And Allowable Deductions 04.11.2026 Original (759.21 KB)",
         "No. 4/2026 Special Allowances For Small Value Assets 30.09.2026 Original (481.10 KB)",

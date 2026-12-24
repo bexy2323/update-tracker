@@ -1,0 +1,298 @@
+{
+  "run_id": "2026-12-24_1638",
+  "started_at": "2026-12-24T08:38:54.264Z",
+  "timezone": "Asia/Kuala_Lumpur",
+  "changed": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-announcements-media",
+      "section": "Home > Kenyataan Media & Pengumuman (Media Statements & Announcements)",
+      "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+          "label": "Announcement 24 Dec 2026 PUBLIC RULING NO. 7/2026 Please be informed that Public Ruling No. 7/2026: Appeal Against an Assessment and Application for Relief can now be downloaded from HASiL Official Portal. Click here to download",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMjU%3D"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+          "label": "Announcement 24 Dec 2026 PUBLIC CONSULTATION ON THE PURCHASE ORDER AND QUOTATION DOCUMENT STAMPING FAQ Lembaga Hasil Dalam Negeri Malaysia (LHDNM) menjemput sebarang komen ke atas cadangan “FAQ Penyeteman Dokumen Pesanan Belian (Purchase Order) dan Sebut Harga”. Tujuan utama konsultasi awam ini dibuat adalah bagi mendapatkan pandangan daripada pihak berkepentingan mengenai isu yang berkaitan denga",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMjQ%3D"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+          "label": "Media Release 15 Dec 2026 ONLINE TAX AGENT APPOINTMENT VIA MYTAX PORTAL IS AVAILABLE CYBERJAYA, 15 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) ingin memaklumkan bahawa kemudahan pelantikan ejen cukai secara dalam talian melalui portal MyTax telah tersedia. Click here to download",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIyOQ%3D%3D"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+          "label": "Media Release 04 Dec 2026 MA. SIVANESAN APPOINTED AS HASIL BOARD MEMBER CYBERJAYA, 4 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) ingin memaklumkan pelantikan YBrs. Encik Ma. Sivanesan A/L Marimuthu @ Muthiah, Setiausaha Bahagian Cukai, Kementerian Kewangan Malaysia sebagai Anggota Lembaga HASiL berkuat kuasa mulai 1 Disember 2026. Click here to download",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIyOA%3D%3D"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+          "label": "Media Release 01 Dec 2026 8TH ACADEMY OF MALAYSIAN TAX (APM) CONVOCATION: 699 REVENUE OFFICERS RECEIVE PROFESSIONAL RECOGNITION BANGI, 1 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) terus memperkukuh pembangunan modal insan bagi melahirkan warga kerja yang kompeten, profesional dan berintegriti, selaras dengan keperluan mendepani landskap percukaian yang semakin dinamik serta perkem",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIyNw%3D%3D"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+          "label": "Media Release 01 Dec 2026 APPLICATION FOR STAMP DUTY REFUND FOR STAMPED PURCHASE ORDERS AND QUOTATIONS CYBERJAYA, 1 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) merujuk kepada Kenyataan Media yang telah dikeluarkan pada 29 November 2026 berhubung layanan duti setem bagi Purchase Order (PO) dan sebut harga untuk pembelian dan penghantaran barangan atau perkhidmatan. Click here to dow",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIyNg%3D%3D"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+          "label": "Media Release 15 Dec 2026 PELANTIKAN EJEN CUKAI SECARA DALAM TALIAN MELALUI PORTAL MYTAX TELAH TERSEDIA CYBERJAYA, 15 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) ingin memaklumkan bahawa kemudahan pelantikan ejen cukai secara dalam talian melalui portal MyTax telah tersedia. Click here to download",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIyOQ%3D%3D"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+          "label": "Media Release 04 Dec 2026 MA. SIVANESAN DILANTIK SEBAGAI ANGGOTA LEMBAGA HASIL CYBERJAYA, 4 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) ingin memaklumkan pelantikan YBrs. Encik Ma. Sivanesan A/L Marimuthu @ Muthiah, Setiausaha Bahagian Cukai, Kementerian Kewangan Malaysia sebagai Anggota Lembaga HASiL berkuat kuasa mulai 1 Disember 2026. Click here to download",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIyOA%3D%3D"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+          "label": "Media Release 01 Dec 2026 KONVOKESYEN AKADEMI PERCUKAIAN MALAYSIA (APM) KE-8: 699 PEGAWAI HASIL TERIMA PENGIKTIRAFAN PROFESIONAL BANGI, 1 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) terus memperkukuh pembangunan modal insan bagi melahirkan warga kerja yang kompeten, profesional dan berintegriti, selaras dengan keperluan mendepani landskap percukaian yang semakin dinamik serta perke",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIyNw%3D%3D"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+          "label": "Media Release 01 Dec 2026 PERMOHONAN BAYARAN BALIK DUTI SETEM BAGI PURCHASE ORDER DAN SEBUT HARGA YANG TELAH DISETEMKAN CYBERJAYA, 1 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) merujuk kepada Kenyataan Media yang telah dikeluarkan pada 29 November 2026 berhubung layanan duti setem bagi Purchase Order (PO) dan sebut harga untuk pembelian dan penghantaran barangan atau perkhidmatan. ",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIyNg%3D%3D"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-e-invoice",
+      "section": "Pautan Popular > E-Invois",
+      "url": "https://www.hasil.gov.my/en/e-invois/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Financial Faiz Podcast with YBhg. Datuk Dr. Abu Tariq bin Jamaluddin Watch",
+          "href": "https://www.youtube.com/watch?v=lFmLo8z1x5Y"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/wawancara/",
+          "label": "Podcast Financial Faiz bersama YBhg. Datuk Dr. Abu Tariq bin Jamaluddin Watch",
+          "href": "https://www.youtube.com/watch?v=lFmLo8z1x5Y"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-legislation",
+      "section": "Legislation (everything)",
+      "url": "https://www.hasil.gov.my/en/perundangan/akta/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/ketetapan-umum/",
+          "label": "Original (560.65 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/PUBLIC-RULING-NO.-7.2026_APPEAL-AGAINST-AN-ASSESSMENT-AND-APPLICATION-FOR-RELIEF.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/ketetapan-umum/",
+          "label": "Addendum 1 (53.08 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/PR2_2005_Add1.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/ketetapan-umum/",
+          "label": "Addendum 1 (70.51 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/PR4_05_Add1.pdf"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/ketetapan-umum/",
+          "label": "Tambahan 1 (53.08 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/PR2_2005_Add1.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/ketetapan-umum/",
+          "label": "Tambahan 1 (70.51 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/PR4_05_Add1.pdf"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "Laws of Malaysia (AGC)",
+      "check_id": "lom-latest",
+      "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+      "url": "https://lom.agc.gov.my/index.php",
+      "new_items": [
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (B) 581/2026 - NOTICE OF AFFIRMATIVE PRELIMINARY DETERMINATION OF ANTI-DUMPING DUTY INVESTIGATION WITH REGARD TO IMPORTS OF PRESTRESSING CONCRETE WIRE ORIGINATING OR EXPORTED FROM THE PEOPLE’S REPUBLIC OF CHINA AND THE KINGDOM OF THAILAND",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTgxLzIwMjZ8NzMxYjM0NzQxMDA2OGJiM2ExOGI0OWZmYTA4ZmNhM2Y0NDJkMjM5NzRjNTk0YmNmY2NlZmZiYjQ5MTA4NjY3NA%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "NOTICE OF AFFIRMATIVE PRELIMINARY DETERMINATION OF ANTI-DUMPING DUTY INVESTIGATION WITH REGARD TO IMPORTS OF PRESTRESSING CONCRETE WIRE ORIGINATING OR EXPORTED FROM THE PEOPLE’S REPUBLIC OF CHINA AND THE KINGDOM OF THAILAND",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTgxLzIwMjZ8YTgzYTE5Mjg5ZjYyYjEyNWIwOTU5YWEyZTZjNDVhNTZkOTJiYTYyZmE5ZjU2ZmMzYWFlOTgyMmZlZmQ4OTVjNQ%3D%3D"
+        }
+      ],
+      "removed_items": [],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": [],
+      "not_relevant_count": 3
+    },
+    {
+      "source": "MyTax portal (HASiL)",
+      "check_id": "mytax-announcements",
+      "section": "Announcement (bottom left of the site)",
+      "url": "https://mytax.hasil.gov.my/",
+      "new_items": [],
+      "removed_items": [
+        {
+          "page": "https://mytax.hasil.gov.my/",
+          "label": "Image: GetFile?bannerId=97",
+          "href": "https://mytax.hasil.gov.my/Api2/api/File/GetFile?bannerId=97",
+          "image": true
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    }
+  ],
+  "unchanged": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-myinvois-epos",
+      "section": "Pautan Popular > MyInvois e-POS",
+      "url": "https://www.hasil.gov.my/en/myinvoisepos/mengenai-myinvois-e-pos/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-return-form-filing-programme",
+      "section": "Forms > Return Form Filing Programme",
+      "url": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-download-forms",
+      "section": "Forms > Download Forms (years listed per form category)",
+      "url": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-individu/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-transfer-pricing",
+      "section": "Transfer Pricing",
+      "url": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-latest-announcements",
+      "section": "Pengumuman Terkini (Latest Announcements)",
+      "url": "https://mysst.customs.gov.my/"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-announcements",
+      "section": "All announcements",
+      "url": "https://mysst.customs.gov.my/announcements/"
+    },
+    {
+      "source": "Ministry of Finance",
+      "check_id": "mof-news",
+      "section": "News (tax-relevant only)",
+      "url": "https://www.mof.gov.my/portal/en/news"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-pengumuman",
+      "section": "Pengumuman (Announcements)",
+      "url": "https://customs.gov.my/ms/arkib/pengumuman"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-berita-media",
+      "section": "Berita dan Media (News and Media)",
+      "url": "https://customs.gov.my/ms/arkib/liputan-media"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-prosedur",
+      "section": "Prosedur (left bar, Ketetapan Umum to Pekeliling Kewangan)",
+      "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-dt",
+      "section": "Technical News > Direct Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-it",
+      "section": "Technical News > Indirect Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-indirect-taxation-tc-it/"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-ectim",
+      "section": "eCTIM (titles listed on the public home page; full text needs member sign-in)",
+      "url": "https://www.ctim.org.my/"
+    },
+    {
+      "source": "MySToDS (Service Tax on Digital Services)",
+      "check_id": "mystods-bulletin",
+      "section": "Bulletin Board",
+      "url": "https://mystods.customs.gov.my/"
+    },
+    {
+      "source": "Rosli Dahlan Saravana Partnership (RDS) - Tax Focus",
+      "check_id": "rds-tax-focus",
+      "section": "Tax Focus publications (for the monthly update class)",
+      "url": "https://www.rdslawpartners.com/publications/categories/tax-focus"
+    },
+    {
+      "source": "MDEC - National e-Invoicing",
+      "check_id": "mdec-einvoicing",
+      "section": "New Updates (Peppol-Ready Solution)",
+      "url": "https://mdec.my/national-einvoicing"
+    },
+    {
+      "source": "MIDA - Announcements & Media Releases",
+      "check_id": "mida-announcements",
+      "section": "Announcements & media releases (tax-relevant only)",
+      "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/"
+    }
+  ],
+  "baselined": [],
+  "needs_login": [],
+  "manual_check": [
+    {
+      "source": "HRD Corp - Circulars",
+      "check_id": "hrdcorp-circulars",
+      "section": "Circulars",
+      "url": "https://hrdcorp.gov.my/circulars",
+      "reason": ""
+    }
+  ],
+  "errors": [
+    {
+      "source": "Parliament of Malaysia - Dewan Rakyat bills",
+      "check_id": "parlimen-bills",
+      "section": "Bills (Income Tax Act and Finance Bills only)",
+      "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+      "error": "HTTP 502"
+    }
+  ],
+  "partial": [],
+  "finished_at": "2026-12-24T08:47:34.988Z"
+}
