@@ -1,39 +1,47 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-23T08:44:09.038Z",
+  "fetched_at": "2026-12-24T05:27:21.122Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
       "title": "Malaysia Federal Legislation",
       "items": [
         {
-          "label": "Today 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec",
+          "label": "Today 23 Dec 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-1"
         },
         {
-          "label": "Today 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec",
+          "label": "Today 23 Dec 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-2"
         },
         {
-          "label": "Today 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec",
+          "label": "Today 23 Dec 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-3"
         },
         {
-          "label": "Today 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec",
+          "label": "Today 23 Dec 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-4"
         },
         {
-          "label": "Today 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec",
+          "label": "Today 23 Dec 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-5"
         },
         {
-          "label": "Today 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec",
+          "label": "Today 23 Dec 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-6"
         },
         {
-          "label": "Today 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec 17 Dec",
+          "label": "Today 23 Dec 22 Dec 21 Dec 20 Dec 19 Dec 18 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "P.U. (A) 438/2026 - INCOME TAX (DEDUCTION FOR COST OF RENOVATION AND REFURBISHMENT OF BUSINESS PREMISES OF TOURISM PROJECTS) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDM4LzIwMjZ8NjBhZGQ4NmExZjNjNDBhYjFmMGQxZjBmYTlkYzAxMDg0MGNmZjAwZTY4ZjU3ZGFkM2JhYzY1OWNlNDdlMjEzMQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 580/2026 - NOTIFICATION OF NATURE, PLACE AND DURATION OF NATIONAL SERVICE TRAINING",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTgwLzIwMjZ8ZjUwOGI1YWYyMzNiZTA3MzkwZWIwM2JlOTBhMTZjNTU5M2JjMWUyZGZmNzNmMWM5YjViZGFlZWM3ODNlMzYzOQ%3D%3D"
         },
         {
           "label": "P.U. (A) 436/2026 - INCOME TAX (DEDUCTION FROM REMUNERATION) (AMENDMENT) RULES 2026",
@@ -70,6 +78,54 @@
         {
           "label": "P.U. (B) 567/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTY3LzIwMjZ8N2NmNzdhNjI0YmY0ZDExMDhiZGUzZThkNjY5OTU1NmUwYzUxMzQ1Y2M0ZDMzNDMzM2IxODJjMTAwMWJiMzQ0Mw%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 568/2026 - APPOINTMENT OF MEMBER AND ALTERNATE MEMBER OF THE BOARD",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTY4LzIwMjZ8N2VhM2U4OTdiMTk2MjNkZDY5NzRlNmQ3YTNlMzUyYzg3YmZjZjRhMmMwOGQwN2IyNWM1MjJkNzdkNjRjMTk4ZA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 569/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTY5LzIwMjZ8MzI5ZDYzMjg2YmM1Yjk3NjU1ODU1MTgyZDZhNzM1NDJiYjc4YWQzMmFjOGU5ZWQ1NTEzODRmMzg4YjM3YmU4ZA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 570/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTcwLzIwMjZ8ZGVkZmM4YTEwZTVhY2ZmMDhhNGUzNGFhZWRmNmQ5NzI3N2NkMjU2YmI5MWE5YTk2Yjk2NDg4NWJmMjkwNjVhYw%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 571/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTcxLzIwMjZ8YWVmYTg3MzA0NmM2N2EwZDhjZmUzYTVkZWYzNDU1ODkwMmY0OTc0MTA5NmZhMjYyNGQyNmY0ZGI3NDQxZTAyMA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 572/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTcyLzIwMjZ8ZDM3MDQ0NWE1NTAxZjBlMTZkYzVhYzZiZWM1NmY1NTdmYmVjNjliZmYxZjQ4NjA4OTExZjlkMDEwOWY5YThiMg%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 573/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTczLzIwMjZ8MWE0Yjk1MjdkYjgzMTYzODcyYzNiODQzOTZmYmI3MGQ2NmY0Zjg0YjNkZTFmZGUzZjUzNjg1M2IwMzcwZTBlZg%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 574/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTc0LzIwMjZ8MDc3YWIxNWU0NTdjZjRiYzdmYzMxZDZkOTY1ODdmN2YyMTU0NDBjY2EyOTc0MTNlYTk3YzdjMDNkZTMwNzQyNA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 575/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTc1LzIwMjZ8NzFhOWIwNDBlMzU4NzQwODY3NzFhYWFiMWEyZDM2MzNiNWFiNjA1ODNlNDFmYTQxMDVlOGFiNDZlYmNhYzlhMA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 576/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTc2LzIwMjZ8N2IxZTJlZTk1M2U2MWJiMWFjMjM4YmM3NTFiYmRkYTQ2N2Y0NDcyMmMzNDMyYjBlMGJlY2Q0MmQwNmMzNjVmYg%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 577/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTc3LzIwMjZ8OTQ3NDZhYTBmZTI1NjU2N2YxOTM1M2QyNTEyZmUwOWViYzE0N2I1YTg0MzBlNmFmNjYwNDMwNTczYmQzY2I2Yw%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 578/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTc4LzIwMjZ8Mjk0YTYyM2Q5NWQyYWRjMmE3YjkxNjgyNmQ2NzRiYzIxMDVjZTAzMGU2NWVhYmM2NjdjOTRiYTk5MjMxNjQ1ZQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 579/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTc5LzIwMjZ8Mzg5OGQ0ODFjZDExMGFkNTkzNTI2NjMxODgxNjk1ZDU2ZWZlZmEzZjBmNDVjNGMzYzM1MzEyMDc2ZmZlMjRhZA%3D%3D"
         },
         {
           "label": "P.U. (A) 425/2026 - EDUCATION (COMPULSORY EDUCATION) ORDER 2026",
@@ -204,30 +260,6 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTUzLzIwMjZ8MmQzMzc1YmRhZTc4ZmJmMTQwZjJkODdlMDEzNzk4NjY2NTMzMzg1NmY1OWMwZWRkMzk1MWQzMTI1YTE0MDRhNw%3D%3D"
         },
         {
-          "label": "P.U. (A) 416/2026 - EMPLOYEES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDE2LzIwMjZ8YjE1NmVkNjRmNGQ2OTk2NDhhNThjODNhZWViODM5MGY0N2FkZTVjMDM0NjIzNzY5NDYwODRkMzQzN2IwODk1Yg%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 417/2026 - SELF-EMPLOYMENT SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDE3LzIwMjZ8MmZiNmExYTViMDZhODcwZTg4MWY5NzQ1OTM3OTM1YTBjZmMzYWNkYjE3MjhmNzkwZjBiNzllNzA2Yzk0MmY3Yg%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 418/2026 - EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (SUPPLY) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDE4LzIwMjZ8NjdiYjQzNmY0OWM1YzNlMjZmMGEzYTg5YjVjM2UzMTc3MTE2MmFkMjEwMjBjNGM2ODQ3NWNjYTExNzUzZDNkYw%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 419/2026 - HOUSEWIVES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDE5LzIwMjZ8N2NiNTliNTVlOGUzZTE0N2E0ZjZhMWYwNjdhN2I5NmM4YmI5ZTQxOGZiYTM5NzU4MDIxMzMxZjgyMzM0NDgzZA%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 543/2026 - AUTHORIZATION UNDER PARAGRAPH 120(1)(e)",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTQzLzIwMjZ8ODA5MTY2NjJhYWM1MzdiNDAwNGE3MTYxNmU5NzcxYTcyZjQ2ZWMwOWNkMTAyOWRlYTU5YjA4YzA1YWQ1ODg2MA%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 544/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTQ0LzIwMjZ8NjkzNDVmMDQ1NDQ5MzkwNTlmNjZjMDQyMzFmNGJhYWEwYTg0ZmNmNWJmMDVkZWEzZDI5M2ZlYzZmNWVmMzI3MQ%3D%3D"
-        },
-        {
           "label": "CYBERCRIMES ACT 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg5fGM5MjY2YmFkZDlhN2MwZDdjNTZlYTJhMTIzZGI5MmUxODBlNWFhNmZiNWI1NjllZDU4MDBmYWFkOTJiMWJlNTY%3D"
         },
@@ -260,6 +292,10 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
+          "label": "INCOME TAX (DEDUCTION FOR COST OF RENOVATION AND REFURBISHMENT OF BUSINESS PREMISES OF TOURISM PROJECTS) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDM4LzIwMjZ8NDkxM2ViNDBjOTZhMzMxZWE4Yzk2MjBhNTA0ZTgyNDU1NTBjNjgzZDMyZjU0NGIzM2I5ZjZjNjBiNzc1OTk0MQ%3D%3D"
+        },
+        {
           "label": "INCOME TAX (ARTS, CULTURAL AND TOURISM ACTIVITIES AND SPORTS COMPETITIONS AND RECREATIONAL ACTIVITIES OF INTERNATIONAL STANDARD) (EXEMPTION) ORDER 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDM3LzIwMjZ8MmRmMmU5ODQ0NTk0YzA0ODM1NGIxOGM2ODk2NzAwOWE5M2M5NjQ0OGUyNjk0ZTMzZWExZmNjODNiZDk1NzcxMA%3D%3D"
         },
@@ -268,27 +304,23 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDM2LzIwMjZ8MTBhMGE4ZGYyN2VkZTMyZmZkNWYxY2IwNDQ2MjVjNjhhNjU5YWNiZTVmNzZjODI3NWQ4ZjVjNzk1MjZhYmYzZQ%3D%3D"
         },
         {
-          "label": "FREE ZONES (AMENDMENT) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDM1LzIwMjZ8OTJmOGM0MTRkZWVjM2ViZWQ5ZjkwNGQyYmFiMWU0YTc3ZTBlNmZiOTUzNTYyNjFiZTdiYjI5NTFiZDI3YTlhNw%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 437/2026 - INCOME TAX (ARTS, CULTURAL AND TOURISM ACTIVITIES AND SPORTS COMPETITIONS AND RECREATIONAL ACTIVITIES OF INTERNATIONAL STANDARD) (EXEMPTION) ORDER 2026 P.U. (A) 436/2026 - INCOME TAX (DEDUCTION FROM REMUNERATION) (AMENDMENT) RULES 2026 P.U. (A) 435/2026 - FREE ZONES (AMENDMENT) REGULATIONS 2026 See All...",
+          "label": "See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
-          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTY3LzIwMjZ8Mjk4NTkxM2FlNWQ4NWNhNzViZjFhMzNiZWQ0NDA0YjY4YjZmZGJkOWQyYzdlMWFhMGQyZWQ0YjdlNGMyZjE3ZQ%3D%3D"
+          "label": "NOTIFICATION OF NATURE, PLACE AND DURATION OF NATIONAL SERVICE TRAINING",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTgwLzIwMjZ8OTE4MmU2NjM5NGM3ZWRiYjMxYWFjNDkxMGNiNjVkMTQ0YTAyZDEyZjhiYmQ4OTI4YTExZmQ2Zjg2ZTJkOTc0Yg%3D%3D"
         },
         {
           "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTY2LzIwMjZ8NjkwNDIxMmY1OWVkNjEyNmYwYjg4NDNjNWY2ZGZmOGI4MDEwZmM2ZmEyYjI1ODc1ZGQ5YzAwNDExN2RlNzNhNw%3D%3D"
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTc5LzIwMjZ8YTU2MThiNDQzYWI1NTAzZWVmMTc3ZDE1Y2ZkM2EzODM2NTI2YTk1NTkxZjUwZWFlZjM4MmViNDA3ODAxZTg4Yw%3D%3D"
         },
         {
           "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTY1LzIwMjZ8NzI4MDVkYzdjODU4NjcwYmMyYjViYWNkZmI5ZDI1YjRkNGI5ZTc2ZDcyNGJjODcwZjQ4ODdjZjRmMzNmNmFkYQ%3D%3D"
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTc4LzIwMjZ8NmNiODM3MGY2Y2UwMGU3ZDdhYTI0NThjMTMzZDcwN2JmMWRkZDYyM2YzYWYzZmRhOWU3ZTkzZWJjMTkzYzdmMA%3D%3D"
         },
         {
-          "label": "P.U. (B) 567/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 566/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 565/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
+          "label": "P.U. (B) 580/2026 - NOTIFICATION OF NATURE, PLACE AND DURATION OF NATIONAL SERVICE TRAINING P.U. (B) 579/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 578/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -303,16 +335,18 @@
       "lines": [
         "What's New",
         "Today",
+        "23 Dec",
         "22 Dec",
         "21 Dec",
         "20 Dec",
         "19 Dec",
         "18 Dec",
-        "17 Dec",
         "P.U. (A)",
+        "P.U. (A) 438/2026 - INCOME TAX (DEDUCTION FOR COST OF RENOVATION AND REFURBISHMENT OF BUSINESS PREMISES OF TOURISM PROJECTS) RULES 2026",
+        "P.U. (B)",
+        "P.U. (B) 580/2026 - NOTIFICATION OF NATURE, PLACE AND DURATION OF NATIONAL SERVICE TRAINING",
         "P.U. (A) 436/2026 - INCOME TAX (DEDUCTION FROM REMUNERATION) (AMENDMENT) RULES 2026",
         "P.U. (A) 437/2026 - INCOME TAX (ARTS, CULTURAL AND TOURISM ACTIVITIES AND SPORTS COMPETITIONS AND RECREATIONAL ACTIVITIES OF INTERNATIONAL STANDARD) (EXEMPTION) ORDER 2026",
-        "P.U. (B)",
         "P.U. (B) 561/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 562/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 563/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -320,6 +354,18 @@
         "P.U. (B) 565/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 566/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 567/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 568/2026 - APPOINTMENT OF MEMBER AND ALTERNATE MEMBER OF THE BOARD",
+        "P.U. (B) 569/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 570/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 571/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 572/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 573/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 574/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 575/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 576/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 577/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 578/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 579/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (A) 425/2026 - EDUCATION (COMPULSORY EDUCATION) ORDER 2026",
         "P.U. (A) 426/2026 - FEDERAL ROADS (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) ORDER 2026",
         "P.U. (A) 427/2026 - SPEED LIMIT (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) (NO. 2) ORDER 2026",
@@ -355,12 +401,6 @@
         "P.U. (B) 551/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 552/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 553/2026 - LIST OF REGISTERED VETERINARY SURGEONS ISSUED WITH ANNUAL PRACTICING CERTIFICATE FOR THE YEAR 2026",
-        "P.U. (A) 416/2026 - EMPLOYEES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
-        "P.U. (A) 417/2026 - SELF-EMPLOYMENT SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
-        "P.U. (A) 418/2026 - EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (SUPPLY) REGULATIONS 2026",
-        "P.U. (A) 419/2026 - HOUSEWIVES’ SOCIAL SECURITY (SUPPLY) REGULATIONS 2026",
-        "P.U. (B) 543/2026 - AUTHORIZATION UNDER PARAGRAPH 120(1)(e)",
-        "P.U. (B) 544/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "Principal Act",
         "Act 889 - CYBERCRIMES ACT 2026",
         "Act 888 - SOCIAL WORK PROFESSION ACT 2026",

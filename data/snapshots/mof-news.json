@@ -1,7 +1,7 @@
 {
   "check_id": "mof-news",
   "url": "https://www.mof.gov.my/portal/en/news",
-  "fetched_at": "2026-12-23T08:44:31.483Z",
+  "fetched_at": "2026-12-24T05:27:44.249Z",
   "pages": [
     {
       "url": "https://www.mof.gov.my/portal/en/news",
@@ -24,6 +24,38 @@
           "href": "https://www.mof.gov.my/portal/en/site-map"
         },
         {
+          "label": "Johan Mahmood Merican Committed To Continuing MADANI Economic Reform Agenda Press Citations 22 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/johan-mahmood-merican-committed-to-continuing-madani-economic-reform-agenda"
+        },
+        {
+          "label": "Johan Mahmood Merican Committed To Continuing MADANI Economic Reform Agenda",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/johan-mahmood-merican-committed-to-continuing-madani-economic-reform-agenda"
+        },
+        {
+          "label": "Johan Mahmood Merican Sworn In As New Senator Press Citations 22 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/johan-mahmood-merican-sworn-in-as-new-senator"
+        },
+        {
+          "label": "Johan Mahmood Merican Sworn In As New Senator",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/johan-mahmood-merican-sworn-in-as-new-senator"
+        },
+        {
+          "label": "Johan Mahmood As Finance Minister Brings Extensive Fiscal Management Experience Into Cabinet Press Citations 21 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/johan-mahmood-as-finance-minister-brings-extensive-fiscal-management-experience-into-cabinet"
+        },
+        {
+          "label": "Johan Mahmood As Finance Minister Brings Extensive Fiscal Management Experience Into Cabinet",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/johan-mahmood-as-finance-minister-brings-extensive-fiscal-management-experience-into-cabinet"
+        },
+        {
+          "label": "Johan Merican Appointed Finance Minister -- PM Anwar Press Citations 21 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/johan-merican-appointed-finance-minister-pm-anwar"
+        },
+        {
+          "label": "Johan Merican Appointed Finance Minister -- PM Anwar",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/johan-merican-appointed-finance-minister-pm-anwar"
+        },
+        {
           "label": "RON97 , Unsubsidised RON95 Prices Drop 5 Sen, Diesel Down By 15 Sen - MOF Press Citations 16 December 2026",
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/ron97-unsubsidised-ron95-prices-drop-5-sen-diesel-down-by-15-sen-mof"
         },
@@ -32,44 +64,12 @@
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/ron97-unsubsidised-ron95-prices-drop-5-sen-diesel-down-by-15-sen-mof"
         },
         {
-          "label": "Amir Hamzah Hopes To Play A Continued Role In National Development Press Citations 11 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/amir-hamzah-hopes-to-play-a-continued-role-in-national-development"
+          "label": "A Farewell Note Speech 11 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/speech/a-farewell-note"
         },
         {
-          "label": "Amir Hamzah Hopes To Play A Continued Role In National Development",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/amir-hamzah-hopes-to-play-a-continued-role-in-national-development"
-        },
-        {
-          "label": "Amir Hamzah Ends Tenure At At Finance Ministry With Special Farewell Ceremony Press Citations 11 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/amir-hamzah-ends-tenure-at-at-finance-ministry-with-special-farewell-ceremony"
-        },
-        {
-          "label": "Amir Hamzah Ends Tenure At At Finance Ministry With Special Farewell Ceremony",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/amir-hamzah-ends-tenure-at-at-finance-ministry-with-special-farewell-ceremony"
-        },
-        {
-          "label": "PM Anwar Expresses Appreciation For Amir Hamzah's Dedicated Service, Contributions To MADANI Govt Press Citations 11 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/pm-anwar-expresses-appreciation-for-amir-hamzahs-dedicated-service-contributions-to-madani-govt"
-        },
-        {
-          "label": "PM Anwar Expresses Appreciation For Amir Hamzah's Dedicated Service, Contributions To MADANI Govt",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/pm-anwar-expresses-appreciation-for-amir-hamzahs-dedicated-service-contributions-to-madani-govt"
-        },
-        {
-          "label": "Amir Hamzah The Man Who Built The Foundation For A Resilient Malaysia Press Citations 11 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/amir-hamzah-the-man-who-built-the-foundation-for-a-resilient-malaysia"
-        },
-        {
-          "label": "Amir Hamzah The Man Who Built The Foundation For A Resilient Malaysia",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/amir-hamzah-the-man-who-built-the-foundation-for-a-resilient-malaysia"
-        },
-        {
-          "label": "Cabinet Pays Tribute To Outgoing Finance Minister Ii Amir Hamzah Press Citations 09 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/cabinet-pays-tribute-to-outgoing-finance-minister-ii-amir-hamzah"
-        },
-        {
-          "label": "Cabinet Pays Tribute To Outgoing Finance Minister Ii Amir Hamzah",
-          "href": "https://www.mof.gov.my/portal/en/news/press-citations/cabinet-pays-tribute-to-outgoing-finance-minister-ii-amir-hamzah"
+          "label": "A Farewell Note",
+          "href": "https://www.mof.gov.my/portal/en/news/speech/a-farewell-note"
         },
         {
           "label": "Press Release",
@@ -182,20 +182,21 @@
         "fas fa-sitemap",
         "Site Map",
         "NEWS & MEDIA",
-        "RON97 , Unsubsidised RON95 Prices Drop 5 Sen, Diesel Down By 15 Sen - MOF",
+        "Johan Mahmood Merican Committed To Continuing MADANI Economic Reform Agenda",
         "Press Citations",
+        "22 December 2026",
+        "Johan Mahmood Merican Sworn In As New Senator",
+        "Johan Mahmood As Finance Minister Brings Extensive Fiscal Management Experience Into Cabinet",
+        "21 December 2026",
+        "Johan Merican Appointed Finance Minister -- PM Anwar",
+        "RON97 , Unsubsidised RON95 Prices Drop 5 Sen, Diesel Down By 15 Sen - MOF",
         "16 December 2026",
-        "Amir Hamzah Hopes To Play A Continued Role In National Development",
+        "A Farewell Note",
+        "Speech",
         "11 December 2026",
-        "Amir Hamzah Ends Tenure At At Finance Ministry With Special Farewell Ceremony",
-        "PM Anwar Expresses Appreciation For Amir Hamzah's Dedicated Service, Contributions To MADANI Govt",
-        "Amir Hamzah The Man Who Built The Foundation For A Resilient Malaysia",
-        "Cabinet Pays Tribute To Outgoing Finance Minister Ii Amir Hamzah",
-        "09 December 2026",
         "Press Release",
         "Photos",
         "Videos",
-        "Speech",
         "ASEAN 2025",
         "Home",
         "Ministry's Profile",

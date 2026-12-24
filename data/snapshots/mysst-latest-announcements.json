@@ -1,7 +1,7 @@
 {
   "check_id": "mysst-latest-announcements",
   "url": "https://mysst.customs.gov.my/",
-  "fetched_at": "2026-12-23T08:44:20.681Z",
+  "fetched_at": "2026-12-24T05:27:32.697Z",
   "pages": [
     {
       "url": "https://mysst.customs.gov.my/",
@@ -20,6 +20,18 @@
           "href": "https://mysst.customs.gov.my/faq-transition-of-sales-tax-rate-changes-2025/"
         },
         {
+          "label": "23/12/2026 Service Tax (Amendment) Regulations 2026 More",
+          "href": "https://mysst.customs.gov.my/sst-regulations/"
+        },
+        {
+          "label": "23/12/2026 Service Tax (Rate Of Tax) (Amendment) (No. 2) Order 2026 More",
+          "href": "https://mysst.customs.gov.my/sst-orders/"
+        },
+        {
+          "label": "23/12/2026 Service Tax (Persons Exempted From Payment Of Tax) (Amendment) Order 2026 More",
+          "href": "https://mysst.customs.gov.my/sst-orders/"
+        },
+        {
           "label": "17/12/2026 Service Tax Policy No. 9/2026 (Amendment No. 1) More",
           "href": "https://mysst.customs.gov.my/service-tax-policy/"
         },
@@ -32,24 +44,12 @@
           "href": "https://mysst.customs.gov.my/service-tax-policy/"
         },
         {
-          "label": "08/12/2026 Service Tax Policy No. 7/2026 More",
+          "label": "08/12/2026 Service Tax Policy No. 7/2026More",
           "href": "https://mysst.customs.gov.my/service-tax-policy/"
         },
         {
-          "label": "23/11/2026 Panduan Pengecualian Cukai Jualan Di Bawah Butiran 5, 6 dan 7, Jadual B Perintah Cukai Jualan (Orang yang Dikecualikan daripada Pembayaran Cukai) 2018 More",
+          "label": "23/11/2026 Panduan Pengecualian Cukai Jualan Di Bawah Butiran 5, 6 dan 7, Jadual B Perintah Cukai Jualan (Orang yang Dikecualikan daripada Pembayaran Cukai) 2018More",
           "href": "https://mysst.customs.gov.my/specific-guides/"
-        },
-        {
-          "label": "10/11/2026 Panduan Pengecualian Cukai Jualan Di Bawah Butiran 58A, Jadual A Perintah Cukai Jualan (Orang yang Dikecualikan daripada Pembayaran Cukai) 2018 (Versi 2.0) More",
-          "href": "https://mysst.customs.gov.my/specific-guides/"
-        },
-        {
-          "label": "06/11/2026 Guide on Construction Work Services (Amendment)More",
-          "href": "https://mysst.customs.gov.my/industry-guides/"
-        },
-        {
-          "label": "03/11/2026 Service Tax Policy No. 6/2024 (Amendment No.3)More",
-          "href": "https://mysst.customs.gov.my/service-tax-policy/"
         },
         {
           "label": "Learn more about SST",
@@ -105,18 +105,16 @@
         "More",
         "16/06/2025",
         "Frequently Asked Questions (FAQ) - (FAQ) - Transition Of Sales Tax Rate Changes 2025",
+        "23/12/2026",
+        "Service Tax (Amendment) Regulations 2026",
+        "Service Tax (Rate Of Tax) (Amendment) (No. 2) Order 2026",
+        "Service Tax (Persons Exempted From Payment Of Tax) (Amendment) Order 2026",
         "17/12/2026",
         "Service Tax Policy No. 9/2026 (Amendment No. 1)",
         "16/12/2026",
         "Service Tax Policy No. 9/2026",
         "10/12/2026",
         "Service Tax Policy No. 8/2026",
-        "08/12/2026",
-        "Service Tax Policy No. 7/2026",
-        "23/11/2026",
-        "Panduan Pengecualian Cukai Jualan Di Bawah Butiran 5, 6 dan 7, Jadual B Perintah Cukai Jualan (Orang yang Dikecualikan daripada Pembayaran Cukai) 2018",
-        "10/11/2026",
-        "Panduan Pengecualian Cukai Jualan Di Bawah Butiran 58A, Jadual A Perintah Cukai Jualan (Orang yang Dikecualikan daripada Pembayaran Cukai) 2018 (Versi 2.0)",
         "WELCOME TO THE",
         "Official Website",
         "Malaysia Sales & Service Tax",
