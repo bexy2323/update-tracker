@@ -1,7 +1,7 @@
 {
   "check_id": "mida-announcements",
   "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/",
-  "fetched_at": "2026-12-24T08:47:34.805Z",
+  "fetched_at": "2026-12-25T01:34:17.927Z",
   "pages": [
     {
       "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/",
@@ -36,8 +36,8 @@
           "href": "https://www.mida.gov.my/media-and-events/"
         },
         {
-          "label": "11 Dec 2026 MIDA’S NIS 2026 Concludes With 428 Business Matching Engagements And Two Automotive MoUs Read More",
-          "href": "https://www.mida.gov.my/media-release/midas-nis-2026-concludes-with-428-business-matching-engagements-and-two-automotive-mous/"
+          "label": "24 Dec 2026 NOTICE OF CLOSURE OF APPLICATIONS: DIGITAL ECOSYSTEM ACCELERATION (DESAC) SCHEME FOR CO-LOCATION ACTIVITY Read More",
+          "href": "https://www.mida.gov.my/media-release/notice-of-closure-of-applications-digital-ecosystem-acceleration-desac-scheme-for-co-location-activity/"
         },
         {
           "label": "Read More",
@@ -54,6 +54,14 @@
         {
           "label": "Read More",
           "href": "https://www.mida.gov.my/#whatsapp"
+        },
+        {
+          "label": "24 Dec 2026 NOTICE OF CLOSURE OF APPLICATIONS – GREEN TECHNOLOGY TAX INCENTIVES (GITA AND GITE) Read More",
+          "href": "https://www.mida.gov.my/media-release/notice-of-closure-of-applications-green-technology-tax-incentives-gita-and-gite/"
+        },
+        {
+          "label": "11 Dec 2026 MIDA’S NIS 2026 Concludes With 428 Business Matching Engagements And Two Automotive MoUs Read More",
+          "href": "https://www.mida.gov.my/media-release/midas-nis-2026-concludes-with-428-business-matching-engagements-and-two-automotive-mous/"
         },
         {
           "label": "09 Dec 2026 Malaysian Suppliers To Gain Wider Access To Global Supply Chains Via Anchor Companies Read More",
@@ -2909,9 +2917,12 @@
         "September",
         "Apply filter",
         "Announcement/Media Release",
+        "24 Dec 2026",
+        "NOTICE OF CLOSURE OF APPLICATIONS: DIGITAL ECOSYSTEM ACCELERATION (DESAC) SCHEME FOR CO-LOCATION ACTIVITY",
+        "Read More",
+        "NOTICE OF CLOSURE OF APPLICATIONS – GREEN TECHNOLOGY TAX INCENTIVES (GITA AND GITE)",
         "11 Dec 2026",
         "MIDA’S NIS 2026 Concludes With 428 Business Matching Engagements And Two Automotive MoUs",
-        "Read More",
         "09 Dec 2026",
         "Malaysian Suppliers To Gain Wider Access To Global Supply Chains Via Anchor Companies",
         "01 Dec 2026",

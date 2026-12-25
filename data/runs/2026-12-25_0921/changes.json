@@ -1,0 +1,277 @@
+{
+  "run_id": "2026-12-25_0921",
+  "started_at": "2026-12-25T01:21:37.133Z",
+  "timezone": "Asia/Kuala_Lumpur",
+  "changed": [
+    {
+      "source": "Laws of Malaysia (AGC)",
+      "check_id": "lom-latest",
+      "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+      "url": "https://lom.agc.gov.my/index.php",
+      "new_items": [
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 440/2026 - INCOME TAX (DEDUCTION FOR EMPLOYMENT OF SENIOR CITIZEN) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDQwLzIwMjZ8MjEzMWNiOGM5Yzc1MTZmZDRkZGJiNjE1ZWM0MjgxYjJmZDdhNGFmZDZhNzlmNDg3YTBjYzhlZDg2ZDQ5ZmI0MA%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "INCOME TAX (DEDUCTION FOR EMPLOYMENT OF SENIOR CITIZEN) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQwLzIwMjZ8NmIzMTZjNTNmNWM3M2Y3NGVlZDZlMzQ5MzhhZjRlMGNjODZiN2IzZDdjNDJhMjUwZjYxNzIwNjQ5MjVjMGZmZA%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 440/2026 - INCOME TAX (DEDUCTION FOR EMPLOYMENT OF SENIOR CITIZEN) RULES 2026 P.U. (A) 439/2026 - EMPLOYMENT INSURANCE SYSTEM (COMPAUNDING OF OFFENCES) (AMENDMENT) REGULATIONS 2026 P.U. (A) 438/2026 - INCOME TAX (DEDUCTION FOR COST OF RENOVATION AND REFURBISHMENT OF BUSINESS PREMISES OF TOURISM PROJECTS) RULES 2026 See All...",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (B) 583/2026 - APPOINTMENT UNDER SUBSECTION 6A(1A) P.U. (B) 582/2026 - APPOINTMENT OF MEMBERS OF PANELS OF THE INDUSTRIAL COURT P.U. (B) 581/2026 - NOTICE OF AFFIRMATIVE PRELIMINARY DETERMINATION OF ANTI-DUMPING DUTY INVESTIGATION WITH REGARD TO IMPORTS OF PRESTRESSING CONCRETE WIRE ORIGINATING OR EXPORTED FROM THE PEOPLE’S REPUBLIC OF CHINA AND THE KINGDOM OF THAILAND See All...",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 421/2026 - LEMBAGA PEMBANGUNAN INDUSTRI PEMBINAAN MALAYSIA (RATE OF LEVY) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDIxLzIwMjZ8ZGI1ZDI1NTE1YjdjMDg5MGNlMjY0ZDhiODc5YTU3YzZkODFjYmU0ZTkxY2U4OGM0MDQyMGE1NzE4NjI3NDViYw%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "INCOME TAX (ARTS, CULTURAL AND TOURISM ACTIVITIES AND SPORTS COMPETITIONS AND RECREATIONAL ACTIVITIES OF INTERNATIONAL STANDARD) (EXEMPTION) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDM3LzIwMjZ8MmRmMmU5ODQ0NTk0YzA0ODM1NGIxOGM2ODk2NzAwOWE5M2M5NjQ0OGUyNjk0ZTMzZWExZmNjODNiZDk1NzcxMA%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "INCOME TAX (DEDUCTION FROM REMUNERATION) (AMENDMENT) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDM2LzIwMjZ8MTBhMGE4ZGYyN2VkZTMyZmZkNWYxY2IwNDQ2MjVjNjhhNjU5YWNiZTVmNzZjODI3NWQ4ZjVjNzk1MjZhYmYzZQ%3D%3D"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": [],
+      "not_relevant_count": 11
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-latest-announcements",
+      "section": "Pengumuman Terkini (Latest Announcements)",
+      "url": "https://mysst.customs.gov.my/",
+      "new_items": [
+        {
+          "page": "https://mysst.customs.gov.my/",
+          "label": "24/12/2026 Guide on Sales Tax Exemption under Schedule C, Sales Tax (Persons Exempted from Payment of Tax) Order 2018 More",
+          "href": "https://mysst.customs.gov.my/specific-guides/"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://mysst.customs.gov.my/",
+          "label": "23/11/2026 Panduan Pengecualian Cukai Jualan Di Bawah Butiran 5, 6 dan 7, Jadual B Perintah Cukai Jualan (Orang yang Dikecualikan daripada Pembayaran Cukai) 2018More",
+          "href": "https://mysst.customs.gov.my/specific-guides/"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-announcements",
+      "section": "All announcements",
+      "url": "https://mysst.customs.gov.my/announcements/",
+      "new_items": [
+        {
+          "page": "https://mysst.customs.gov.my/announcements/",
+          "label": "24/12/2026 Guide on Sales Tax Exemption under Schedule C, Sales Tax (Persons Exempted from Payment of Tax) Order 2018 More",
+          "href": "https://mysst.customs.gov.my/specific-guides/"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://mysst.customs.gov.my/announcements/",
+          "label": "23/11/2026 Panduan Pengecualian Cukai Jualan Di Bawah Butiran 5, 6 dan 7, Jadual B Perintah Cukai Jualan (Orang yang Dikecualikan daripada Pembayaran Cukai) 2018 More",
+          "href": "https://mysst.customs.gov.my/specific-guides/"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-pengumuman",
+      "section": "Pengumuman (Announcements)",
+      "url": "https://customs.gov.my/ms/arkib/pengumuman",
+      "new_items": [
+        {
+          "page": "https://customs.gov.my/ms/arkib/pengumuman",
+          "label": "NOTIS PEMAKLUMAN PERALIHAN PENGGUNAAN TEKNOLOGI PENANDAAN SETEM CUKAI BAGI PRODUK ROKOK DAN MINUMAN KERAS",
+          "href": "https://www.customs.gov.my/ms/arkib/pengumuman/pengumuman/notis-pemakluman-peralihan-penggunaan-teknologi-penandaan-setem-cukai-bagi-produk-rokok-dan-minuman-keras"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://customs.gov.my/ms/arkib/pengumuman",
+          "label": "NOTIS KEPUTUSAN TAWARAN SEBUTHARGA PELUPUSAN BARANG LUCUTHAK KASTAM DIRAJA MALAYSIA SELANGOR BIL. 13/2026 HINGGA BIL. 19/2026",
+          "href": "https://www.customs.gov.my/ms/arkib/pengumuman/pengumuman/notis-keputusan-tawaran-sebutharga-pelupusan-barang-lucuthak-kastam-diraja-malaysia-selangor-bil-13-2026-hingga-bil-19-2026"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "MIDA - Announcements & Media Releases",
+      "check_id": "mida-announcements",
+      "section": "Announcements & media releases (tax-relevant only)",
+      "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/",
+      "new_items": [
+        {
+          "page": "https://www.mida.gov.my/media-and-events/announcement-media-release/",
+          "label": "24 Dec 2026 NOTICE OF CLOSURE OF APPLICATIONS – GREEN TECHNOLOGY TAX INCENTIVES (GITA AND GITE) Read More",
+          "href": "https://www.mida.gov.my/media-release/notice-of-closure-of-applications-green-technology-tax-incentives-gita-and-gite/"
+        }
+      ],
+      "removed_items": [],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": [],
+      "not_relevant_count": 1
+    }
+  ],
+  "unchanged": [
+    {
+      "source": "Ministry of Finance",
+      "check_id": "mof-news",
+      "section": "News (tax-relevant only)",
+      "url": "https://www.mof.gov.my/portal/en/news"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-berita-media",
+      "section": "Berita dan Media (News and Media)",
+      "url": "https://customs.gov.my/ms/arkib/liputan-media"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-prosedur",
+      "section": "Prosedur (left bar, Ketetapan Umum to Pekeliling Kewangan)",
+      "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-dt",
+      "section": "Technical News > Direct Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-it",
+      "section": "Technical News > Indirect Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-indirect-taxation-tc-it/"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-ectim",
+      "section": "eCTIM (titles listed on the public home page; full text needs member sign-in)",
+      "url": "https://www.ctim.org.my/"
+    },
+    {
+      "source": "MySToDS (Service Tax on Digital Services)",
+      "check_id": "mystods-bulletin",
+      "section": "Bulletin Board",
+      "url": "https://mystods.customs.gov.my/"
+    },
+    {
+      "source": "Rosli Dahlan Saravana Partnership (RDS) - Tax Focus",
+      "check_id": "rds-tax-focus",
+      "section": "Tax Focus publications (for the monthly update class)",
+      "url": "https://www.rdslawpartners.com/publications/categories/tax-focus"
+    },
+    {
+      "source": "MDEC - National e-Invoicing",
+      "check_id": "mdec-einvoicing",
+      "section": "New Updates (Peppol-Ready Solution)",
+      "url": "https://mdec.my/national-einvoicing"
+    }
+  ],
+  "baselined": [],
+  "needs_login": [],
+  "manual_check": [
+    {
+      "source": "HRD Corp - Circulars",
+      "check_id": "hrdcorp-circulars",
+      "section": "Circulars",
+      "url": "https://hrdcorp.gov.my/circulars",
+      "reason": ""
+    }
+  ],
+  "errors": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-announcements-media",
+      "section": "Home > Kenyataan Media & Pengumuman (Media Statements & Announcements)",
+      "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+      "error": "HTTP 502"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-e-invoice",
+      "section": "Pautan Popular > E-Invois",
+      "url": "https://www.hasil.gov.my/en/e-invois/",
+      "error": "HTTP 502"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-myinvois-epos",
+      "section": "Pautan Popular > MyInvois e-POS",
+      "url": "https://www.hasil.gov.my/en/myinvoisepos/mengenai-myinvois-e-pos/",
+      "error": "HTTP 502"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-return-form-filing-programme",
+      "section": "Forms > Return Form Filing Programme",
+      "url": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata/",
+      "error": "HTTP 502"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-download-forms",
+      "section": "Forms > Download Forms (years listed per form category)",
+      "url": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-individu/",
+      "error": "HTTP 502"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-legislation",
+      "section": "Legislation (everything)",
+      "url": "https://www.hasil.gov.my/en/perundangan/akta/",
+      "error": "HTTP 502"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-transfer-pricing",
+      "section": "Transfer Pricing",
+      "url": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/",
+      "error": "HTTP 502"
+    },
+    {
+      "source": "Parliament of Malaysia - Dewan Rakyat bills",
+      "check_id": "parlimen-bills",
+      "section": "Bills (Income Tax Act and Finance Bills only)",
+      "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+      "error": "HTTP 502"
+    },
+    {
+      "source": "MyTax portal (HASiL)",
+      "check_id": "mytax-announcements",
+      "section": "Announcement (bottom left of the site)",
+      "url": "https://mytax.hasil.gov.my/",
+      "error": "HTTP 502"
+    }
+  ],
+  "partial": [],
+  "finished_at": "2026-12-25T01:34:18.096Z"
+}
