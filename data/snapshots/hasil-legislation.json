@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-legislation",
   "url": "https://www.hasil.gov.my/en/perundangan/akta/",
-  "fetched_at": "2026-12-28T01:26:49.297Z",
+  "fetched_at": "2026-12-28T05:27:08.381Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/perundangan/akta/",
@@ -60,6 +60,10 @@
         {
           "label": "Expand All",
           "href": "https://www.hasil.gov.my/en/perundangan/ketetapan-umum/"
+        },
+        {
+          "label": "Original (378.17 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/PUBLIC-RULING-NO.-8-2026-PRE-OPERATIONAL-BUSINESS-EXPENDITURE.pdf"
         },
         {
           "label": "Original (560.65 KB)",
@@ -1099,6 +1103,7 @@
         "Expand All",
         "Year 2026",
         "Reference No Public Ruling Title Date Issued Notes",
+        "No. 8/2026 Pre-Operational Business Expenditure 28.12.2026 Original (378.17 KB)",
         "No. 7/2026 Appeal Against an Assessment and Application for Relief 24.12.2026 Original (560.65 KB)",
         "No. 6/2026 Tax Treatment Of Legal And Professional Expenses 02.12.2026 Original (300.25 KB)",
         "No. 5/2026 Taxation Of A Resident Individual part I - Gifts Or Contributions And Allowable Deductions 04.11.2026 Original (759.21 KB)",
@@ -1547,7 +1552,7 @@
           "href": "https://www.hasil.gov.my/wp-content/uploads/20240820_gp-bagi-kelulusan-kphdn-di-bawah-subseksyen-44-6-akta-cukai-pendapatan-1967-bagi-institusiorganisasitabu.pdf"
         },
         {
-          "label": "Lampiran Senarai (58.25 KB)",
+          "label": "List Attachments (58.25 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-senarai.pdf"
         },
         {

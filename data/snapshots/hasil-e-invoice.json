@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-e-invoice",
   "url": "https://www.hasil.gov.my/en/e-invois/",
-  "fetched_at": "2026-12-28T01:22:55.742Z",
+  "fetched_at": "2026-12-28T05:23:15.585Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/e-invois/",
@@ -123,7 +123,7 @@
           "href": "https://www.hasil.gov.my/wp-content/uploads/IRBM-e-Invoice-Guideline.pdf"
         },
         {
-          "label": "e-Invoice Specific Guideline Version 4.10 (published on 16 December 2026) Download (2.88 MB)",
+          "label": "e-Invoice Specific Guideline Version 4.10 (published on 16 December 2026) Download (2.69 MB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/IRBM-e-Invoice-Specific-Guideline.pdf"
         }
       ],
@@ -137,7 +137,7 @@
         "(876.19 KB)",
         "e-Invoice Specific Guideline",
         "Version 4.10 (published on 16 December 2026)",
-        "(2.88 MB)"
+        "(2.69 MB)"
       ]
     },
     {
@@ -257,7 +257,7 @@
       "lines": [
         "Skip to content",
         "e-Invoice",
-        "Software Development Kit (SDK) e-Invois",
+        "e-Invoice Software Development Kit (SDK)",
         "Software Development Kit (SDK) is a collection of tools, libraries, and resources providing a set of functionalities, Application Programming Interfaces (APIs), and development guidelines to assist businesses in integrating their existing system to the MyInvois System via API.",
         "Visit Software Development Kit (SDK) Version 1.0 (updated on 17 July 2026)."
       ]

@@ -1,12 +1,16 @@
 {
   "check_id": "hasil-announcements-media",
   "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
-  "fetched_at": "2026-12-28T01:21:49.133Z",
+  "fetched_at": "2026-12-28T05:21:57.054Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
       "title": "Pengumuman & Kenyataan Media",
       "items": [
+        {
+          "label": "Announcement 28 Dec 2026 PUBLIC RULING NO. 8/2026 Please be informed that Public Ruling No. 8/2026: Pre-Operational Business Expenditure can now be downloaded from HASiL Official Portal. Click here to download",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMjY%3D"
+        },
         {
           "label": "Media Release 24 Dec 2026 NEW METHOD OF PAYMENT OF EARLY SETTLEMENT FEES THROUGH VIRTUAL ACCOUNT (VA) NUMBER CYBERJAYA, 24 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) memaklumkan bahawa mulai 24 Disember 2026, pembayaran fi bagi permohonan Ketetapan Awal akan dilaksanakan melalui nombor Virtual Account (VA), menggantikan kaedah manual menggunakan draf bank dan cek. Langkah ini sela",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIzMA%3D%3D"
@@ -104,7 +108,7 @@
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMDk%3D"
         },
         {
-          "label": "Announcement 02 Oct 2026 PRACTICE NOTE NO. 3/2026 Please be informed that Practice Note No. 3/2026: Comparison Of Allowances Claimed Under Schedules 7A And 7B Of The Income Tax Act 1967 (ITA) can now be downloaded from HASiL Official Portal. Click here to download",
+          "label": "Announcement 02 Oct 2026 Practice Note No. 3/2026 Please be informed that Practice Note No. 3/2026: Comparison Of Allowances Claimed Under Schedules 7A And 7B Of The Income Tax Act 1967 (ITA) can now be downloaded from HASiL Official Portal. Click here to download",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMDg%3D"
         },
         {
@@ -471,11 +475,14 @@
         "2024",
         "All",
         "Search",
+        "Announcement",
+        "28 Dec 2026",
+        "PUBLIC RULING NO. 8/2026",
+        "Please be informed that Public Ruling No. 8/2026: Pre-Operational Business Expenditure can now be downloaded from HASiL Official Portal. Click here to download",
         "Media Release",
         "24 Dec 2026",
         "NEW METHOD OF PAYMENT OF EARLY SETTLEMENT FEES THROUGH VIRTUAL ACCOUNT (VA) NUMBER",
         "CYBERJAYA, 24 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) memaklumkan bahawa mulai 24 Disember 2026, pembayaran fi bagi permohonan Ketetapan Awal akan dilaksanakan melalui nombor Virtual Account (VA), menggantikan kaedah manual menggunakan draf bank dan cek. Langkah ini selaras dengan agenda pendigitalan perkhidmatan HASiL melalui portal MyTax bagi memastikan pembayaran lebih mudah, cepat…",
-        "Announcement",
         "PUBLIC RULING NO. 7/2026",
         "Please be informed that Public Ruling No. 7/2026: Appeal Against an Assessment and Application for Relief can now be downloaded from HASiL Official Portal. Click here to download",
         "PUBLIC CONSULTATION ON THE PURCHASE ORDER AND QUOTATION DOCUMENT STAMPING FAQ",
@@ -539,9 +546,7 @@
         "Please be informed that Technical Guidelines: Guidelines on the Imposition of Stamp Duty on Service Agreement Instruments can now be downloaded from HASiL Official Portal. Click here to download",
         "02 Oct 2026",
         "PUBLIC RULING NO. 4/2026",
-        "Please be informed that Public Ruling No. 4/2026: Special Allowances For Small Value Assets can now be downloaded from HASiL Official Portal. Click here to download",
-        "PRACTICE NOTE NO. 3/2026",
-        "Please be informed that Practice Note No. 3/2026: Comparison Of Allowances Claimed Under Schedules 7A And 7B Of The Income Tax Act 1967 (ITA) can now be downloaded from HASiL Official Portal. Click here to download"
+        "Please be informed that Public Ruling No. 4/2026: Special Allowances For Small Value Assets can now be downloaded from HASiL Official Portal. Click here to download"
       ]
     }
   ]
