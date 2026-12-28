@@ -1,38 +1,38 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-25T08:47:18.542Z",
+  "fetched_at": "2026-12-28T01:26:53.874Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
       "title": "Malaysia Federal Legislation",
       "items": [
         {
-          "label": "Today 24 Dec 23 Dec 22 Dec 21 Dec 20 Dec 19 Dec",
+          "label": "Today 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec 22 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-1"
         },
         {
-          "label": "Today 24 Dec 23 Dec 22 Dec 21 Dec 20 Dec 19 Dec",
+          "label": "Today 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec 22 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-2"
         },
         {
-          "label": "Today 24 Dec 23 Dec 22 Dec 21 Dec 20 Dec 19 Dec",
+          "label": "Today 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec 22 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-3"
         },
         {
-          "label": "Today 24 Dec 23 Dec 22 Dec 21 Dec 20 Dec 19 Dec",
+          "label": "Today 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec 22 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-4"
         },
         {
-          "label": "Today 24 Dec 23 Dec 22 Dec 21 Dec 20 Dec 19 Dec",
+          "label": "Today 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec 22 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-5"
         },
         {
-          "label": "Today 24 Dec 23 Dec 22 Dec 21 Dec 20 Dec 19 Dec",
+          "label": "Today 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec 22 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-6"
         },
         {
-          "label": "Today 24 Dec 23 Dec 22 Dec 21 Dec 20 Dec 19 Dec",
+          "label": "Today 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec 22 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
         },
         {
@@ -208,30 +208,6 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTYwLzIwMjZ8MGE0MWJiYjg0YzEzYWRmMTk1OWIyZDBlZjExZTVlYWNjZjNhZTIxYmQ3ZmRhYzYyZGNhYTc1YzQ5MGFiOTYwZg%3D%3D"
         },
         {
-          "label": "P.U. (A) 422/2026 - INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON THE EXCHANGE OF GloBE INFORMATION) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDIyLzIwMjZ8N2Y3M2RjMGM5MWE3Y2Y2YmYxZjk1OTQ1ZjM5YjA3MzJjMjA5NTg0ZmI5MDBiZGM3OGIxYjQxNDkwMGU0NTMxMw%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 423/2026 - CAPITAL MARKETS AND SERVICES (AMENDMENT OF SCHEDULES 5, 6 AND 7) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDIzLzIwMjZ8NTE2ODc1ZjUwMjlmNTgzNTNjNzBmMDFkNmVlZTM3YzM3MGRhM2VjZGRiN2NhNjNkMGQzNDc4NmI1NTJlOTkxOA%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 424/2026 - CAPITAL MARKETS AND SERVICES (REGISTRATION OF PROSPECTUS AND DEPOSIT OF INFORMATION MEMORANDUM) (EXEMPTION) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDI0LzIwMjZ8ZGZlMzRhZTk1Yjk3Yjg0OWYwM2Q4YzNjODY5NDdhMmQ2OWFhMzdlNWVjZTAwYThhNjNlMjg2M2UyMDlhMTUwNg%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 554/2026 - APPOINTMENT OF REGISTRAR OF THE INDUSTRIAL COURT",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTU0LzIwMjZ8MmY0NWU3MjIyNTg5ZGU1ZWIxZGVjNzBkMTY0ODRmNzBlMmZiODVmOGZjOGI2ZGNiMWIyOGIwNjJjMmVkYjcwZQ%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 555/2026 - RESULTS OF CONTESTED ELECTION AND STATEMENTS OF THE POLL AFTER THE OFFICIAL ADDITION OF VOTES STATE CONSTITUENCIES FOR THE STATE OF SARAWAK",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTU1LzIwMjZ8NWFhMzRhYTVhNjE2MzdiZDJlNTdiYzAwMDZkZGQzNzg0OTVlMDExZWFkZDM5ODVjMjI0ZTQ2NWJkZjBhNGE3Yw%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 556/2026 - TEMPORARY EXERCISE OF MINISTERIAL FUNCTIONS",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTU2LzIwMjZ8M2I1NTk4OTBkOTIyZWIwZGQ5NzhlODljNDVmYjFlMDc4YWNjMjM0Mzg1NDJhNmU1NWZlYWIwZDQxNzAwN2UzOQ%3D%3D"
-        },
-        {
           "label": "CYBERCRIMES ACT 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg5fGM5MjY2YmFkZDlhN2MwZDdjNTZlYTJhMTIzZGI5MmUxODBlNWFhNmZiNWI1NjllZDU4MDBmYWFkOTJiMWJlNTY%3D"
         },
@@ -307,12 +283,12 @@
       "lines": [
         "What's New",
         "Today",
+        "27 Dec",
+        "26 Dec",
+        "25 Dec",
         "24 Dec",
         "23 Dec",
         "22 Dec",
-        "21 Dec",
-        "20 Dec",
-        "19 Dec",
         "There is no record to display",
         "P.U. (A)",
         "P.U. (A) 438/2026 - INCOME TAX (DEDUCTION FOR COST OF RENOVATION AND REFURBISHMENT OF BUSINESS PREMISES OF TOURISM PROJECTS) RULES 2026",
@@ -359,12 +335,6 @@
         "P.U. (B) 558/2026 - NOTICE TO THIRD PARTIES",
         "P.U. (B) 559/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
         "P.U. (B) 560/2026 - NOTIFICATION OF VALUE OF CRUDE PETROLEUM OIL UNDER SECTION 12",
-        "P.U. (A) 422/2026 - INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON THE EXCHANGE OF GloBE INFORMATION) ORDER 2026",
-        "P.U. (A) 423/2026 - CAPITAL MARKETS AND SERVICES (AMENDMENT OF SCHEDULES 5, 6 AND 7) ORDER 2026",
-        "P.U. (A) 424/2026 - CAPITAL MARKETS AND SERVICES (REGISTRATION OF PROSPECTUS AND DEPOSIT OF INFORMATION MEMORANDUM) (EXEMPTION) REGULATIONS 2026",
-        "P.U. (B) 554/2026 - APPOINTMENT OF REGISTRAR OF THE INDUSTRIAL COURT",
-        "P.U. (B) 555/2026 - RESULTS OF CONTESTED ELECTION AND STATEMENTS OF THE POLL AFTER THE OFFICIAL ADDITION OF VOTES STATE CONSTITUENCIES FOR THE STATE OF SARAWAK",
-        "P.U. (B) 556/2026 - TEMPORARY EXERCISE OF MINISTERIAL FUNCTIONS",
         "Principal Act",
         "Act 889 - CYBERCRIMES ACT 2026",
         "Act 888 - SOCIAL WORK PROFESSION ACT 2026",

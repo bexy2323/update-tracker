@@ -1,12 +1,16 @@
 {
   "check_id": "hasil-announcements-media",
   "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
-  "fetched_at": "2026-12-24T08:39:03.409Z",
+  "fetched_at": "2026-12-28T01:21:49.133Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
       "title": "Pengumuman & Kenyataan Media",
       "items": [
+        {
+          "label": "Media Release 24 Dec 2026 NEW METHOD OF PAYMENT OF EARLY SETTLEMENT FEES THROUGH VIRTUAL ACCOUNT (VA) NUMBER CYBERJAYA, 24 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) memaklumkan bahawa mulai 24 Disember 2026, pembayaran fi bagi permohonan Ketetapan Awal akan dilaksanakan melalui nombor Virtual Account (VA), menggantikan kaedah manual menggunakan draf bank dan cek. Langkah ini sela",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIzMA%3D%3D"
+        },
         {
           "label": "Announcement 24 Dec 2026 PUBLIC RULING NO. 7/2026 Please be informed that Public Ruling No. 7/2026: Appeal Against an Assessment and Application for Relief can now be downloaded from HASiL Official Portal. Click here to download",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMjU%3D"
@@ -104,7 +108,7 @@
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMDg%3D"
         },
         {
-          "label": "Media Release 01 Oct 2026 BULAN HASIL 2026 : LAPOR SUKARELA, TANGGUNGJAWAB BERSAMA PUTRAJAYA, 1 OKTOBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) hari ini melancarkan Bulan HASiL 2026, satu inisiatif yang membawa pendekatan lebih menyeluruh dalam mendekati masyarakat, memperkukuh literasi cukai serta memudahkan masyarakat mendapatkan maklumat, bimbingan dan perkhidmatan berkaitan percukai",
+          "label": "Media Release 01 Oct 2026 Bulan HASiL 2026 : Lapor Sukarela, Tanggungjawab Bersama PUTRAJAYA, 1 OKTOBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) hari ini melancarkan Bulan HASiL 2026, satu inisiatif yang membawa pendekatan lebih menyeluruh dalam mendekati masyarakat, memperkukuh literasi cukai serta memudahkan masyarakat mendapatkan maklumat, bimbingan dan perkhidmatan berkaitan percukai",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIxNw%3D%3D"
         },
         {
@@ -467,8 +471,11 @@
         "2024",
         "All",
         "Search",
-        "Announcement",
+        "Media Release",
         "24 Dec 2026",
+        "NEW METHOD OF PAYMENT OF EARLY SETTLEMENT FEES THROUGH VIRTUAL ACCOUNT (VA) NUMBER",
+        "CYBERJAYA, 24 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) memaklumkan bahawa mulai 24 Disember 2026, pembayaran fi bagi permohonan Ketetapan Awal akan dilaksanakan melalui nombor Virtual Account (VA), menggantikan kaedah manual menggunakan draf bank dan cek. Langkah ini selaras dengan agenda pendigitalan perkhidmatan HASiL melalui portal MyTax bagi memastikan pembayaran lebih mudah, cepat…",
+        "Announcement",
         "PUBLIC RULING NO. 7/2026",
         "Please be informed that Public Ruling No. 7/2026: Appeal Against an Assessment and Application for Relief can now be downloaded from HASiL Official Portal. Click here to download",
         "PUBLIC CONSULTATION ON THE PURCHASE ORDER AND QUOTATION DOCUMENT STAMPING FAQ",
@@ -476,7 +483,6 @@
         "21 Dec 2026",
         "GUIDELINES ON ADVANCE RULING",
         "Please be informed that Guidelines on Advance Ruling can now be downloaded from HASiL Official Portal. Click here to download",
-        "Media Release",
         "15 Dec 2026",
         "ONLINE TAX AGENT APPOINTMENT VIA MYTAX PORTAL IS AVAILABLE",
         "CYBERJAYA, 15 DISEMBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) ingin memaklumkan bahawa kemudahan pelantikan ejen cukai secara dalam talian melalui portal MyTax telah tersedia. Click here to download",
@@ -535,10 +541,7 @@
         "PUBLIC RULING NO. 4/2026",
         "Please be informed that Public Ruling No. 4/2026: Special Allowances For Small Value Assets can now be downloaded from HASiL Official Portal. Click here to download",
         "PRACTICE NOTE NO. 3/2026",
-        "Please be informed that Practice Note No. 3/2026: Comparison Of Allowances Claimed Under Schedules 7A And 7B Of The Income Tax Act 1967 (ITA) can now be downloaded from HASiL Official Portal. Click here to download",
-        "01 Oct 2026",
-        "BULAN HASIL 2026 : LAPOR SUKARELA, TANGGUNGJAWAB BERSAMA",
-        "PUTRAJAYA, 1 OKTOBER 2026 – Lembaga Hasil Dalam Negeri Malaysia (HASiL) hari ini melancarkan Bulan HASiL 2026, satu inisiatif yang membawa pendekatan lebih menyeluruh dalam mendekati masyarakat, memperkukuh literasi cukai serta memudahkan masyarakat mendapatkan maklumat, bimbingan dan perkhidmatan berkaitan percukaian. Click here to download"
+        "Please be informed that Practice Note No. 3/2026: Comparison Of Allowances Claimed Under Schedules 7A And 7B Of The Income Tax Act 1967 (ITA) can now be downloaded from HASiL Official Portal. Click here to download"
       ]
     }
   ]

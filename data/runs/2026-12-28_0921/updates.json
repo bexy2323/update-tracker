@@ -1,0 +1,26 @@
+[
+  {
+    "source": "HASiL (Inland Revenue Board)",
+    "section": "Home > Kenyataan Media & Pengumuman (Media Statements & Announcements)",
+    "title": "Media Release: New Method of Payment of Advance Ruling Fees through Virtual Account (VA) Number",
+    "publication_date": "24/12/2026",
+    "change_type": "new",
+    "summary": "From 24 December 2026, fees for Advance Ruling applications are paid using a Virtual Account (VA) number, replacing bank drafts and cheques. To get a VA number, the taxpayer gives HASiL its TIN, name, payment amount and date, the purpose of the payment and contact details. Payment is then made by internet banking, at a bank counter or by ATM (TT, IBG, EFT or RENTAS). The applicant submits Form KA (Pin. 1/2026) with the electronic proof of payment.",
+    "replaces": "",
+    "replaces_link": "",
+    "link": "https://www.hasil.gov.my/wp-content/uploads/20261224-Kenyataan-Media-HASiL-KAEDAH-BAHARU-PEMBAYARAN-FI-KETETAPAN-AWAL-MELALUI-VIRTUAL-ACCOUNT.pdf",
+    "tax_a_minute": false
+  },
+  {
+    "source": "MyTax portal (HASiL)",
+    "section": "Announcement (bottom left of the site)",
+    "title": "MyTax announcement: temporary block on access from outside Malaysia, 24 December 2026 to 28 December 2026 8.30 a.m.",
+    "publication_date": "25/12/2026",
+    "change_type": "new",
+    "summary": "LHDNM temporarily limited the MyTax portal and MyTax app to users in Malaysia from 24 December 2026 until 8.30 a.m. on 28 December 2026. During that period, HASiL e-services, the MyInvois Portal, TAeF and e-Duti Setem could not be reached from outside Malaysia. The banner is in Malay only.",
+    "replaces": "",
+    "replaces_link": "",
+    "link": "https://mytax.hasil.gov.my/Api2/api/File/GetFile?bannerId=99",
+    "tax_a_minute": false
+  }
+]
