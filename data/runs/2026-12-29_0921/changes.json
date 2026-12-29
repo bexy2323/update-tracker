@@ -1,0 +1,719 @@
+{
+  "run_id": "2026-12-29_0921",
+  "started_at": "2026-12-29T01:21:49.348Z",
+  "timezone": "Asia/Kuala_Lumpur",
+  "changed": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-e-invoice",
+      "section": "Pautan Popular > E-Invois",
+      "url": "https://www.hasil.gov.my/en/e-invois/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "MyInvois – ‘I BELIEVE’",
+          "href": "https://www.youtube.com/watch?v=JM-3XXWGcN8"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "MyInvois From Manual To Digital",
+          "href": "https://www.youtube.com/watch?v=Ol3gGv9MA1w"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice Ease SME Business",
+          "href": "https://www.youtube.com/watch?v=Hbt944SLQEg"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "What Users Say About MyInvois e-POS – NoorFash Enterprise in Hulu Terengganu, Terengganu",
+          "href": "https://www.youtube.com/watch?v=fAfzF8mw664"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "What Users Say About MyInvois e-POS – The Glorious House Kunafa By Anje, Johor Bahru, Johor",
+          "href": "https://www.youtube.com/watch?v=hU3rQ6ArzgE"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice Chat is now on track — first ever recorded in LRT!",
+          "href": "https://www.youtube.com/watch?v=ZvGeA_3CPR4"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Wow, e-Invoice is so convenient!",
+          "href": "https://www.youtube.com/watch?v=IRdNyRO1LmY"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "SME e-Invoice – 30 seconds",
+          "href": "https://www.youtube.com/watch?v=IXUlozwlDn8"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice SME – Full Video",
+          "href": "https://www.youtube.com/watch?v=biFYQA6AZZg"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice (Large Business) Full Video",
+          "href": "https://www.youtube.com/watch?v=PMvf0CI2Nu4"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice (Large Business) 30 seconds",
+          "href": "https://www.youtube.com/watch?v=MKjmNU77sFI"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice (Large Business) 15 seconds",
+          "href": "https://www.youtube.com/watch?v=yck2xKyg_Kg"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Animation Video 5 – Refund Note withdrawal transaction",
+          "href": "https://www.youtube.com/watch?v=H3JBzxSZh7k"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Animated Video 4 – Consolidated e-Invoice outgoing transaction",
+          "href": "https://www.youtube.com/watch?v=WbHdO-p00CQ"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Animated Video 3 – The e-Invoice issuance transaction after the purchase takes place.",
+          "href": "https://www.youtube.com/watch?v=UutUmhG-xT0"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice Capsule 23-27 September 2024 with Puan Rabi’atul Adawiyah Mustapha – e-Invoice Process",
+          "href": "https://www.youtube.com/watch?v=HNxns7TYuGQ"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice Capsule 23-27 September 2024 with Puan Rabi’atul Adawiyah Mustapha – Benefits of e-Invoice",
+          "href": "https://www.youtube.com/watch?v=w4Ov8R04Tho"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoicing Capsule 23-27 September 2024 with Puan Rabi’atul Adawiyah Mustapha – e-Invoicing Implementation Mechanism",
+          "href": "https://www.youtube.com/watch?v=1OTK6n6hEw4"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice Capsule 23-27 September 2024 with Puan Rabi’atul Adawiyah Mustapha – What is e-Invoice?",
+          "href": "https://www.youtube.com/watch?v=TzovbXQ2AkM"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice Reels Video by Financial Faiz",
+          "href": "https://www.youtube.com/watch?v=jUX1j9fK_Qo"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Animation Video 2 – e Invoice Self-Bill Issue Transaction",
+          "href": "https://www.youtube.com/watch?v=bO8kZcDhUMY"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Malaysia Kini 5 August 2024 LHDNM Launched MyInvois to strengthen the National Taxation System",
+          "href": "https://www.youtube.com/watch?v=3eMox2l-YjQ"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice Delivery Mechanism",
+          "href": "https://www.youtube.com/watch?v=QQrDlQGBTw4"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice Implementation Workflow",
+          "href": "https://www.youtube.com/watch?v=1ENR15P4Qa8"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice helps SME business",
+          "href": "https://www.youtube.com/watch?v=BznW0FNZqv8"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice – Receipt Destroyed",
+          "href": "https://www.youtube.com/watch?v=l9fx2-tMEI4"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice – Lots of Work",
+          "href": "https://www.youtube.com/watch?v=w0WTHgjzqzQ"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invoice – Bookshop",
+          "href": "https://www.youtube.com/watch?v=3GE_Knrmmkk"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 4/2027 Webinar e-Invois Anjuran HASiL Johor Bil. 4/2027 26 Januari 2027 (Selasa) 10:00 am – 12:00 pm Webinar melalui Ms.Teams Tarikh tutup: 25 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-johor-bil-4-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 8/2027 Taklimat e-Invois @ Johor (Kluang) Bil. 8/2027 26 Januari 2027 (Selasa) 10:00 am – 12:00 pm Bilik Komputer, Menara HASiL Kluang, Johor Tarikh tutup: 25 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-johor-kluang-bil-8-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 7/2027 Taklimat e-Invois @ Johor (Muar) Bil. 7/2027 26 Januari 2027 (Selasa) 10:00 am – 12:00 pm Dewan HASiL, Pejabat HASiL Muar, Johor Tarikh tutup: 25 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-johor-muar-bil-7-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 6/2027 Taklimat e-Invois @ Johor (Kluang) Bil. 6/2027 19 Januari 2027 (Selasa) 10:00 am – 12:00 pm Bilik Komputer, Menara HASiL Kluang, Johor Tarikh tutup: 18 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-johor-kluang-bil-6-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 5/2027 Taklimat e-Invois @ Johor (Muar) Bil. 5/2027 19 Januari 2027 (Selasa) 10:00 am – 12:00 pm Dewan HASiL, Pejabat HASiL Muar, Johor Tarikh tutup: 18 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-johor-muar-bil-5-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 3/2027 Webinar e-Invois Anjuran HASiL Johor Bil. 3/2027 19 Januari 2027 (Selasa) 10:00 am – 12:00 pm Webinar melalui Ms. Teams Tarikh tutup: 18 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-johor-bil-3-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 4/2027 Taklimat e-Invois @ Johor (Kluang) Bil. 4/2027 14 Januari 2027 (Khamis) 10:00 am – 12:00 pm Bilik Komputer, Menara HASiL Kluang, Johor Tarikh tutup: 13 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-johor-kluang-bil-4-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 3/2027 Taklimat e-Invois @ Johor (Muar) Bil. 3/2027 14 Januari 2027 (Khamis) 10:00 am – 12:00 pm Dewan HASiL, Pejabat HASiL Muar, Johor Tarikh tutup: 13 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-johor-muar-bil-3-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 2/2027 Webinar e-Invois Anjuran HASiL Johor Bil. 2/2027 14 Januari 2027 (Khamis) 10:00 am – 12:00 pm Webinar melalui Ms. Teams Tarikh tutup: 13 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-johor-bil-22027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 2/2027 Taklimat e-Invois @ Johor (Kluang) Bil. 2/2027 7 Januari 2027 (Khamis) 10:00 am – 12:00 pm Bilik Komputer, Menara HASiL Kluang, Johor Tarikh tutup: 6 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-johor-kluang-bil-2-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 1/2027 Taklimat e-Invois @ Johor (Muar) Bil. 1/2027 7 Januari 2027 (Khamis) 10:00 am – 12:00 pm Dewan HASiL, Pejabat HASiL Muar, Johor Tarikh tutup: 6 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/taklimat-e-invois-johor-muar-bil-1-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 1/2027 Webinar e-Invois Anjuran HASiL Johor Bil. 1/2027 7 Januari 2027 (Khamis) 10:00 am – 12:00 pm Webinar melalui Ms. Teams Tarikh tutup: 6 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-johor-bil-1-2027/"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "MyInvois – ‘AKU PERCAYA’",
+          "href": "https://www.youtube.com/watch?v=JM-3XXWGcN8"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "MyInvois Dari Manual Ke Digital",
+          "href": "https://www.youtube.com/watch?v=Ol3gGv9MA1w"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invois Mudahkan Bisnes PMKS",
+          "href": "https://www.youtube.com/watch?v=Hbt944SLQEg"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Apa Kata Pengguna Tentang MyInvois e-POS – NoorFash Enterprise di Hulu Terengganu, Terengganu",
+          "href": "https://www.youtube.com/watch?v=fAfzF8mw664"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Apa Kata Pengguna Tentang MyInvois e-POS – The Glorious House Kunafa By Anje, Johor Bahru, Johor",
+          "href": "https://www.youtube.com/watch?v=hU3rQ6ArzgE"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Borak Santai e-Invois kini on track — julung kali dirakam dalam LRT!",
+          "href": "https://www.youtube.com/watch?v=ZvGeA_3CPR4"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Wah, senangnya e-Invois!",
+          "href": "https://www.youtube.com/watch?v=IRdNyRO1LmY"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invois PMKS – 30 saat",
+          "href": "https://www.youtube.com/watch?v=IXUlozwlDn8"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invois PMKS – Full Video",
+          "href": "https://www.youtube.com/watch?v=biFYQA6AZZg"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invois (Perniagaan Besar) Full Video",
+          "href": "https://www.youtube.com/watch?v=PMvf0CI2Nu4"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invois (Perniagaan Besar) 30 saat",
+          "href": "https://www.youtube.com/watch?v=MKjmNU77sFI"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invois (Perniagaan Besar) 15 saat",
+          "href": "https://www.youtube.com/watch?v=yck2xKyg_Kg"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Video Animasi 5 – Transaksi pengeluaran Nota Bayaran Balik",
+          "href": "https://www.youtube.com/watch?v=H3JBzxSZh7k"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Video Animasi 4 – Transaksi pengeluaran e-Invois yang disatukan",
+          "href": "https://www.youtube.com/watch?v=WbHdO-p00CQ"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Video Animasi 3 – Transaksi pengeluaran e-Invois selepas pembelian berlaku.",
+          "href": "https://www.youtube.com/watch?v=UutUmhG-xT0"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Kapsul e-Invois 23-27 September 2024 Bersama Puan Rabi’atul Adawiyah Mustapha – Proses e-Invois",
+          "href": "https://www.youtube.com/watch?v=HNxns7TYuGQ"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Kapsul e-Invois 23-27 September 2024 Bersama Puan Rabi’atul Adawiyah Mustapha – Kebaikan e-Invois",
+          "href": "https://www.youtube.com/watch?v=w4Ov8R04Tho"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Kapsul e-Invois 23-27 September 2024 Bersama Puan Rabi’atul Adawiyah Mustapha – Mekanisme Pelaksanaan e-Invois",
+          "href": "https://www.youtube.com/watch?v=1OTK6n6hEw4"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Kapsul e-Invois 23-27 September 2024 Bersama Puan Rabi’atul Adawiyah Mustapha – Apakah itu e-Invois?",
+          "href": "https://www.youtube.com/watch?v=TzovbXQ2AkM"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Video Reels e-Invois oleh Financial Faiz",
+          "href": "https://www.youtube.com/watch?v=jUX1j9fK_Qo"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Video Animasi 2 – Transaksi pengeluaran e Invois Bil Kendiri",
+          "href": "https://www.youtube.com/watch?v=bO8kZcDhUMY"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Malaysia Kini 5 Ogos 2024 LHDNM Launched MyInvois to strengthen the National Taxation System",
+          "href": "https://www.youtube.com/watch?v=3eMox2l-YjQ"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Mekanisme Penghantaran e-Invois",
+          "href": "https://www.youtube.com/watch?v=QQrDlQGBTw4"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "Aliran Kerja Pelaksanaan e-Invois",
+          "href": "https://www.youtube.com/watch?v=1ENR15P4Qa8"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invois membantu urusan perniagaan PMKS",
+          "href": "https://www.youtube.com/watch?v=BznW0FNZqv8"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invois – Resit Hancur",
+          "href": "https://www.youtube.com/watch?v=l9fx2-tMEI4"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invois – Banyak Kerja",
+          "href": "https://www.youtube.com/watch?v=w0WTHgjzqzQ"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/video-kesedaran-pendidikan-e-invois/",
+          "label": "e-Invois – Kedai Buku",
+          "href": "https://www.youtube.com/watch?v=3GE_Knrmmkk"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-return-form-filing-programme",
+      "section": "Forms > Return Form Filing Programme",
+      "url": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata-ckm/",
+          "label": "e-Register",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata-ckm/",
+          "label": "e-Daftar",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-download-forms",
+      "section": "Forms > Download Forms (years listed per form category)",
+      "url": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-individu/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Association e-Register From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Association must be made online through the e-Daftar application at MyTax. Registration Form for Association (Restricted Use Only): Form CP600F [Pin.1/2020] (219.84 KB) Business Codes (448.34 KB)",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Business Trust e-Register From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Business Trust must be made online through the e-Daftar application at MyTax. Sample of Registration Form for Business Trust: Form CP600TN [Pin.1/2020] (178.14 KB) Business Codes (448.34 KB)",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Co-Operative Society e-Register From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Co-operative Society must be made online through the e-Daftar application at MyTax. Sample of Registration Form for Co-operative Society: Form CP600CS [Pin.1/2020] (201.63 KB) Business Codes (448.34 KB)",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Company e-Register From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Company must be made online through the e-Daftar application at MyTax. Sample of Registration Form for Company: Form CP600C [Pin.1/2020] (181.98 KB) Business Codes (448.34 KB)",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Employer e-Register From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Employer must be made online through the e-Daftar application at MyTax. Sample of Registration Form for Employer: Form CP600E [Pin.1/2020] (210.01 KB)",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Individual e-Register From 1 January 2023, the Tax Identification Number (TIN) for individual citizens and permanent residents aged 18 and above will be automatically registered. How to check the registered TIN (375.97 KB) From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Individual must be made online through the e-Daftar application at MyTax. Sample",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Limited Liability Partnership e-Register TFrom 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Limited Liability Partnership must be made online through the e-Daftar application at MyTax. Sample of Registration Form for Limited Liability Partnership: Form CP600PT [Pin.1/2020] (185.39 KB) Business Codes (448.34 KB)",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Partnership e-Register From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Partnership must be made online through the e-Daftar application at MyTax. Sample of Registration Form for Partnership: Form CP600D [Pin.1/2020] (204.02 KB) Business Codes (448.34 KB)",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Trust Body / Unit Trust / Property Trust / Real Estate Investment Trust / Property Trust Fund e-Register From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Trust Body / Unit Trust / Property Trust / Real Estate Investment Trust / Property Trust Fund must be made online through the e-Daftar application at MyTax. Sample of Registration Form for Trust Bod",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Association e-Daftar From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Association must be made online through the e-Daftar application at MyTax. Registration Form for Association (Restricted Use Only): Form CP600F [Pin.1/2020] (219.84 KB) Business Codes (448.34 KB)",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Business Trust e-Daftar From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Business Trust must be made online through the e-Daftar application at MyTax. Sample of Registration Form for Business Trust: Form CP600TN [Pin.1/2020] (178.14 KB) Business Codes (448.34 KB)",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Co-Operative Society e-Daftar From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Co-operative Society must be made online through the e-Daftar application at MyTax. Sample of Registration Form for Co-operative Society: Form CP600CS [Pin.1/2020] (201.63 KB) Business Codes (448.34 KB)",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Company e-Daftar From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Company must be made online through the e-Daftar application at MyTax. Sample of Registration Form for Company: Form CP600C [Pin.1/2020] (181.98 KB) Business Codes (448.34 KB)",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Employer e-Daftar From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Employer must be made online through the e-Daftar application at MyTax. Sample of Registration Form for Employer: Form CP600E [Pin.1/2020] (210.01 KB)",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Individual e-Daftar From 1 January 2023, the Tax Identification Number (TIN) for individual citizens and permanent residents aged 18 and above will be automatically registered. How to check the registered TIN (375.97 KB) From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Individual must be made online through the e-Daftar application at MyTax. Sample o",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Limited Liability Partnership e-Daftar TFrom 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Limited Liability Partnership must be made online through the e-Daftar application at MyTax. Sample of Registration Form for Limited Liability Partnership: Form CP600PT [Pin.1/2020] (185.39 KB) Business Codes (448.34 KB)",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Partnership e-Daftar From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Partnership must be made online through the e-Daftar application at MyTax. Sample of Registration Form for Partnership: Form CP600D [Pin.1/2020] (204.02 KB) Business Codes (448.34 KB)",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-pendaftaran/",
+          "label": "| Trust Body / Unit Trust / Property Trust / Real Estate Investment Trust / Property Trust Fund e-Daftar From 1 January 2024, a new application for registration of Tax Identification Number (TIN) for Trust Body / Unit Trust / Property Trust / Real Estate Investment Trust / Property Trust Fund must be made online through the e-Daftar application at MyTax. Sample of Registration Form for Trust Body ",
+          "href": "https://mytax.hasil.gov.my/ezHasil?data=e-Daftar&id=ezHasil+sebelum"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "Laws of Malaysia (AGC)",
+      "check_id": "lom-latest",
+      "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+      "url": "https://lom.agc.gov.my/index.php",
+      "new_items": [
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 442/2026 - EXCISE DUTIES (EXEMPTION) (AMENDMENT) (NO. 3) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDQyLzIwMjZ8ZWIxNmNmNDZlMTg5MDkzM2VlZmU1MWM5ODE2ZDVlMzZiMWNmYjNjZjg0YTA2MWUwMTNkNGI0ZGRmODZiZGQzNA%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 443/2026 - CUSTOMS DUTIES (EXEMPTION) (AMENDMENT) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDQzLzIwMjZ8YWY0YmViZGU3YWZlZTI4YjU3ZDBmYjk2ZWM5MWY5YjA5NWU2ZTk0NzYyZmJlNjczMmNlYzFiNGQ2NzBhMTE4Yg%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 444/2026 - SALES TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) (NO. 3) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDQ0LzIwMjZ8MDA4YzUzYmQ4ZjBkMGQ3MjkxMTA1ZDEzMTdiMjM4MmVhYmM0YTlkZTExMWI4M2IxNzM5Mzc0NTUwZGU5ZmM0Yw%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 445/2026 - CUSTOMS (PROVISIONAL ANTI-DUMPING DUTIES) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDQ1LzIwMjZ8NmY5NzhhYWNkNWEzYjdiNDg3MTZiYzg3OWI4ZTlhNmNhZDQyNmMzYzg4MGUxNjEyMDZhMmNmZmI4ZTM0MTE3NA%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "CUSTOMS (PROVISIONAL ANTI-DUMPING DUTIES) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQ1LzIwMjZ8NDE2ZjVlY2RiN2ExYjQxMThjNzUyMDM4OTI2YjA5YzA4MTJlN2FkMWM1NDU5MmY1MDQ0YTFjMDAyNmJjYWU3Mw%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "SALES TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) (NO. 3) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQ0LzIwMjZ8MDJmMmE2ZjE2ZWY3NDNlZGQ2ODcyMjRkNTRhYzllYmQ4MjIyOWY5M2VhNGQ1ZWRmNWFjOWY0ZGY5MzZlNTI4Nw%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "CUSTOMS DUTIES (EXEMPTION) (AMENDMENT) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQzLzIwMjZ8ZWU4MmNlMDYzMzYxNzQ1ZDU2ZGE5ZTlmYzI3MzIwMDFmYzcxNDIyYjgxZTQyZmU3ODRkNjNjM2FmYzBmODQwMQ%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 445/2026 - CUSTOMS (PROVISIONAL ANTI-DUMPING DUTIES) (NO. 2) ORDER 2026 P.U. (A) 444/2026 - SALES TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) (NO. 3) ORDER 2026 P.U. (A) 443/2026 - CUSTOMS DUTIES (EXEMPTION) (AMENDMENT) (NO. 2) ORDER 2026 See All...",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 428/2026 - SERVICE TAX (AMENDMENT) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDI4LzIwMjZ8MDE4ZWEyNmMyNzI4MmJiNzY5MDJjZTU3ZTgxNzYyZGY4MzM1YjZiZWU0MzEzYzc2MGYyMjIzY2Q5ZmU1OTM0Yw%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 429/2026 - SERVICE TAX (RATE OF TAX) (AMENDMENT) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDI5LzIwMjZ8M2RlNGExY2Q0MzExMzYzMDk5YjMyMTliMzhhMzljM2UzZjA0YzFjMTJkNjJkYzZmNjMwMjRjNjJlMjcxOTkxYg%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 430/2026 - SERVICE TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDMwLzIwMjZ8NjIxMTA3YTk1YTk0Njg4NTJjYWYzNTgwOTQ0MDMzYjVhYmI5ZTAxMmNmZjkxM2FmZmU4NWQ2M2ZiNjk5OGVmMg%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "STAMP DUTY (INSTRUMENT OF OPENING OF SAVINGS ACCOUNT OR CURRENT ACCOUNT) (EXEMPTION) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQxLzIwMjZ8MWViNmEwZmFlNWVhZTYyNzc3ZjA1NWNmNGVkMmYzM2RkMjZiMWQyMGYzMGY0ZDUzMWYxZmRmZTBiYzhhNGZmNQ%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "INCOME TAX (DEDUCTION FOR EMPLOYMENT OF SENIOR CITIZEN) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQwLzIwMjZ8NmIzMTZjNTNmNWM3M2Y3NGVlZDZlMzQ5MzhhZjRlMGNjODZiN2IzZDdjNDJhMjUwZjYxNzIwNjQ5MjVjMGZmZA%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 441/2026 - STAMP DUTY (INSTRUMENT OF OPENING OF SAVINGS ACCOUNT OR CURRENT ACCOUNT) (EXEMPTION) ORDER 2026 P.U. (A) 440/2026 - INCOME TAX (DEDUCTION FOR EMPLOYMENT OF SENIOR CITIZEN) RULES 2026 P.U. (A) 439/2026 - EMPLOYMENT INSURANCE SYSTEM (COMPAUNDING OF OFFENCES) (AMENDMENT) REGULATIONS 2026 See All...",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": [],
+      "not_relevant_count": 7
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-ectim",
+      "section": "eCTIM (titles listed on the public home page; full text needs member sign-in)",
+      "url": "https://www.ctim.org.my/",
+      "new_items": [
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "RMCD - Guide on Sales Tax Exemption under Schedule C of the Sales Tax (Persons Exempted from Payment of Tax) Order 2018 (18122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F519%2Fdc0993728a988b399d97b3933def4c82.pdf"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "RMCD - Service Tax Policy No. 9/2026 (Amendment No. 1) - Accommodation, Food and Beverage, or Rental or Leasing Services Provided Together with Amusement Park or Theme Park Services (17122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F2123%2F9560f78c1fec45faa0122fd1a2a53cb5.pdf"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    }
+  ],
+  "unchanged": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-announcements-media",
+      "section": "Home > Kenyataan Media & Pengumuman (Media Statements & Announcements)",
+      "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-myinvois-epos",
+      "section": "Pautan Popular > MyInvois e-POS",
+      "url": "https://www.hasil.gov.my/en/myinvoisepos/mengenai-myinvois-e-pos/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-legislation",
+      "section": "Legislation (everything)",
+      "url": "https://www.hasil.gov.my/en/perundangan/akta/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-transfer-pricing",
+      "section": "Transfer Pricing",
+      "url": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-latest-announcements",
+      "section": "Pengumuman Terkini (Latest Announcements)",
+      "url": "https://mysst.customs.gov.my/"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-announcements",
+      "section": "All announcements",
+      "url": "https://mysst.customs.gov.my/announcements/"
+    },
+    {
+      "source": "Ministry of Finance",
+      "check_id": "mof-news",
+      "section": "News (tax-relevant only)",
+      "url": "https://www.mof.gov.my/portal/en/news"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-pengumuman",
+      "section": "Pengumuman (Announcements)",
+      "url": "https://customs.gov.my/ms/arkib/pengumuman"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-berita-media",
+      "section": "Berita dan Media (News and Media)",
+      "url": "https://customs.gov.my/ms/arkib/liputan-media"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-prosedur",
+      "section": "Prosedur (left bar, Ketetapan Umum to Pekeliling Kewangan)",
+      "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-dt",
+      "section": "Technical News > Direct Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-it",
+      "section": "Technical News > Indirect Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-indirect-taxation-tc-it/"
+    },
+    {
+      "source": "MySToDS (Service Tax on Digital Services)",
+      "check_id": "mystods-bulletin",
+      "section": "Bulletin Board",
+      "url": "https://mystods.customs.gov.my/"
+    },
+    {
+      "source": "Rosli Dahlan Saravana Partnership (RDS) - Tax Focus",
+      "check_id": "rds-tax-focus",
+      "section": "Tax Focus publications (for the monthly update class)",
+      "url": "https://www.rdslawpartners.com/publications/categories/tax-focus"
+    },
+    {
+      "source": "MDEC - National e-Invoicing",
+      "check_id": "mdec-einvoicing",
+      "section": "New Updates (Peppol-Ready Solution)",
+      "url": "https://mdec.my/national-einvoicing"
+    },
+    {
+      "source": "MyTax portal (HASiL)",
+      "check_id": "mytax-announcements",
+      "section": "Announcement (bottom left of the site)",
+      "url": "https://mytax.hasil.gov.my/"
+    },
+    {
+      "source": "MIDA - Announcements & Media Releases",
+      "check_id": "mida-announcements",
+      "section": "Announcements & media releases (tax-relevant only)",
+      "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/"
+    }
+  ],
+  "baselined": [],
+  "needs_login": [],
+  "manual_check": [
+    {
+      "source": "HRD Corp - Circulars",
+      "check_id": "hrdcorp-circulars",
+      "section": "Circulars",
+      "url": "https://hrdcorp.gov.my/circulars",
+      "reason": ""
+    }
+  ],
+  "errors": [
+    {
+      "source": "Parliament of Malaysia - Dewan Rakyat bills",
+      "check_id": "parlimen-bills",
+      "section": "Bills (Income Tax Act and Finance Bills only)",
+      "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+      "error": "HTTP 502"
+    }
+  ],
+  "partial": [],
+  "finished_at": "2026-12-29T01:30:20.741Z"
+}

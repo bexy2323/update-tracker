@@ -1,43 +1,59 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-28T08:44:00.115Z",
+  "fetched_at": "2026-12-29T01:27:10.779Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
       "title": "Malaysia Federal Legislation",
       "items": [
         {
-          "label": "Today 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec 22 Dec",
+          "label": "Today 28 Dec 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-1"
         },
         {
-          "label": "Today 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec 22 Dec",
+          "label": "Today 28 Dec 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-2"
         },
         {
-          "label": "Today 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec 22 Dec",
+          "label": "Today 28 Dec 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-3"
         },
         {
-          "label": "Today 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec 22 Dec",
+          "label": "Today 28 Dec 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-4"
         },
         {
-          "label": "Today 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec 22 Dec",
+          "label": "Today 28 Dec 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-5"
         },
         {
-          "label": "Today 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec 22 Dec",
+          "label": "Today 28 Dec 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-6"
         },
         {
-          "label": "Today 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec 22 Dec",
+          "label": "Today 28 Dec 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
         },
         {
           "label": "P.U. (A) 441/2026 - STAMP DUTY (INSTRUMENT OF OPENING OF SAVINGS ACCOUNT OR CURRENT ACCOUNT) (EXEMPTION) ORDER 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDQxLzIwMjZ8OTUwNjFlN2I3YTU4MzIwZmJiNzkxNzRkZjI4Y2M3OWQ4OGVkOWFjZmVjN2Y3YzlkNjc2ZWVhMmRlYThkNjVjOQ%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 442/2026 - EXCISE DUTIES (EXEMPTION) (AMENDMENT) (NO. 3) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDQyLzIwMjZ8ZWIxNmNmNDZlMTg5MDkzM2VlZmU1MWM5ODE2ZDVlMzZiMWNmYjNjZjg0YTA2MWUwMTNkNGI0ZGRmODZiZGQzNA%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 443/2026 - CUSTOMS DUTIES (EXEMPTION) (AMENDMENT) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDQzLzIwMjZ8YWY0YmViZGU3YWZlZTI4YjU3ZDBmYjk2ZWM5MWY5YjA5NWU2ZTk0NzYyZmJlNjczMmNlYzFiNGQ2NzBhMTE4Yg%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 444/2026 - SALES TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) (NO. 3) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDQ0LzIwMjZ8MDA4YzUzYmQ4ZjBkMGQ3MjkxMTA1ZDEzMTdiMjM4MmVhYmM0YTlkZTExMWI4M2IxNzM5Mzc0NTUwZGU5ZmM0Yw%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 445/2026 - CUSTOMS (PROVISIONAL ANTI-DUMPING DUTIES) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDQ1LzIwMjZ8NmY5NzhhYWNkNWEzYjdiNDg3MTZiYzg3OWI4ZTlhNmNhZDQyNmMzYzg4MGUxNjEyMDZhMmNmZmI4ZTM0MTE3NA%3D%3D"
         },
         {
           "label": "P.U. (B) 584/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
@@ -156,66 +172,6 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTc5LzIwMjZ8Mzg5OGQ0ODFjZDExMGFkNTkzNTI2NjMxODgxNjk1ZDU2ZWZlZmEzZjBmNDVjNGMzYzM1MzEyMDc2ZmZlMjRhZA%3D%3D"
         },
         {
-          "label": "P.U. (A) 425/2026 - EDUCATION (COMPULSORY EDUCATION) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDI1LzIwMjZ8NmE3YTRiZTQ0YzA2MDY3YmQ3ZjZlM2Y5YWI0MjNlNTk5NGUwZGZlMGZmYzljNDBkYTA4ZTI0ZmNiNTNhM2JkZQ%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 426/2026 - FEDERAL ROADS (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDI2LzIwMjZ8OGZhOWM5ZWRjZGUwNmE4ZGFjZTM5MGM4N2NjMDMyNGUwZTQ3ZTY5ZDMxMTgxNTMyNWYyNTRkY2QxMTViNTlmMQ%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 427/2026 - SPEED LIMIT (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) (NO. 2) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDI3LzIwMjZ8YzI3OGFiZjNhNzljMzg5ZmJlNWU0OGVjYTQ1YzQ0ZjRiYmJjMjEwMjdiYTY2ZDY2ODBjM2ZjNmM1Yjg5NWIxNQ%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 428/2026 - SERVICE TAX (AMENDMENT) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDI4LzIwMjZ8MDE4ZWEyNmMyNzI4MmJiNzY5MDJjZTU3ZTgxNzYyZGY4MzM1YjZiZWU0MzEzYzc2MGYyMjIzY2Q5ZmU1OTM0Yw%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 429/2026 - SERVICE TAX (RATE OF TAX) (AMENDMENT) (NO. 2) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDI5LzIwMjZ8M2RlNGExY2Q0MzExMzYzMDk5YjMyMTliMzhhMzljM2UzZjA0YzFjMTJkNjJkYzZmNjMwMjRjNjJlMjcxOTkxYg%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 430/2026 - SERVICE TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDMwLzIwMjZ8NjIxMTA3YTk1YTk0Njg4NTJjYWYzNTgwOTQ0MDMzYjVhYmI5ZTAxMmNmZjkxM2FmZmU4NWQ2M2ZiNjk5OGVmMg%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 431/2026 - CONTROL OF SUPPLIES (CONTROLLED ARTICLES) (NO. 5) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDMxLzIwMjZ8NjllYTk2ZmRjN2QzYzc1NjRmZDU4MTFmOTc2NTRmMzgxN2VkZDM3NTk3MjU3Zjk0NmJmODUzOTI4MTI3NmExYQ%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 432/2026 - PRICE CONTROL AND ANTI-PROFITEERING (DETERMINATION OF MAXIMUM PRICE) (NO. 5) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDMyLzIwMjZ8MTQ3MzVjYjM3OTk2M2I1NGM3MGUyOWU3OGZkMjU3Y2FiYTgwZjgyNGI3OTM0Yjg1OTc1YWExZDgyYjEyZDA4Zg%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 433/2026 - PRICE CONTROL AND ANTI-PROFITEERING (PRICE MARKING OF PRICE-CONTROLLED GOODS) (NO. 5) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDMzLzIwMjZ8ZTZhNjNkMWY2YWQ1NTE4YmY3YTJmNDk3MzUzNzhhNmI1NDQ5ODY0ODFmOWRmMDllZmVhYWMxYmY3NmJmODdmZQ%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 434/2026 - FEDERAL ROADS (PRIVATE MANAGEMENT) (COLLECTION OF TOLLS) (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDM0LzIwMjZ8ODQ3MDZmNDA4OGRhNDk5ZjhmYWEzMWZjODA1NmQyYmMxY2RiMDUwNjgzYTVlYTg4ZjhhOThhYzA5MTk5Zjk1NA%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 435/2026 - FREE ZONES (AMENDMENT) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDM1LzIwMjZ8ZWEzY2JlNGJhMjczNjg1ODMxOTYzN2RhZjYwYTQ5YmMxZWQ4Y2FkODRkYjNiMDIyMmU5Yjg2YmIyY2MwNGQ3ZA%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 557/2026 - DECLARATION AND REVOCATION OF DECLARATION UNDER SECTION 67",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTU3LzIwMjZ8YjNiYzZhNDljNDcxZTYyYWEzYjY5OWE3OTEyM2FmOTE0NWU1ODkwN2VkYjJiOTQwN2Y1ZDBhYTFmZDIyZjlkYQ%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 558/2026 - NOTICE TO THIRD PARTIES",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTU4LzIwMjZ8YmI0MTVhNWNmNzM1NjBmN2NlMDI0ZGE0ZWUwMmQwYjEwZjRkY2U1MDQ2OTNlNGVhNTgxN2ZiY2ExOTEwZDMzYQ%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 559/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTU5LzIwMjZ8YmNiNmU0ZGMzYTAwY2ZhZjI0ZGYyYWNiMDk4Y2QwYmExY2I4Zjk4MWE2NjcxOTJhYzVhY2Y0NDdlNjVkNTg4NQ%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 560/2026 - NOTIFICATION OF VALUE OF CRUDE PETROLEUM OIL UNDER SECTION 12",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTYwLzIwMjZ8MGE0MWJiYjg0YzEzYWRmMTk1OWIyZDBlZjExZTVlYWNjZjNhZTIxYmQ3ZmRhYzYyZGNhYTc1YzQ5MGFiOTYwZg%3D%3D"
-        },
-        {
           "label": "CYBERCRIMES ACT 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg5fGM5MjY2YmFkZDlhN2MwZDdjNTZlYTJhMTIzZGI5MmUxODBlNWFhNmZiNWI1NjllZDU4MDBmYWFkOTJiMWJlNTY%3D"
         },
@@ -248,19 +204,19 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
-          "label": "STAMP DUTY (INSTRUMENT OF OPENING OF SAVINGS ACCOUNT OR CURRENT ACCOUNT) (EXEMPTION) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQxLzIwMjZ8MWViNmEwZmFlNWVhZTYyNzc3ZjA1NWNmNGVkMmYzM2RkMjZiMWQyMGYzMGY0ZDUzMWYxZmRmZTBiYzhhNGZmNQ%3D%3D"
+          "label": "CUSTOMS (PROVISIONAL ANTI-DUMPING DUTIES) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQ1LzIwMjZ8NDE2ZjVlY2RiN2ExYjQxMThjNzUyMDM4OTI2YjA5YzA4MTJlN2FkMWM1NDU5MmY1MDQ0YTFjMDAyNmJjYWU3Mw%3D%3D"
         },
         {
-          "label": "INCOME TAX (DEDUCTION FOR EMPLOYMENT OF SENIOR CITIZEN) RULES 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQwLzIwMjZ8NmIzMTZjNTNmNWM3M2Y3NGVlZDZlMzQ5MzhhZjRlMGNjODZiN2IzZDdjNDJhMjUwZjYxNzIwNjQ5MjVjMGZmZA%3D%3D"
+          "label": "SALES TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) (NO. 3) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQ0LzIwMjZ8MDJmMmE2ZjE2ZWY3NDNlZGQ2ODcyMjRkNTRhYzllYmQ4MjIyOWY5M2VhNGQ1ZWRmNWFjOWY0ZGY5MzZlNTI4Nw%3D%3D"
         },
         {
-          "label": "EMPLOYMENT INSURANCE SYSTEM (COMPAUNDING OF OFFENCES) (AMENDMENT) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDM5LzIwMjZ8MzAxZmU4NWNkMDMyM2ZlN2NiMDRmN2NlNjQzZGZkMTI3YjFiYWYzY2E3NDI4MDdjZTcxN2YzMzZmNmJhMGU3Mg%3D%3D"
+          "label": "CUSTOMS DUTIES (EXEMPTION) (AMENDMENT) (NO. 2) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQzLzIwMjZ8ZWU4MmNlMDYzMzYxNzQ1ZDU2ZGE5ZTlmYzI3MzIwMDFmYzcxNDIyYjgxZTQyZmU3ODRkNjNjM2FmYzBmODQwMQ%3D%3D"
         },
         {
-          "label": "P.U. (A) 441/2026 - STAMP DUTY (INSTRUMENT OF OPENING OF SAVINGS ACCOUNT OR CURRENT ACCOUNT) (EXEMPTION) ORDER 2026 P.U. (A) 440/2026 - INCOME TAX (DEDUCTION FOR EMPLOYMENT OF SENIOR CITIZEN) RULES 2026 P.U. (A) 439/2026 - EMPLOYMENT INSURANCE SYSTEM (COMPAUNDING OF OFFENCES) (AMENDMENT) REGULATIONS 2026 See All...",
+          "label": "P.U. (A) 445/2026 - CUSTOMS (PROVISIONAL ANTI-DUMPING DUTIES) (NO. 2) ORDER 2026 P.U. (A) 444/2026 - SALES TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) (NO. 3) ORDER 2026 P.U. (A) 443/2026 - CUSTOMS DUTIES (EXEMPTION) (AMENDMENT) (NO. 2) ORDER 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
@@ -291,17 +247,21 @@
       "lines": [
         "What's New",
         "Today",
+        "28 Dec",
         "27 Dec",
         "26 Dec",
         "25 Dec",
         "24 Dec",
         "23 Dec",
-        "22 Dec",
+        "There is no record to display",
         "P.U. (A)",
         "P.U. (A) 441/2026 - STAMP DUTY (INSTRUMENT OF OPENING OF SAVINGS ACCOUNT OR CURRENT ACCOUNT) (EXEMPTION) ORDER 2026",
+        "P.U. (A) 442/2026 - EXCISE DUTIES (EXEMPTION) (AMENDMENT) (NO. 3) ORDER 2026",
+        "P.U. (A) 443/2026 - CUSTOMS DUTIES (EXEMPTION) (AMENDMENT) (NO. 2) ORDER 2026",
+        "P.U. (A) 444/2026 - SALES TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) (NO. 3) ORDER 2026",
+        "P.U. (A) 445/2026 - CUSTOMS (PROVISIONAL ANTI-DUMPING DUTIES) (NO. 2) ORDER 2026",
         "P.U. (B)",
         "P.U. (B) 584/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
-        "There is no record to display",
         "P.U. (A) 438/2026 - INCOME TAX (DEDUCTION FOR COST OF RENOVATION AND REFURBISHMENT OF BUSINESS PREMISES OF TOURISM PROJECTS) RULES 2026",
         "P.U. (A) 439/2026 - EMPLOYMENT INSURANCE SYSTEM (COMPAUNDING OF OFFENCES) (AMENDMENT) REGULATIONS 2026",
         "P.U. (A) 440/2026 - INCOME TAX (DEDUCTION FOR EMPLOYMENT OF SENIOR CITIZEN) RULES 2026",
@@ -330,21 +290,6 @@
         "P.U. (B) 577/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 578/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 579/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
-        "P.U. (A) 425/2026 - EDUCATION (COMPULSORY EDUCATION) ORDER 2026",
-        "P.U. (A) 426/2026 - FEDERAL ROADS (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) ORDER 2026",
-        "P.U. (A) 427/2026 - SPEED LIMIT (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) (NO. 2) ORDER 2026",
-        "P.U. (A) 428/2026 - SERVICE TAX (AMENDMENT) REGULATIONS 2026",
-        "P.U. (A) 429/2026 - SERVICE TAX (RATE OF TAX) (AMENDMENT) (NO. 2) ORDER 2026",
-        "P.U. (A) 430/2026 - SERVICE TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) ORDER 2026",
-        "P.U. (A) 431/2026 - CONTROL OF SUPPLIES (CONTROLLED ARTICLES) (NO. 5) ORDER 2026",
-        "P.U. (A) 432/2026 - PRICE CONTROL AND ANTI-PROFITEERING (DETERMINATION OF MAXIMUM PRICE) (NO. 5) ORDER 2026",
-        "P.U. (A) 433/2026 - PRICE CONTROL AND ANTI-PROFITEERING (PRICE MARKING OF PRICE-CONTROLLED GOODS) (NO. 5) ORDER 2026",
-        "P.U. (A) 434/2026 - FEDERAL ROADS (PRIVATE MANAGEMENT) (COLLECTION OF TOLLS) (EAST KLANG VALLEY EXPRESSWAY) (AMENDMENT) ORDER 2026",
-        "P.U. (A) 435/2026 - FREE ZONES (AMENDMENT) REGULATIONS 2026",
-        "P.U. (B) 557/2026 - DECLARATION AND REVOCATION OF DECLARATION UNDER SECTION 67",
-        "P.U. (B) 558/2026 - NOTICE TO THIRD PARTIES",
-        "P.U. (B) 559/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
-        "P.U. (B) 560/2026 - NOTIFICATION OF VALUE OF CRUDE PETROLEUM OIL UNDER SECTION 12",
         "Principal Act",
         "Act 889 - CYBERCRIMES ACT 2026",
         "Act 888 - SOCIAL WORK PROFESSION ACT 2026",
