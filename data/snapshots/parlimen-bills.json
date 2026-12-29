@@ -1,0 +1,553 @@
+{
+  "check_id": "parlimen-bills",
+  "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+  "fetched_at": "2026-12-29T09:30:57.183Z",
+  "pages": [
+    {
+      "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+      "title": "Official Portal of The Parliament of Malaysia - Bills",
+      "items": [
+        {
+          "label": "BM | EN",
+          "href": "https://www.facebook.com/pages/Parlimen-Malaysia/164268010380502"
+        },
+        {
+          "label": "BM | EN",
+          "href": "http://twitter.com/MYParlimen"
+        },
+        {
+          "label": "BM | EN",
+          "href": "https://www.youtube.com/channel/UCu2I5HXcZudP59E5Ld10K_g/featured"
+        },
+        {
+          "label": "BM | EN",
+          "href": "https://www.instagram.com/parlimenmalaysia"
+        },
+        {
+          "label": "BM | EN",
+          "href": "https://www.parlimen.gov.my/bm.rss"
+        },
+        {
+          "label": "BM | EN",
+          "href": "https://www.parlimen.gov.my/soalan-lazim.html"
+        },
+        {
+          "label": "BM | EN",
+          "href": "https://www.parlimen.gov.my/guestbook.html"
+        },
+        {
+          "label": "BM | EN",
+          "href": "https://www.parlimen.gov.my/emaklumbalas.html?uweb=web"
+        },
+        {
+          "label": "BM | EN",
+          "href": "https://www.parlimen.gov.my/sitemap.html"
+        },
+        {
+          "label": "BM",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "EN",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "HOME HOUSE OF REPRESENTATIVES BILLS",
+          "href": "https://www.parlimen.gov.my/index.php"
+        },
+        {
+          "label": "HOME HOUSE OF REPRESENTATIVES BILLS",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "Archive",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&arkib=yes"
+        },
+        {
+          "label": "D.R.33/2026 First Reading Date : 07/12/2026 Second Reading Date : - Third Reading Date : - Presented by : YB Datuk Seri Fadhlina binti Sidek (Menteri Pendidikan) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.32/2026 First Reading Date : 01/12/2026 Second Reading Date : 07/12/2026 Third Reading Date : 07/12/2026 Presented By (Third Reading) : YB Tuan Wong Kah Woh (Timbalan Menteri Pendidikan) Passed At : 07/12/2026 Presented by : YB Tuan Wong Kah Woh (Timbalan Menteri Pendidikan) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.31/2026 First Reading Date : 30/11/2026 Second Reading Date : 03/12/2026 Third Reading Date : 03/12/2026 Presented By (Third Reading) : YB Dato' Sri Ramanan Ramakrishnan (Menteri Sumber Manusia) Passed At : 03/12/2026 Presented by : YB Datuk Khairul Firdaus bin Akbar Khan (Timbalan Menteri Sumber Manusia) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.30/2026 First Reading Date : 30/11/2026 Second Reading Date : 03/12/2026 Third Reading Date : 03/12/2026 Presented By (Third Reading) : YB Dato' Sri Ramanan Ramakrishnan (Menteri Sumber Manusia) Passed At : 03/12/2026 Presented by : YB Datuk Khairul Firdaus bin Akbar Khan (Timbalan Menteri Sumber Manusia) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.29/2026 First Reading Date : 16/11/2026 Second Reading Date : 30/11/2026 Third Reading Date : 30/11/2026 Presented By (Third Reading) : YB Tuan Liew Chin Tong (Timbalan Menteri Kewangan) Passed At : 30/11/2026 Presented by : YB Tuan Liew Chin Tong (Timbalan Menteri Kewangan) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.28/2026 First Reading Date : 16/11/2026 Second Reading Date : 30/11/2026 Third Reading Date : 30/11/2026 Presented By (Third Reading) : YB Tuan Liew Chin Tong (Timbalan Menteri Kewangan) Passed At : 30/11/2026 Presented by : YB Tuan Liew Chin Tong (Timbalan Menteri Kewangan) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.27/2026 First Reading Date : 21/10/2026 Second Reading Date : 01/12/2026 Third Reading Date : 01/12/2026 Presented By (Third Reading) : YB Senator Datuk Seri Saifuddin Nasution bin Ismail (Menteri Dalam Negeri) Passed At : 01/12/2026 Presented by : YB Datuk Seri Dr. Shamsul Anuar bin Haji Nasarah (Timbalan Menteri Dalam Negeri) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.26/2026 First Reading Date : 15/10/2026 Second Reading Date : 01/12/2026 Third Reading Date : 01/12/2026 Presented By (Third Reading) : YB Datuk Seri Dr. Shamsul Anuar bin Haji Nasarah (Timbalan Menteri Dalam Negeri) Passed At : 01/12/2026 Presented by : YB Datuk Seri Dr. Shamsul Anuar bin Haji Nasarah (Timbalan Menteri Dalam Negeri) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.25/2026 First Reading Date : 06/10/2026 Second Reading Date : 09/10/2026 Third Reading Date : 26/11/2026 Presented By (Third Reading) : YB Senator Datuk Seri Amir Hamzah Azizan (Menteri Kewangan II) Passed At : 26/11/2026 Presented by : YB Senator Datuk Seri Amir Hamzah Azizan (Menteri Kewangan II) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.24/2026 First Reading Date : 05/10/2026 Second Reading Date : 06/10/2026 Third Reading Date : 06/10/2026 Presented By (Third Reading) : YB Dr. Mohammed Taufiq Johari (Menteri Belia dan Sukan) Passed At : 06/10/2026 Presented by : YB Dr. Mohammed Taufiq Johari (Menteri Belia dan Sukan) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.23/2026 First Reading Date : 05/10/2026 Second Reading Date : 08/10/2026 Third Reading Date : 08/10/2026 Presented By (Third Reading) : YB Datuk Seri Dr. Haji Dzulkefly Ahmad ( Menteri Kesihatan) Passed At : 08/10/2026 Presented by : YB Datuk Seri Dr. Haji Dzulkefly Ahmad ( Menteri Kesihatan) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.22/2026 First Reading Date : 14/07/2026 Second Reading Date : 16/07/2026 Third Reading Date : 16/07/2026 Presented By (Third Reading) : YB Tuan Liew Chin Tong, Timbalan Menteri Kewangan Passed At : 16/07/2026 Presented by : YB Tuan Liew Chin Tong, Timbalan Menteri Kewangan Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.21/2026 First Reading Date : 14/07/2026 Second Reading Date : 16/07/2026 Third Reading Date : 16/07/2026 Presented By (Third Reading) : YB Tuan Haji Akmal Nasrullah bin Mohd Nasir, Menteri Ekonomi Passed At : 16/07/2026 Presented by : YB Tuan Haji Akmal Nasrullah bin Mohd Nasir, Menteri Ekonomi Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.20/2026 First Reading Date : 13/07/2026 Second Reading Date : - Third Reading Date : - Referred to the Special Select Committee on : 14/07/2026 Presented by : YB Dato' Sri Azalina binti Othman Said, Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.19/2026 First Reading Date : 13/07/2026 Second Reading Date : 15/07/2026 Third Reading Date : 15/07/2026 Presented By (Third Reading) : YB Puan Teo Nie Ching, Timbalan Menteri Komunikasi Passed At : 15/07/2026 Presented by : YB Dato' Seri Ahmad Fahmi bin Mohamed Fadzil, Menteri Komunikasi Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.18/2026 First Reading Date : 13/07/2026 Second Reading Date : 15/07/2026 Third Reading Date : 15/07/2026 Presented By (Third Reading) : YB Puan Teo Nie Ching, Timbalan Menteri Komunikasi Passed At : 15/07/2026 Presented by : YB Dato' Seri Ahmad Fahmi bin Mohamed Fadzil, Menteri Komunikasi Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.14/2026 First Reading Date : 13/07/2026 Second Reading Date : 14/07/2026 Third Reading Date : 14/07/2026 Presented By (Third Reading) : YB Dato' Sri Hajah Nancy binti Shukri, Menteri Pembangunan Wanita, Keluarga dan Masyarakat Passed At : 14/07/2026 Presented by : YB Dato' Sri Hajah Nancy binti Shukri, Menteri Pembangunan Wanita, Keluarga dan Masyarakat Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.13/2026 First Reading Date : 07/07/2026 Second Reading Date : 09/07/2026 Third Reading Date : 13/07/2026 Presented By (Third Reading) : YB Datuk Chan Foong Hin, Timbalan Menteri Pertanian dan Keterjaminan Makanan Passed At : 13/07/2026 Presented by : YB Datuk Seri Haji Mohamad bin Sabu, Menteri Pertanian dan Keterjaminan Makanan Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.12/2026 First Reading Date : 23/06/2026 Second Reading Date : 02/07/2026 Third Reading Date : 06/07/2026 Presented By (Third Reading) : YB Datuk Armizan bin Mohd Ali, Menteri Perdagangan Dalam Negeri dan Kos Sara Hidup Passed At : 06/07/2026 Presented by : YB Datuk Armizan bin Mohd Ali, Menteri Perdagangan Dalam Negeri dan Kos Sara Hidup Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.11/2026 First Reading Date : 23/06/2026 Second Reading Date : 06/07/2026 Third Reading Date : 06/07/2026 Presented By (Third Reading) : YB Datuk Armizan bin Mohd Ali, Menteri Perdagangan Dalam Negeri dan Kos Sara Hidup Passed At : 06/07/2026 Presented by : YB Datuk Armizan bin Mohd Ali, Menteri Perdagangan Dalam Negeri dan Kos Sara Hidup Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.10/2026 First Reading Date : 23/06/2026 Second Reading Date : - Third Reading Date : - Referred to the Special Select Committee on : 25/06/2026 Presented by : YB Datuk Seri Dr. Shamsul Anuar bin Haji Nasarah, Timbalan Menteri Dalam Negeri Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.8/2026 First Reading Date : 22/06/2026 Second Reading Date : 01/07/2026 Third Reading Date : 01/07/2026 Presented By (Third Reading) : YAB Dato' Seri Dr. Ahmad Zahid bin Hamidi, Timbalan Perdana Menteri Passed At : 01/07/2026 Presented by : YAB Dato' Seri Dr. Ahmad Zahid bin Hamidi, Timbalan Perdana Menteri Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.7/2026 First Reading Date : 22/06/2026 Second Reading Date : 23/06/2026 Third Reading Date : 24/06/2026 Presented By (Third Reading) : YB Tuan Loke Siew Fook, Menteri Pengangkutan Passed At : 24/06/2026 Presented by : YB Tuan Loke Siew Fook, Menteri Pengangkutan Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.6/2026 First Reading Date : 23/02/2026 Second Reading Date : 26/02/2026 Third Reading Date : 26/02/2026 Presented By (Third Reading) : YB Tuan Liew Chin Tong, Timbalan Menteri Kewangan Passed At : 26/02/2026 Presented by : YB Tuan Liew Chin Tong, Timbalan Menteri Kewangan Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.5/2026 First Reading Date : 23/02/2026 Second Reading Date : 02/03/2026 Third Reading Date : - Presented by : YB Dato' Sri Azalina binti Othman Said, Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.4/2026 First Reading Date : 23/02/2026 Second Reading Date : 02/03/2026 Third Reading Date : - Did not obtain a two-thirds majority on : 02/03/2026 Presented by : YB Dato' Sri Azalina binti Othman Said, Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.3/2026 First Reading Date : 11/02/2026 Second Reading Date : 25/02/2026 Third Reading Date : 25/02/2026 Presented By (Third Reading) : YB Dato' Sri Arthur Joseph Kurup, Menteri Sumber Asli dan Kelestarian Alam Passed At : 25/02/2026 Presented by : YB Dato’ Sri Arthur Joseph Kurup, Menteri Sumber Asli dan Kelestarian Alam Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.2/2026 First Reading Date : 11/02/2026 Second Reading Date : 23/02/2026 Third Reading Date : 23/02/2026 Presented By (Third Reading) : YB Tuan Liew Chin Tong, Timbalan Menteri Kewangan Passed At : 23/02/2026 Presented by : YB Tuan Liew Chin Tong, Timbalan Menteri Kewangan Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.1/2026 First Reading Date : 09/02/2026 Second Reading Date : 11/02/2026 Third Reading Date : 12/02/2026 Presented By (Third Reading) : YB Datuk Seri Dr. Shamsul Anuar bin Haji Nasarah, Timbalan Menteri Dalam Negeri Passed At : 12/02/2026 Presented by : YB Datuk Seri Dr. Shamsul Anuar bin Haji Nasarah, Timbalan Menteri Dalam Negeri Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.43/2025 First Reading Date : 01/12/2025 Second Reading Date : 04/12/2025 Third Reading Date : - Passed At : 04/12/2025 Presented by : YB Datuk Seri Dr. Shamsul Anuar bin Haji Nasarah, Timbalan Menteri Dalam Negeri Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.42/2025 First Reading Date : 01/12/2025 Second Reading Date : 04/12/2025 Third Reading Date : - Passed At : 04/12/2025 Presented by : YB Datuk Seri Dr. Shamsul Anuar bin Haji Nasarah, Timbalan Menteri Dalam Negeri Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.41/2025 First Reading Date : 01/12/2025 Second Reading Date : 03/12/2025 Third Reading Date : - Passed At : 03/12/2025 Presented by : YB Dato&#039; Sri Azalina binti Othman Said - Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.40/2025 First Reading Date : 27/11/2025 Second Reading Date : 03/12/2025 Third Reading Date : - Passed At : 03/12/2025 Presented by : YB Datuk Ahmad Fahmi bin Mohamed Fadzil, Menteri Komunikasi Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.39/2025 First Reading Date : 18/11/2025 Second Reading Date : 01/12/2025 Third Reading Date : - Passed At : 01/12/2025 Presented by : YB Puan Lim Hui Ying, Timbalan Menteri Kewangan Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.38/2025 First Reading Date : 18/11/2025 Second Reading Date : 01/12/2025 Third Reading Date : - Passed At : 01/12/2025 Presented by : YB Senator Datuk Seri Amir Hamzah Azizan, Menteri Kewangan II Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.37/2025 First Reading Date : 17/11/2025 Second Reading Date : 01/12/2025 Third Reading Date : - Passed At : 01/12/2025 Presented by : YB Tuan M. Kulasegaran a/l V. Murugeson, Timbalan Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.36/2025 First Reading Date : 17/11/2025 Second Reading Date : 02/12/2025 Third Reading Date : - Passed At : 02/12/2025 Presented by : YB Datuk Aaron Ago anak Dagang, Menteri Perpaduan Negara Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.35/2025 First Reading Date : 10/11/2025 Second Reading Date : 03/12/2025 Third Reading Date : - Passed At : 03/12/2025 Presented by : YB Tuan Sim Chee Keong, Menteri Sumber Manusia Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.34/2025 First Reading Date : 10/11/2025 Second Reading Date : 03/12/2025 Third Reading Date : - Passed At : 03/12/2025 Presented by : YB Dato’ Sri Haji Abdul Rahman bin Haji Mohamad, Timbalan Menteri Sumber Manusia Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.33/2025 First Reading Date : 04/11/2025 Second Reading Date : 02/12/2025 Third Reading Date : - Passed At : 02/12/2025 Presented by : YB Dato’ Sri Haji Abdul Rahman bin Haji Mohamad, Timbalan Menteri Sumber Manusia Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.32/2025 First Reading Date : 30/10/2025 Second Reading Date : 02/12/2025 Third Reading Date : - Passed At : 02/12/2025 Presented by : YB Tuan Sim Chee Keong, Menteri Sumber Manusia Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.31/2025 First Reading Date : 07/10/2025 Second Reading Date : 09/10/2025 Third Reading Date : - Passed At : 09/10/2025 Presented by : YB Datuk Seri Dr. Shamsul Anuar bin Haji Nasarah, Timbalan Menteri Dalam Negeri Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.30/2025 First Reading Date : 07/10/2025 Second Reading Date : 01/12/2025 Third Reading Date : - Passed At : 01/12/2025 Presented by : YB Senator Datuk Seri Amir Hamzah Azizan, Menteri Kewangan II Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.29/2025 First Reading Date : 06/10/2025 Second Reading Date : 08/10/2025 Third Reading Date : - Passed At : 08/10/2025 Presented by : YB Datuk Armizan bin Mohd Ali, Menteri Perdagangan Dalam Negeri dan Kos Sara Hidup Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.28/2025 First Reading Date : 25/08/2025 Second Reading Date : 28/08/2025 Third Reading Date : - Passed At : 28/08/2025 Presented by : YB Senator Datuk Seri Amir Hamzah Azizan, Menteri Kewangan II Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.27/2025 First Reading Date : 25/08/2025 Second Reading Date : 28/08/2025 Third Reading Date : - Passed At : 28/08/2025 Presented by : YB. Tuan Sim Chee Keong - Menteri Sumber Manusia Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.26/2025 First Reading Date : 21/08/2025 Second Reading Date : 25/08/2025 Third Reading Date : - Passed At : 25/08/2025 Presented by : YB Tuan Chang Lih Kang - Menteri Sains, Teknologi dan Inovasi Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.25/2025 First Reading Date : 21/08/2025 Second Reading Date : - Third Reading Date : - Presented by : YB Tuan Nga Kor Ming - Menteri Perumahan dan Kerajaan Tempatan Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.24/2025 First Reading Date : 21/08/2025 Second Reading Date : 25/08/2025 Third Reading Date : - Passed At : 25/08/2025 Presented by : YB Dato Sri Azalina binti Othman Said - Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.23/2025 First Reading Date : 19/08/2025 Second Reading Date : 27/08/2025 Third Reading Date : - Passed At : 27/08/2025 Presented by : YB Datuk Seri Dr. Shamsul Anuar bin Haji Nasarah, Timbalan Menteri Dalam Negeri Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.22/2025 First Reading Date : 30/07/2025 Second Reading Date : 26/08/2025 Third Reading Date : - Passed At : 26/08/2025 Presented by : YB Tuan Liew Chin Tong, Timbalan Menteri Pelaburan, Perdagangan dan Industri Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.21/2025 First Reading Date : 28/07/2025 Second Reading Date : 29/07/2025 Third Reading Date : - Passed At : 29/07/2025 Presented by : YB Dato' Sri Azalina binti Othman Said - Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.20/2025 First Reading Date : 28/07/2025 Second Reading Date : 30/07/2025 Third Reading Date : - Passed At : 30/07/2025 Presented by : YB Puan Fadhlina binti Sidek - Menteri Pendidikan Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.19/2025 First Reading Date : 24/07/2025 Second Reading Date : 28/07/2025 Third Reading Date : - Passed At : 28/07/2025 Presented by : YB Datuk Seri Haji Ahmad bin Haji Maslan, Timbalan Menteri Kerja Raya Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.18/2025 First Reading Date : 23/07/2025 Second Reading Date : 29/07/2025 Third Reading Date : - Passed At : 29/07/2025 Presented by : YB Datuk Seri Haji Mohamad bin Sabu - Menteri Pertanian dan Keterjaminan Makanan Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.17/2025 First Reading Date : 22/07/2025 Second Reading Date : 28/07/2025 Third Reading Date : - Passed At : 28/07/2025 Presented by : YB Dato Lukanisman bin Awang Sauni, Deputy Minister of Health Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.16/2025 First Reading Date : 23/07/2025 Second Reading Date : 28/07/2025 Third Reading Date : - Passed At : 28/07/2025 Presented by : YB Datuk Seri Dr. Shamsul Anuar bin Haji Nasarah, Timbalan Menteri Dalam Negeri Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.15/2025 First Reading Date : 06/03/2025 Second Reading Date : 22/07/2025 Third Reading Date : - Passed At : 22/07/2025 Presented by : YB Dato' Sri Azalina binti Othman Said - Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.14/2025 First Reading Date : 04/03/2025 Second Reading Date : 21/07/2025 Third Reading Date : - Passed At : 21/07/2025 Presented by : YB Puan Lim Hui Ying - Timbalan Menteri Kewangan Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.13/2025 First Reading Date : 04/03/2025 Second Reading Date : 21/07/2025 Third Reading Date : - Passed At : 21/07/2025 Presented by : YB Tuan Nga Kor Ming - Menteri Perumahan dan Kerajaan Tempatan Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.12/2025 First Reading Date : 04/03/2025 Second Reading Date : 21/07/2025 Third Reading Date : - Passed At : 21/07/2025 Presented by : YB Tuan Nga Kor Ming - Menteri Perumahan dan Kerajaan Tempatan Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.11/2025 First Reading Date : 04/03/2025 Second Reading Date : 22/07/2025 Third Reading Date : - Passed At : 22/07/2025 Presented by : YB Tuan Nga Kor Ming - Menteri Perumahan dan Kerajaan Tempatan Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.10/2025 First Reading Date : 04/03/2025 Second Reading Date : 05/03/2025 Third Reading Date : - Passed At : 06/03/2025 Presented by : YB Dato' Seri Mohd Rafizi bin Ramli – Menteri Ekonomi Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R. 9/2025 First Reading Date : 04/03/2025 Second Reading Date : 06/03/2025 Third Reading Date : - Passed At : 06/03/2025 Presented by : YB Dr. Zaliha Binti Mustafa - Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R. 8/2025 First Reading Date : 04/03/2025 Second Reading Date : 06/03/2025 Third Reading Date : - Passed At : 06/03/2025 Presented by : YB Senator Datuk Seri Amir Hamzah bin Azizan - Menteri Kewangan II Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R. 7/2025 First Reading Date : 04/03/2025 Second Reading Date : 30/07/2025 Third Reading Date : - Passed At : 30/07/2025 Presented by : YB Tuan Haji Akmal Nasrullah bin Mohd Nasir - Timbalan Menteri Peralihan Tenaga dan Transformasi Air Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R. 6/2025 First Reading Date : 04/03/2025 Second Reading Date : 30/07/2025 Third Reading Date : - Passed At : 30/07/2025 Presented by : YB Tuan Haji Akmal Nasrullah bin Mohd Nasir - Timbalan Menteri Peralihan Tenaga dan Transformasi Air Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R. 5/2025 First Reading Date : 24/02/2025 Second Reading Date : 04/03/2025 Third Reading Date : - Passed At : 04/03/2025 Presented by : YB Dato' Sri Azalina binti Othman Said - Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R. 4/2025 First Reading Date : 24/02/2025 Second Reading Date : 05/03/2025 Third Reading Date : - Passed At : 05/03/2025 Presented by : YB Dato' Sri Azalina binti Othman Said - Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R. 3/2025 First Reading Date : 25/02/2025 Second Reading Date : 03/03/2025 Third Reading Date : - Passed At : 03/03/2025 Presented by : YB Senator Datuk Seri Amir Hamzah bin Azizan - Menteri Kewangan II Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R. 2/2025 First Reading Date : 25/02/2025 Second Reading Date : 05/03/2025 Third Reading Date : - Passed At : 05/03/2025 Presented by : YB Tuan Nga Kor Ming - Menteri Perumahan dan Kerajaan Tempatan Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R. 1/2025 First Reading Date : 20/02/2025 Second Reading Date : 26/02/2025 Third Reading Date : - Passed At : 26/02/2025 Presented by : YB Datuk Aaron Ago Anak Dagang - Menteri Perpaduan Negara Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "D.R.19/2024 First Reading Date : 02/07/2024 Second Reading Date : - Third Reading Date : - Presented by : YB Senator Dato' Setia Dr. Haji Mohd Na'im bin Haji Mokhtar - Menteri di Jabatan Perdana Menteri (Hal Ehwal Agama) Tutup",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "GENERAL INFORMATION",
+          "href": "https://www.parlimen.gov.my/maklumat-umum.html?uweb=dr"
+        },
+        {
+          "label": "GENERAL INFORMATION SPEAKER DEPUTY SPEAKERS SECRETARY MEMBERS MEMBERS SEATING CALENDAR COMMITTEES ORDER PAPER FOR SPECIAL CHAMBER ORDER PAPER SPECIAL SELECT COMMITTEE HANSARD FOR SPECIAL CHAMBER HANSARD ORAL ANSWERS WRITTEN ANSWERS PRIVILEGES FOR MEMBERS OF PARLIAMENT BILLS PAPERS GENERAL PAPERS STANDING ORDERS ACTS STATISTICS APPGM",
+          "href": "https://www.parlimen.gov.my/yang-di-pertua.html?uweb=dr"
+        },
+        {
+          "label": "DEPUTY SPEAKERS",
+          "href": "https://www.parlimen.gov.my/timb-yang-di-pertua.html?uweb=dr"
+        },
+        {
+          "label": "GENERAL INFORMATION SPEAKER DEPUTY SPEAKERS SECRETARY MEMBERS MEMBERS SEATING CALENDAR COMMITTEES ORDER PAPER FOR SPECIAL CHAMBER ORDER PAPER SPECIAL SELECT COMMITTEE HANSARD FOR SPECIAL CHAMBER HANSARD ORAL ANSWERS WRITTEN ANSWERS PRIVILEGES FOR MEMBERS OF PARLIAMENT BILLS PAPERS GENERAL PAPERS STANDING ORDERS ACTS STATISTICS APPGM",
+          "href": "https://www.parlimen.gov.my/setiausaha.html?uweb=dr"
+        },
+        {
+          "label": "GENERAL INFORMATION SPEAKER DEPUTY SPEAKERS SECRETARY MEMBERS MEMBERS SEATING CALENDAR COMMITTEES ORDER PAPER FOR SPECIAL CHAMBER ORDER PAPER SPECIAL SELECT COMMITTEE HANSARD FOR SPECIAL CHAMBER HANSARD ORAL ANSWERS WRITTEN ANSWERS PRIVILEGES FOR MEMBERS OF PARLIAMENT BILLS PAPERS GENERAL PAPERS STANDING ORDERS ACTS STATISTICS APPGM",
+          "href": "https://www.parlimen.gov.my/ahli-dewan.html?uweb=dr"
+        },
+        {
+          "label": "MEMBERS SEATING",
+          "href": "https://www.parlimen.gov.my/tempat-duduk-ahli-dr.html?uweb=dr"
+        },
+        {
+          "label": "GENERAL INFORMATION SPEAKER DEPUTY SPEAKERS SECRETARY MEMBERS MEMBERS SEATING CALENDAR COMMITTEES ORDER PAPER FOR SPECIAL CHAMBER ORDER PAPER SPECIAL SELECT COMMITTEE HANSARD FOR SPECIAL CHAMBER HANSARD ORAL ANSWERS WRITTEN ANSWERS PRIVILEGES FOR MEMBERS OF PARLIAMENT BILLS PAPERS GENERAL PAPERS STANDING ORDERS ACTS STATISTICS APPGM",
+          "href": "https://www.parlimen.gov.my/takwim-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "GENERAL INFORMATION SPEAKER DEPUTY SPEAKERS SECRETARY MEMBERS MEMBERS SEATING CALENDAR COMMITTEES ORDER PAPER FOR SPECIAL CHAMBER ORDER PAPER SPECIAL SELECT COMMITTEE HANSARD FOR SPECIAL CHAMBER HANSARD ORAL ANSWERS WRITTEN ANSWERS PRIVILEGES FOR MEMBERS OF PARLIAMENT BILLS PAPERS GENERAL PAPERS STANDING ORDERS ACTS STATISTICS APPGM",
+          "href": "https://www.parlimen.gov.my/jawatankuasa-dr.html?uweb=dr"
+        },
+        {
+          "label": "ORDER PAPER FOR SPECIAL CHAMBER",
+          "href": "https://www.parlimen.gov.my/aum-dewan-khas.html?uweb=dr"
+        },
+        {
+          "label": "GENERAL INFORMATION SPEAKER DEPUTY SPEAKERS SECRETARY MEMBERS MEMBERS SEATING CALENDAR COMMITTEES ORDER PAPER FOR SPECIAL CHAMBER ORDER PAPER SPECIAL SELECT COMMITTEE HANSARD FOR SPECIAL CHAMBER HANSARD ORAL ANSWERS WRITTEN ANSWERS PRIVILEGES FOR MEMBERS OF PARLIAMENT BILLS PAPERS GENERAL PAPERS STANDING ORDERS ACTS STATISTICS APPGM",
+          "href": "https://www.parlimen.gov.my/aum-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "SPECIAL SELECT COMMITTEE",
+          "href": "https://www.parlimen.gov.my/jkdr"
+        },
+        {
+          "label": "HANSARD FOR SPECIAL CHAMBER",
+          "href": "https://www.parlimen.gov.my/hansard-dewan-khas.html?uweb=dr"
+        },
+        {
+          "label": "GENERAL INFORMATION SPEAKER DEPUTY SPEAKERS SECRETARY MEMBERS MEMBERS SEATING CALENDAR COMMITTEES ORDER PAPER FOR SPECIAL CHAMBER ORDER PAPER SPECIAL SELECT COMMITTEE HANSARD FOR SPECIAL CHAMBER HANSARD ORAL ANSWERS WRITTEN ANSWERS PRIVILEGES FOR MEMBERS OF PARLIAMENT BILLS PAPERS GENERAL PAPERS STANDING ORDERS ACTS STATISTICS APPGM",
+          "href": "https://www.parlimen.gov.my/hansard-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "ORAL ANSWERS",
+          "href": "https://www.parlimen.gov.my/jawapan-lisan-dr.html?uweb=dr"
+        },
+        {
+          "label": "WRITTEN ANSWERS",
+          "href": "https://www.parlimen.gov.my/jawapan-bukan-lisan-dr.html?uweb=dr"
+        },
+        {
+          "label": "PRIVILEGES FOR MEMBERS OF PARLIAMENT",
+          "href": "https://www.parlimen.gov.my/kemudahan-ahli.html?uweb=dr"
+        },
+        {
+          "label": "GENERAL INFORMATION SPEAKER DEPUTY SPEAKERS SECRETARY MEMBERS MEMBERS SEATING CALENDAR COMMITTEES ORDER PAPER FOR SPECIAL CHAMBER ORDER PAPER SPECIAL SELECT COMMITTEE HANSARD FOR SPECIAL CHAMBER HANSARD ORAL ANSWERS WRITTEN ANSWERS PRIVILEGES FOR MEMBERS OF PARLIAMENT BILLS PAPERS GENERAL PAPERS STANDING ORDERS ACTS STATISTICS APPGM",
+          "href": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr"
+        },
+        {
+          "label": "GENERAL INFORMATION SPEAKER DEPUTY SPEAKERS SECRETARY MEMBERS MEMBERS SEATING CALENDAR COMMITTEES ORDER PAPER FOR SPECIAL CHAMBER ORDER PAPER SPECIAL SELECT COMMITTEE HANSARD FOR SPECIAL CHAMBER HANSARD ORAL ANSWERS WRITTEN ANSWERS PRIVILEGES FOR MEMBERS OF PARLIAMENT BILLS PAPERS GENERAL PAPERS STANDING ORDERS ACTS STATISTICS APPGM",
+          "href": "https://www.parlimen.gov.my/risalat.html?uweb=dr"
+        },
+        {
+          "label": "GENERAL PAPERS",
+          "href": "https://www.parlimen.gov.my/risalat-am.html?uweb=dr"
+        },
+        {
+          "label": "STANDING ORDERS",
+          "href": "https://www.parlimen.gov.my/peraturan-mesyuarat.html?uweb=dr"
+        },
+        {
+          "label": "GENERAL INFORMATION SPEAKER DEPUTY SPEAKERS SECRETARY MEMBERS MEMBERS SEATING CALENDAR COMMITTEES ORDER PAPER FOR SPECIAL CHAMBER ORDER PAPER SPECIAL SELECT COMMITTEE HANSARD FOR SPECIAL CHAMBER HANSARD ORAL ANSWERS WRITTEN ANSWERS PRIVILEGES FOR MEMBERS OF PARLIAMENT BILLS PAPERS GENERAL PAPERS STANDING ORDERS ACTS STATISTICS APPGM",
+          "href": "https://www.parlimen.gov.my/akta-akta.html?uweb=dr"
+        },
+        {
+          "label": "GENERAL INFORMATION SPEAKER DEPUTY SPEAKERS SECRETARY MEMBERS MEMBERS SEATING CALENDAR COMMITTEES ORDER PAPER FOR SPECIAL CHAMBER ORDER PAPER SPECIAL SELECT COMMITTEE HANSARD FOR SPECIAL CHAMBER HANSARD ORAL ANSWERS WRITTEN ANSWERS PRIVILEGES FOR MEMBERS OF PARLIAMENT BILLS PAPERS GENERAL PAPERS STANDING ORDERS ACTS STATISTICS APPGM",
+          "href": "https://www.parlimen.gov.my/statistik-dr.html?uweb=dr"
+        },
+        {
+          "label": "GENERAL INFORMATION SPEAKER DEPUTY SPEAKERS SECRETARY MEMBERS MEMBERS SEATING CALENDAR COMMITTEES ORDER PAPER FOR SPECIAL CHAMBER ORDER PAPER SPECIAL SELECT COMMITTEE HANSARD FOR SPECIAL CHAMBER HANSARD ORAL ANSWERS WRITTEN ANSWERS PRIVILEGES FOR MEMBERS OF PARLIAMENT BILLS PAPERS GENERAL PAPERS STANDING ORDERS ACTS STATISTICS APPGM",
+          "href": "https://www.parlimen.gov.my/kumpulan-rentas-parti-parlimen-malaysia-krppm.html?uweb=dr"
+        },
+        {
+          "label": "E-Vetting",
+          "href": "http://evetting.cgso.gov.my/"
+        },
+        {
+          "label": "Bahagian Kabinet, Perlembagaan danPerhubungan Antara Kerajaan",
+          "href": "https://www.istiadat.gov.my/darjah-kebesaran-persekutuan/tatacara-pemakaian-darjah-kebesaran-bintang-dan-pingat/"
+        },
+        {
+          "label": "SPR",
+          "href": "http://www.spr.gov.my/"
+        },
+        {
+          "label": "Portal MyGovernment",
+          "href": "https://www.malaysia.gov.my/"
+        },
+        {
+          "label": "Jabatan Perdana Menteri",
+          "href": "http://www.jpm.gov.my/"
+        },
+        {
+          "label": "Institut Integriti Malaysia",
+          "href": "https://www.iim.gov.my/"
+        },
+        {
+          "label": "Jabatan Akauntan Negara",
+          "href": "https://epenyatagaji-laporan.anm.gov.my/Layouts/Login/Login.aspx"
+        },
+        {
+          "label": "MSC Malaysia",
+          "href": "http://www.mscmalaysia.my/"
+        },
+        {
+          "label": "Kamus Dewan Bahasa dan Pustaka",
+          "href": "http://prpm.dbp.gov.my/"
+        },
+        {
+          "label": "View Fullsite",
+          "href": "https://www.parlimen.gov.my/index.php?fullsite=1"
+        }
+      ],
+      "lines": [
+        "BM | EN",
+        "List of Bills",
+        "HOME",
+        "HOUSE OF REPRESENTATIVES",
+        "BILLS",
+        "Archive",
+        "12345678",
+        "Code Year Title Status",
+        "D.R.33/2026 2026 Universities and University Colleges (Amendment) Bill 2026",
+        "First Reading",
+        "D.R.32/2026 2026 Education (Amendment) Bill 2026",
+        "Passed",
+        "D.R.31/2026 2026 Employment Insurance System and Employment Services (Amendment) (No.2) Bill 2026",
+        "D.R.30/2026 2026 Self-Employment Social Security (Amendment) Bill 2026",
+        "D.R.29/2026 2026 Measures for the Collection Administration and Enforcement of Tax Bill 2026",
+        "D.R.28/2026 2026 Finance Bill 2026",
+        "D.R.27/2026 2026 Registration of Criminals and Undesirable Persons (Amendment) Bill 2026",
+        "D.R.26/2026 2026 Adoption (Amendment) Bill 2026",
+        "D.R.25/2026 2026 Supply Bill 2027",
+        "D.R.24/2026 2026 Sport Development (Amendment) Bill 2026",
+        "Search",
+        "Title / Issue",
+        "SPECIFIC SEARCH",
+        "DEWAN RAKYAT",
+        "GENERAL INFORMATION",
+        "SPEAKER",
+        "DEPUTY SPEAKERS",
+        "SECRETARY",
+        "MEMBERS",
+        "MEMBERS SEATING",
+        "CALENDAR",
+        "COMMITTEES",
+        "ORDER PAPER FOR SPECIAL CHAMBER",
+        "ORDER PAPER",
+        "SPECIAL SELECT COMMITTEE",
+        "HANSARD FOR SPECIAL CHAMBER",
+        "HANSARD",
+        "ORAL ANSWERS",
+        "WRITTEN ANSWERS",
+        "PRIVILEGES FOR MEMBERS OF PARLIAMENT",
+        "PAPERS",
+        "GENERAL PAPERS",
+        "STANDING ORDERS",
+        "ACTS",
+        "STATISTICS",
+        "APPGM",
+        "Previous",
+        "Next",
+        "Last Updated: 29/12/2026.",
+        "Best viewed 1024 x 768 with Mozilla Firefox 3+, Google Chrome 5+ and Internet Explorer 8+.",
+        "2026 © Copyright Reserved Parliament of Malaysia",
+        "Page generated in 0.023 seconds v5",
+        "WEB MOBILE",
+        "www.parlimen.gov.my"
+      ]
+    }
+  ]
+}
