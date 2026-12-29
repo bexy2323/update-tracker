@@ -1,7 +1,7 @@
 {
   "check_id": "ctim-technical-news-dt",
   "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/",
-  "fetched_at": "2026-12-29T01:28:50.948Z",
+  "fetched_at": "2026-12-29T05:29:22.268Z",
   "pages": [
     {
       "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/",
@@ -284,6 +284,10 @@
           "href": "https://www.ctim.org.my/"
         },
         {
+          "label": "24/12/2026 - HASiL - Public Ruling No. 7/2026 - Appeal Against an Assessment and Application for Relief (24122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2Ff35b8897d537fc77720e2d37d6775b11.pdf"
+        },
+        {
           "label": "21/12/2026 - HASiL - Guidelines on Advance Rulings (21122026)",
           "href": "https://www.ctim.org.my/download?file=%2F14%2F40d671fc948c67da487b375a56121b06.pdf"
         },
@@ -360,10 +364,6 @@
           "href": "https://www.ctim.org.my/download?file=%2F14%2F34fb3ad9b9672f1d69558ffee61638ad.pdf"
         },
         {
-          "label": "07/07/2026 - HASiL - e-Invoice Guideline (Version 4.7) (07072026)",
-          "href": "https://www.ctim.org.my/download?file=%2F14%2F6023805585e8394ce6f93f99ae85464a.pdf"
-        },
-        {
           "label": "CONTACT US LOCATION MAPS PRIVACY POLICY TERMS & CONDITIONS",
           "href": "https://www.ctim.org.my/contact-us/"
         },
@@ -389,6 +389,7 @@
         "Media Releases",
         "Incentives",
         "Rulings / Frameworks",
+        "24/12/2026 - HASiL - Public Ruling No. 7/2026 - Appeal Against an Assessment and Application for Relief (24122026)",
         "21/12/2026 - HASiL - Guidelines on Advance Rulings (21122026)",
         "17/12/2026 - HASiL - Guidelines Types of Serious Diseases for the purpose of Paragraph 46(1)(g) of the Income Tax Act 1967 (17122026)",
         "16/12/2026 - HASiL - e-Invoice Specific Guideline (Version 4.10) (16122026)",
@@ -408,7 +409,6 @@
         "16/07/2026 - HASiL - Guidelines on Applications for Approval by the DGIRM under S.44(6) of the ITA 1967 for Houses of Worship Management Fund (16072026).pdf",
         "07/07/2026 - HASiL - Guidelines for Application for Approval of the DGIR under S.44(11D) of the ITA 1967 for Wakaf, Appendix 123 & Example (07072026).pdf",
         "07/07/2026 - HASiL - e-Invoice Specific Guideline (Version 4.8) (07072026)",
-        "07/07/2026 - HASiL - e-Invoice Guideline (Version 4.7) (07072026)",
         "chevron_right",
         "CONTACT US LOCATION MAPS PRIVACY POLICY TERMS & CONDITIONS",
         "© 2021 Chartered Tax Institute Of Malaysia. All Rights Reserved."
