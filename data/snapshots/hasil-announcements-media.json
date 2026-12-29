@@ -1,12 +1,16 @@
 {
   "check_id": "hasil-announcements-media",
   "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
-  "fetched_at": "2026-12-29T05:21:54.486Z",
+  "fetched_at": "2026-12-29T08:39:02.447Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
       "title": "Pengumuman & Kenyataan Media",
       "items": [
+        {
+          "label": "Announcement 29 Dec 2026 TECHNICAL GUIDELINES Please be informed that Technical Guidelines: Guidelines for Approval by the Director General of Inland Revenue Under Subsection 44(6) of the Income Tax Act 1967 for Institutions/Organisations/Funds can now be downloaded from HASiL Official Portal. Click here to download",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMjc%3D"
+        },
         {
           "label": "Announcement 28 Dec 2026 PUBLIC RULING NO. 8/2026 Please be informed that Public Ruling No. 8/2026: Pre-Operational Business Expenditure can now be downloaded from HASiL Official Portal. Click here to download",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMjY%3D"
@@ -104,7 +108,7 @@
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMTA%3D"
         },
         {
-          "label": "Announcement 02 Oct 2026 PUBLIC RULING NO. 4/2026 Please be informed that Public Ruling No. 4/2026: Special Allowances For Small Value Assets can now be downloaded from HASiL Official Portal. Click here to download",
+          "label": "Announcement 02 Oct 2026 Public Ruling No. 4/2026 Please be informed that Public Ruling No. 4/2026: Special Allowances For Small Value Assets can now be downloaded from HASiL Official Portal. Click here to download",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMDk%3D"
         },
         {
@@ -476,6 +480,9 @@
         "All",
         "Search",
         "Announcement",
+        "29 Dec 2026",
+        "TECHNICAL GUIDELINES",
+        "Please be informed that Technical Guidelines: Guidelines for Approval by the Director General of Inland Revenue Under Subsection 44(6) of the Income Tax Act 1967 for Institutions/Organisations/Funds can now be downloaded from HASiL Official Portal. Click here to download",
         "28 Dec 2026",
         "PUBLIC RULING NO. 8/2026",
         "Please be informed that Public Ruling No. 8/2026: Pre-Operational Business Expenditure can now be downloaded from HASiL Official Portal. Click here to download",
@@ -526,7 +533,6 @@
         "HASIL DEKATI HAMPIR 300,000 ORANG AWAM SEMPENA BULAN HASIL 2026",
         "KUALA LUMPUR, 31 OKTOBER 2026 – Sambutan Bulan HASiL 2026 berjaya mendekati hampir 300,000 orang awam di seluruh negara menerusi pelbagai program pendidikan dan literasi cukai yang dilaksanakan sepanjang Oktober... Click here to download",
         "30 Oct 2026",
-        "TECHNICAL GUIDELINES",
         "Please be informed that Technical Guidelines: Guidelines on Applications for Approval by the Director General of Inland Revenue Under Subsection 44(6) of the Income Tax Act 1967 for Houses of Worship Management Funds can now be downloaded from HASiL Official Portal. Click here to download",
         "28 Oct 2026",
         "HASILIAN RESEARCH SNAPSHOT (HRS) NO. 4/2026",
@@ -543,10 +549,7 @@
         "09 Oct 2026",
         "Please be informed that the HASiL Official Portal, MyTax, e-Filing, MyInvois (Portal, Mobile Application, API and MyInvois e-POS) and ezHasil Services will experience temporary service disruption due to scheduled maintenance as follows: Start Date/Time: 9 October 2026 (Friday) / 10.00 p.m. End Date/Time: 10 October 2026 (Saturday) / 3.00 a.m. We apologise for any inconvenience…",
         "06 Oct 2026",
-        "Please be informed that Technical Guidelines: Guidelines on the Imposition of Stamp Duty on Service Agreement Instruments can now be downloaded from HASiL Official Portal. Click here to download",
-        "02 Oct 2026",
-        "PUBLIC RULING NO. 4/2026",
-        "Please be informed that Public Ruling No. 4/2026: Special Allowances For Small Value Assets can now be downloaded from HASiL Official Portal. Click here to download"
+        "Please be informed that Technical Guidelines: Guidelines on the Imposition of Stamp Duty on Service Agreement Instruments can now be downloaded from HASiL Official Portal. Click here to download"
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-legislation",
   "url": "https://www.hasil.gov.my/en/perundangan/akta/",
-  "fetched_at": "2026-12-29T05:27:34.141Z",
+  "fetched_at": "2026-12-29T08:44:05.094Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/perundangan/akta/",
@@ -1308,6 +1308,66 @@
           "href": "https://www.hasil.gov.my/wp-content/uploads/GPHDN_1_2008.pdf"
         },
         {
+          "label": "Guidelines (432.08 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/GARIS-PANDUAN-KPHDN-DI-BAWAH-SUBSEKSYEN-446-AKTA-CUKAI-PENDAPATAN-1967.pdf"
+        },
+        {
+          "label": "List Appendix (207.43 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Senarai-Lampiran.pdf"
+        },
+        {
+          "label": "Appendix A-1 (14.50 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-1.pdf"
+        },
+        {
+          "label": "Appendix A-2 (12.99 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-2.pdf"
+        },
+        {
+          "label": "Appendix A-3 (13.71 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-3.pdf"
+        },
+        {
+          "label": "Appendix A-4 (16.13 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-4.pdf"
+        },
+        {
+          "label": "Appendix A-4A (152.70 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-4a.pdf"
+        },
+        {
+          "label": "Appendix A-5 (16.62 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-5.pdf"
+        },
+        {
+          "label": "Appendix A-6 (65.26 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-6.pdf"
+        },
+        {
+          "label": "Appendix A-7 (57.41 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-7.pdf"
+        },
+        {
+          "label": "Appendix B (110.08 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-b.pdf"
+        },
+        {
+          "label": "Appendix X (27.95 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-c.pdf"
+        },
+        {
+          "label": "Appendix D (34.52 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-d.pdf"
+        },
+        {
+          "label": "Appendix E (47.52 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-e.pdf"
+        },
+        {
+          "label": "BPK Attachment (554.62 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Lampiran-BPK.pdf"
+        },
+        {
           "label": "Guidelines (208.40 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/20261217-Guidelines-Types-Of-Serious-Diseases-For-The-Purpose-Of-Paragraph-461g-Of-The-Income-Tax-Act-1967.pdf"
         },
@@ -1482,54 +1542,6 @@
         {
           "label": "List Appendix (118.08 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/senarai-lampiran.pdf"
-        },
-        {
-          "label": "Appendix A-1 (14.50 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-1.pdf"
-        },
-        {
-          "label": "Appendix A-2 (12.99 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-2.pdf"
-        },
-        {
-          "label": "Appendix A-3 (13.71 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-3.pdf"
-        },
-        {
-          "label": "Appendix A-4 (16.13 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-4.pdf"
-        },
-        {
-          "label": "Appendix A-4A (152.70 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-4a.pdf"
-        },
-        {
-          "label": "Appendix A-5 (16.62 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-5.pdf"
-        },
-        {
-          "label": "Appendix A-6 (65.26 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-6.pdf"
-        },
-        {
-          "label": "Appendix A-7 (57.41 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-a-7.pdf"
-        },
-        {
-          "label": "Appendix B (110.08 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-b.pdf"
-        },
-        {
-          "label": "Appendix X (27.95 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-c.pdf"
-        },
-        {
-          "label": "Appendix D (34.52 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-d.pdf"
-        },
-        {
-          "label": "Appendix E (47.52 KB)",
-          "href": "https://www.hasil.gov.my/wp-content/uploads/lampiran-e.pdf"
         },
         {
           "label": "Guidelines (673.85 KB)",

@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-29T05:27:38.880Z",
+  "fetched_at": "2026-12-29T08:44:10.553Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -34,6 +34,42 @@
         {
           "label": "Today 28 Dec 27 Dec 26 Dec 25 Dec 24 Dec 23 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "A1803 - EDUCATION (AMENDMENT) ACT 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZ0eXBlPWFtZW5kbWVudCZhY3Q9QTE4MDN8NTMwMjk3ODdiZGEwOTgyMzAwNjUzZGU5NzFkODc5MTc5OWY4ZTQzNTM0MTA5YmNiNGQzM2QzMzQ5MjBjMDUxNQ%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 446/2026 - EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (EXEMPTION) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDQ2LzIwMjZ8Mjc1NjgyZmJlMzhlNWNjODA3NTZhZmE4MjdhN2Y4MzViZjAwNjE2NzFjZGZkMjM5YWU0MGUwYThkNjkzZWEwMw%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 447/2026 - MERCHANT SHIPPING (REGISTRATION AND LICENSING OF SHIPS) (AMENDMENT) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDQ3LzIwMjZ8NTNjNWQ5NmM3MjMwMGNhN2Q1Y2VjN2Q2ZmZhY2FiYzRlNDlmN2FlMTI3NTgzYmQ1NDYzMTRmNzdiMTVjOTg3MQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 585/2026 - DECLARATION OF LANDING PLACE (ENTRY BY SEA) (REVOCATION)",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTg1LzIwMjZ8NmI2MGNiMzY1N2Q4Yjg1Mzc4MmY2MjVkMWNhNGJmM2M2MjM5YzYyOTk5NzUyOWFiZWEyZmEyN2I2MjhmYTlkMg%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 586/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTg2LzIwMjZ8M2EzNjBjNDNiODdlODEyOWRhMDliZGIxMThiMzQ1NzZlNzVhYjY4N2I3ZjljNGZjMDRiZjBmOTQwMDQ2ZTRiNQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 587/2026 - PRESCRIPTION OF APPROVED ROUTES AND DECLARATION OF IMMIGRATION CONTROL POSTS, LANDING PLACES, AIRPORTS AND POINTS OF ENTRY (AMENDMENT) 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTg3LzIwMjZ8YzllOWY5YmM3ZTYzNWNkYTk3MjdkNjU5NWU4MWIyOGZlMDY3ZWVjNGM0ZjA2ZjA0Y2ZlOGMzYzhhYWRiY2E4MQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 588/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTg4LzIwMjZ8OTZmNTI5ZjBkYTk1MzUyMTQzNGRjNmMyYWIyZjVjNmRiNTZmZTZmZTIzOWNjMGE5YzVlMmZkMjA2YzI5YThjNA%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 589/2026 - NOTICE OF EXEMPTION UNDER SUBSECTION 73(1) (MPSG DEVELOPMENT SDN. BHD.)",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTg5LzIwMjZ8ZmQxZjE3MmVmNzNkNDg5ZjJjNmZmZmZiZmJlMTZiMjYxODUwODY4OTdlYmEzMzY4ZDllYTcyNTM4NWI5YzJkYg%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 590/2026 - NOTICE OF EXEMPTION UNDER SUBSECTION 73(1) (G GEN LABS SDN. BHD.)",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTkwLzIwMjZ8YTlhODJjMzQxYjMwZjY3MjU5ZTkxMDk1OGYwMGQwODNlNGZhMTliOGM1NmNhNTMzOTNlNWIyOTkxNDkwN2NiZg%3D%3D"
         },
         {
           "label": "P.U. (A) 441/2026 - STAMP DUTY (INSTRUMENT OF OPENING OF SAVINGS ACCOUNT OR CURRENT ACCOUNT) (EXEMPTION) ORDER 2026",
@@ -188,6 +224,10 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9b3JpZ2luYWwmbGFuZ3VhZ2U9Qkl8MmRmNDE2MGEzZjY4OGFjZmQyOTIyY2NmNWY5ZGQ1Y2RiMjljNThlZGQwMWI2NGNjYTEzNzEyNGRjZGRjYWM4NA%3D%3D"
         },
         {
+          "label": "EDUCATION (AMENDMENT) ACT 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZ0eXBlPWFtZW5kbWVudCZhY3Q9QTE4MDN8NTMwMjk3ODdiZGEwOTgyMzAwNjUzZGU5NzFkODc5MTc5OWY4ZTQzNTM0MTA5YmNiNGQzM2QzMzQ5MjBjMDUxNQ%3D%3D"
+        },
+        {
           "label": "CONTROL OF PADI AND RICE (AMENDMENT) ACT 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZ0eXBlPWFtZW5kbWVudCZhY3Q9QTE4MDJ8OWE2MTgxYWI0YjYzMDUxMTJmMWY0YmM0Mjg5ZThjZGUyMTlkNTk2ZGY0YzExMDZjNTQ3YjFmMGRlNTgxODUwYw%3D%3D"
         },
@@ -196,43 +236,39 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZ0eXBlPWFtZW5kbWVudCZhY3Q9QTE4MDF8NDE2NmVkMGJkYTIxNzZiYTY4NDQzNGVmNGRlM2E5NGNlNDZmMWY0MGUwZGMxOWEzNDc3ODkxMmUwN2U1MDg3Mw%3D%3D"
         },
         {
-          "label": "COMPETITION (AMENDMENT) ACT 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZ0eXBlPWFtZW5kbWVudCZhY3Q9QTE4MDB8Y2JjZWE3M2VlYjgzNzkwZDgzNTI4MWRiYjFjOTFjOTc5ZGMyMWRjYWQyMjZkMDA1Y2I0N2QxZDBlYWI3NWVmZQ%3D%3D"
+          "label": "Act A1803 - EDUCATION (AMENDMENT) ACT 2026 Act A1802 - CONTROL OF PADI AND RICE (AMENDMENT) ACT 2026 Act A1801 - COMPETITION COMMISSION (AMENDMENT) ACT 2026 See All...",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
-          "label": "Act A1802 - CONTROL OF PADI AND RICE (AMENDMENT) ACT 2026 Act A1801 - COMPETITION COMMISSION (AMENDMENT) ACT 2026 Act A1800 - COMPETITION (AMENDMENT) ACT 2026 See All...",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
+          "label": "MERCHANT SHIPPING (REGISTRATION AND LICENSING OF SHIPS) (AMENDMENT) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQ3LzIwMjZ8ZTg0MWViZWUxOTUxODEyYTdlZDhmOTVkZjU1OWE5NjczOTRiOWZmZWUxOTdhMGJiNGVmZDRlMWU2MzQxZTkwNA%3D%3D"
+        },
+        {
+          "label": "EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (EXEMPTION) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQ2LzIwMjZ8MzcyYzFlYzc3YjE5MjQ0ZWQyMGRhM2Q1MDJkYzU0MDBmNjNlYTI2Y2M1ZjcyMTlkMWU5MDg4NWY4ODQxMTRmMQ%3D%3D"
         },
         {
           "label": "CUSTOMS (PROVISIONAL ANTI-DUMPING DUTIES) (NO. 2) ORDER 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQ1LzIwMjZ8NDE2ZjVlY2RiN2ExYjQxMThjNzUyMDM4OTI2YjA5YzA4MTJlN2FkMWM1NDU5MmY1MDQ0YTFjMDAyNmJjYWU3Mw%3D%3D"
         },
         {
-          "label": "SALES TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) (NO. 3) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQ0LzIwMjZ8MDJmMmE2ZjE2ZWY3NDNlZGQ2ODcyMjRkNTRhYzllYmQ4MjIyOWY5M2VhNGQ1ZWRmNWFjOWY0ZGY5MzZlNTI4Nw%3D%3D"
-        },
-        {
-          "label": "CUSTOMS DUTIES (EXEMPTION) (AMENDMENT) (NO. 2) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQzLzIwMjZ8ZWU4MmNlMDYzMzYxNzQ1ZDU2ZGE5ZTlmYzI3MzIwMDFmYzcxNDIyYjgxZTQyZmU3ODRkNjNjM2FmYzBmODQwMQ%3D%3D"
-        },
-        {
-          "label": "P.U. (A) 445/2026 - CUSTOMS (PROVISIONAL ANTI-DUMPING DUTIES) (NO. 2) ORDER 2026 P.U. (A) 444/2026 - SALES TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) (NO. 3) ORDER 2026 P.U. (A) 443/2026 - CUSTOMS DUTIES (EXEMPTION) (AMENDMENT) (NO. 2) ORDER 2026 See All...",
+          "label": "P.U. (A) 447/2026 - MERCHANT SHIPPING (REGISTRATION AND LICENSING OF SHIPS) (AMENDMENT) REGULATIONS 2026 P.U. (A) 446/2026 - EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (EXEMPTION) ORDER 2026 P.U. (A) 445/2026 - CUSTOMS (PROVISIONAL ANTI-DUMPING DUTIES) (NO. 2) ORDER 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
         },
         {
-          "label": "APPOINTMENT OF DATE OF COMING INTO OPERATION",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTg0LzIwMjZ8YzE2MjVlOWFhYTM5NzU0NDJlNTc0NTFjOGY5YzVhNmUzYjU3ZDdiMWQyODI4MjY1MDczZWNjNDBlNGM4ZmRiMA%3D%3D"
+          "label": "NOTICE OF EXEMPTION UNDER SUBSECTION 73(1) (G GEN LABS SDN. BHD.)",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTkwLzIwMjZ8YzIzOTIxZjE5MGExNzcwMzI1ZWJiZmM4NGVlYWJjNDg2NGVhOWU2ZjM1NDk2OTRkZmYxNjliMGI4YWM2MjY5ZA%3D%3D"
         },
         {
-          "label": "APPOINTMENT UNDER SUBSECTION 6A(1A)",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTgzLzIwMjZ8YTVmYzdkNTMzZmMyODVmMjAwYTU1MGNkM2E2OWJlNGU3NmI1YjhjNDFkYmI4YWY4MTVmODg0OThmMjdlNzA0ZA%3D%3D"
+          "label": "NOTICE OF EXEMPTION UNDER SUBSECTION 73(1) (MPSG DEVELOPMENT SDN. BHD.)",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTg5LzIwMjZ8YjEzZjEyMjEyZWZjZjExYWZmMTJmM2M4NzAwNGI0MGM0ZjRhOTJiMWM2ODhkZjY5MWM4ZmY0YjVhYjMzOTJjOA%3D%3D"
         },
         {
-          "label": "APPOINTMENT OF MEMBERS OF PANELS OF THE INDUSTRIAL COURT",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTgyLzIwMjZ8YzNiYWQ1NTdiNGEzODZkY2E4N2MyYmQ4N2ZlZWEyMzgxNTdjYjE0MzgwZTA4MzZjMTUwYmNiZTIzMmU4OTVhYw%3D%3D"
+          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTg4LzIwMjZ8NzIyNjM1MDMwOGU5M2NlNWIyZTQ2OTRhNTVhNGMwZjFlMTFjZDhiNDc1YWUxYmY5M2JjM2UzYWIyNDhhN2RmMQ%3D%3D"
         },
         {
-          "label": "P.U. (B) 584/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION P.U. (B) 583/2026 - APPOINTMENT UNDER SUBSECTION 6A(1A) P.U. (B) 582/2026 - APPOINTMENT OF MEMBERS OF PANELS OF THE INDUSTRIAL COURT See All...",
+          "label": "P.U. (B) 590/2026 - NOTICE OF EXEMPTION UNDER SUBSECTION 73(1) (G GEN LABS SDN. BHD.) P.U. (B) 589/2026 - NOTICE OF EXEMPTION UNDER SUBSECTION 73(1) (MPSG DEVELOPMENT SDN. BHD.) P.U. (B) 588/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -253,15 +289,25 @@
         "25 Dec",
         "24 Dec",
         "23 Dec",
-        "There is no record to display",
+        "Amendment Act",
+        "A1803 - EDUCATION (AMENDMENT) ACT 2026",
         "P.U. (A)",
+        "P.U. (A) 446/2026 - EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (EXEMPTION) ORDER 2026",
+        "P.U. (A) 447/2026 - MERCHANT SHIPPING (REGISTRATION AND LICENSING OF SHIPS) (AMENDMENT) REGULATIONS 2026",
+        "P.U. (B)",
+        "P.U. (B) 585/2026 - DECLARATION OF LANDING PLACE (ENTRY BY SEA) (REVOCATION)",
+        "P.U. (B) 586/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 587/2026 - PRESCRIPTION OF APPROVED ROUTES AND DECLARATION OF IMMIGRATION CONTROL POSTS, LANDING PLACES, AIRPORTS AND POINTS OF ENTRY (AMENDMENT) 2026",
+        "P.U. (B) 588/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
+        "P.U. (B) 589/2026 - NOTICE OF EXEMPTION UNDER SUBSECTION 73(1) (MPSG DEVELOPMENT SDN. BHD.)",
+        "P.U. (B) 590/2026 - NOTICE OF EXEMPTION UNDER SUBSECTION 73(1) (G GEN LABS SDN. BHD.)",
         "P.U. (A) 441/2026 - STAMP DUTY (INSTRUMENT OF OPENING OF SAVINGS ACCOUNT OR CURRENT ACCOUNT) (EXEMPTION) ORDER 2026",
         "P.U. (A) 442/2026 - EXCISE DUTIES (EXEMPTION) (AMENDMENT) (NO. 3) ORDER 2026",
         "P.U. (A) 443/2026 - CUSTOMS DUTIES (EXEMPTION) (AMENDMENT) (NO. 2) ORDER 2026",
         "P.U. (A) 444/2026 - SALES TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) (NO. 3) ORDER 2026",
         "P.U. (A) 445/2026 - CUSTOMS (PROVISIONAL ANTI-DUMPING DUTIES) (NO. 2) ORDER 2026",
-        "P.U. (B)",
         "P.U. (B) 584/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
+        "There is no record to display",
         "P.U. (A) 438/2026 - INCOME TAX (DEDUCTION FOR COST OF RENOVATION AND REFURBISHMENT OF BUSINESS PREMISES OF TOURISM PROJECTS) RULES 2026",
         "P.U. (A) 439/2026 - EMPLOYMENT INSURANCE SYSTEM (COMPAUNDING OF OFFENCES) (AMENDMENT) REGULATIONS 2026",
         "P.U. (A) 440/2026 - INCOME TAX (DEDUCTION FOR EMPLOYMENT OF SENIOR CITIZEN) RULES 2026",
@@ -295,10 +341,9 @@
         "Act 888 - SOCIAL WORK PROFESSION ACT 2026",
         "Act 887 - STATISTICS ACT 2026",
         "See All...",
-        "Amendment Act",
+        "Act A1803 - EDUCATION (AMENDMENT) ACT 2026",
         "Act A1802 - CONTROL OF PADI AND RICE (AMENDMENT) ACT 2026",
         "Act A1801 - COMPETITION COMMISSION (AMENDMENT) ACT 2026",
-        "Act A1800 - COMPETITION (AMENDMENT) ACT 2026",
         "List of P.U. (A)",
         "List of P.U. (B)",
         "Top Hit (All Time)",
