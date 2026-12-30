@@ -28,6 +28,7 @@ git fetch origin claude/cool-cerf-dsfp4z && git checkout claude/cool-cerf-dsfp4z
 node src/check.js > "$SCRATCH/check.log" 2>&1     # in the background, time limit ≥ 1 hour
 ```
 
+- If the pull is blocked by record files in `data/runs/<run-id>/`, run `node src/choices.js pull`, then `npm ci`. It moves only those files to `.git/set-aside/`. Never delete them or force; on exit 4, tell the user.
 - A full run takes 15–25 minutes. Wait for the background task to finish; don't poll with sleep.
 - If the run stops before it writes `changes.json`, run `git checkout -- data/snapshots/` and then run it again.
 - `data/runs/LATEST` holds the run id, e.g. `2026-12-29_1638`.

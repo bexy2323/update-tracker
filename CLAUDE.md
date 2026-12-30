@@ -14,7 +14,7 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
 
 1. **Get up to date.**
    `git fetch origin claude/cool-cerf-dsfp4z && git checkout claude/cool-cerf-dsfp4z && git pull --ff-only origin claude/cool-cerf-dsfp4z`
-   then `npm ci`.
+   then `npm ci`. If the pull is blocked by record files in `data/runs/<run-id>/`, run `node src/choices.js pull`: it moves only those to `.git/set-aside/` and gets up to date. Never delete them or force; on exit 4, tell the user.
 
 2. **Visit every website.** Run `node src/check.js`. It visits every page, saves new
    snapshots and writes `data/runs/<run-id>/changes.json`.

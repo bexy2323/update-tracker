@@ -4,6 +4,8 @@
 //
 //   node src/choices.js check [<run-id>]
 //        get the latest choices from GitHub and show what is already decided
+//   node src/choices.js pull
+//        only get up to date with GitHub (use it when a plain "git pull" is blocked by a check's record files)
 //   node src/choices.js claim <run-id> --by cloud|office [--tam 2,3|none] [--compare 4|none] [--desktop 0,2|none]
 //        save Nik's answer to GitHub BEFORE any work starts. Numbers are the "index"
 //        shown by check. Give only the kinds he answered; indexes left out of a kind are "no".
@@ -17,6 +19,8 @@ const { spawnSync } = require('child_process');
 const ROOT = path.resolve(__dirname, '..');
 const RUNS = path.join(ROOT, 'data', 'runs');
 const BRANCH = 'claude/cool-cerf-dsfp4z';
+// The only files pull() may move out of the way, and only inside data/runs/<run-id>/
+const RECORD = /^data\/runs\/\d{4}-\d{2}-\d{2}_\d{4}\/(tracker|tax-a-minute|comparisons|desktop|choices)\.json$/;
 const KINDS = { tam: ['tax_a_minute', 'tax-a-minute.json'], compare: ['comparison', 'comparisons.json'], desktop: ['desktop', 'desktop.json'] };
 
 const read = (run, f, none) => { const p = path.join(RUNS, run, f); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : none; };
@@ -43,9 +47,51 @@ function status(run) {
 }
 module.exports = { status };
 
+// Get the latest from GitHub, fast-forward only. If uncommitted record files are in the way
+// (both chats write them), they are moved to .git/set-aside/ first. Nothing is ever deleted.
 function pull() {
-  const r = git('pull', '--ff-only', 'origin', BRANCH);
-  if (r.status !== 0) stop(4, `Could not get the latest choices from GitHub: ${(r.stderr || String(r.error || '')).trim().slice(0, 300)}`);
+  const why = (r) => (r.stderr || r.stdout || String(r.error || '')).trim().slice(0, 600);
+  const run = (...a) => { const r = git(...a); if (r.status !== 0) throw new Error(why(r)); return r.stdout; };
+  const f = git('fetch', 'origin', BRANCH);
+  if (f.status !== 0) stop(4, `Could not get the latest choices from GitHub: ${why(f)}`);
+  const target = run('rev-parse', 'FETCH_HEAD').trim();
+  const first = git('-c', 'advice.diverging=false', 'merge', '--ff-only', target);
+  if (first.status === 0) return;
+  const blocked = (msg) => stop(4, `Could not get up to date with GitHub, and nothing was changed here: ${msg}`);
+
+  if (git('merge-base', '--is-ancestor', 'HEAD', target).status !== 0) blocked(why(first)); // commits here that GitHub does not have
+  const incoming = new Set(run('diff', '--name-only', '--no-renames', '-z', 'HEAD', target).split('\0').filter(Boolean));
+  const inWay = run('status', '--porcelain', '-z', '-uall', '--no-renames').split('\0').filter(Boolean)
+    .map((l) => ({ code: l.slice(0, 2), file: l.slice(3) })).filter((x) => incoming.has(x.file));
+  // untracked; changed; changed and staged; new and staged. Anything else needs a person.
+  const other = inWay.filter((x) => !RECORD.test(x.file) || !['??', ' M', 'M ', 'A '].includes(x.code));
+  if (!inWay.length) blocked(why(first));
+  if (other.length) blocked(`these files have changes that are not saved to GitHub. Do not delete them, tell the user:\n${other.map((x) => `  ${x.file}`).join('\n')}`);
+
+  const stamp = new Date().toISOString().slice(0, 19).replace(/[-:]/g, '').replace('T', '-');
+  const aside = path.join(run('rev-parse', '--absolute-git-dir').trim(), 'set-aside', `${stamp}-${process.pid}`);
+  const moved = [];
+  try {
+    for (const x of inWay) {
+      const from = path.join(ROOT, x.file);
+      const to = path.join(aside, path.relative('data/runs', x.file));
+      fs.mkdirSync(path.dirname(to), { recursive: true });
+      fs.renameSync(from, to);
+      moved.push({ ...x, from, to });
+      if (x.code === 'A ') run('reset', '-q', '--', x.file);
+      else if (x.code !== '??') run('checkout', 'HEAD', '--', x.file);
+    }
+    run('merge', '--ff-only', target);
+  } catch (e) {
+    const lost = [];
+    for (const m of moved) {
+      try { fs.renameSync(m.to, m.from); if (/^[MA]/.test(m.code)) run('add', '--', m.file); } catch (e2) { lost.push(`  ${m.file}: ${fs.existsSync(m.to) ? `kept at ${m.to}` : 'back in place, but not staged'} (${e2.message.slice(0, 120)})`); }
+    }
+    stop(4, `Could not get up to date with GitHub: ${e.message}\n${lost.length ? `Some files could not be put back fully:\n${lost.join('\n')}` : 'The files moved out of the way were put back.'}`);
+  }
+  const text = (p) => (fs.existsSync(p) ? fs.readFileSync(p, 'utf8').replace(/\r\n/g, '\n') : null);
+  console.error(`Uncommitted record files were in the way of GitHub's version, so they were moved (not deleted):\n${moved.map((m) =>
+    `  ${m.file}\n    now at ${m.to}\n    ${text(m.from) === text(m.to) ? 'same content as GitHub' : 'DIFFERENT from GitHub: check whether it holds anything GitHub lacks'}`).join('\n')}`);
 }
 
 function claim(run, args) {
@@ -101,8 +147,9 @@ function claim(run, args) {
 
 if (require.main === module) {
   const [cmd, a, ...rest] = process.argv.slice(2);
-  if (cmd !== 'check' && cmd !== 'claim') stop(2, 'Use: check [<run-id>] | claim <run-id> --by cloud|office [--tam ..] [--compare ..] [--desktop ..]');
+  if (!['check', 'claim', 'pull'].includes(cmd)) stop(2, 'Use: pull | check [<run-id>] | claim <run-id> --by cloud|office [--tam ..] [--compare ..] [--desktop ..]');
   pull();
+  if (cmd === 'pull') return console.log('Up to date with GitHub.');
   const run = a || fs.readFileSync(path.join(RUNS, 'LATEST'), 'utf8').trim();
   if (!/^\d{4}-\d{2}-\d{2}_\d{4}$/.test(run) || !status(run)) stop(2, `No finished check called ${run}`);
   if (cmd === 'claim') claim(run, rest);
