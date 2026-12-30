@@ -1,0 +1,44 @@
+[
+  {
+    "index": 0,
+    "title": "Guidelines for Incentive Claims for Late-Life Assets (LLA) Production Sharing Contracts under the Petroleum (Income Tax) Act 1967",
+    "decision": "skipped",
+    "output_dir": "reports/tax-a-minute/2026-12-30_0921/01-guidelines-for-incentive-claims-for-late-life-assets-lla-pro",
+    "files": []
+  },
+  {
+    "index": 1,
+    "title": "P.U. (A) 450/2026 Stamp Duty (Instrument of Loan or Financing Agreement in relation to Utilisation of Excess Credit Facility by Mid-Tier Company) (Remission) Order 2026",
+    "decision": "skipped",
+    "output_dir": "reports/tax-a-minute/2026-12-30_0921/02-p-u-a-450-2026-stamp-duty-instrument-of-loan-or-financing-ag",
+    "files": [],
+    "note": "On hold by the user, 30 Dec 2026: the gazette PDF has the same wording as P.U. (A) 449/2026 (only the P.U. number differs), while the LOM list titles it \"Instrument of Loan or Financing Agreement in Foreign Currency\". The published text may be wrong."
+  },
+  {
+    "index": 2,
+    "title": "Sales Tax Policy No. 4/2026 - Sales tax refund for local traders or distributors selling machinery, spare parts and equipment to manufacturers under item 55, Schedule A, Sales Tax (Persons Exempted from Payment of Tax) Order 2018",
+    "decision": "generated",
+    "output_dir": "reports/tax-a-minute/2026-12-30_0921/03-sales-tax-policy-4-and-5-2026",
+    "files": [
+      "reports/tax-a-minute/2026-12-30_0921/03-sales-tax-policy-4-and-5-2026/Tax A Minute - Sales Tax Policy 4-2026 and 5-2026 Refund for Traders.docx"
+    ],
+    "note": "One combined Tax A Minute for Sales Tax Policy 4/2026 and 5/2026, as the user asked. Not uploaded to OneDrive."
+  },
+  {
+    "index": 3,
+    "title": "Sales Tax Policy No. 5/2026 - Sales tax refund for local traders or distributors selling to manufacturers of pharmaceutical products, animal feed, fertilisers and pesticides",
+    "decision": "generated",
+    "output_dir": "reports/tax-a-minute/2026-12-30_0921/03-sales-tax-policy-4-and-5-2026",
+    "files": [
+      "reports/tax-a-minute/2026-12-30_0921/03-sales-tax-policy-4-and-5-2026/Tax A Minute - Sales Tax Policy 4-2026 and 5-2026 Refund for Traders.docx"
+    ],
+    "note": "One combined Tax A Minute for Sales Tax Policy 4/2026 and 5/2026, as the user asked. Not uploaded to OneDrive."
+  },
+  {
+    "index": 4,
+    "title": "General Ruling (Ketetapan Umum) No. 4/2026 (Amendment) 2026 - Application for Review",
+    "decision": "skipped",
+    "output_dir": "reports/tax-a-minute/2026-12-30_0921/05-general-ruling-ketetapan-umum-no-4-2026-amendment-2026-appli",
+    "files": []
+  }
+]
