@@ -223,6 +223,7 @@ async function main() {
   fs.writeFileSync(path.join(REPORTS_DIR, `${runId}.html`), buildHtml(changes, updates) + '\n');
   await appendToLog(runId, updates);
   console.log(`Wrote reports/${runId}.md, reports/${runId}.html and reports/updates-log.xlsx (${updates.length} update(s))`);
+  if (updates.length) console.log(`Nik may answer in the cloud chat or the office chat. Before asking him: node src/choices.js check ${runId}. When he answers, before any work: node src/choices.js claim ${runId} --by cloud|office ... (CLAUDE.md, "Two chats, one set of choices").`);
 }
 
 main().catch(e => {

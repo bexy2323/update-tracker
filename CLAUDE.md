@@ -132,6 +132,16 @@ Reports are delivered in the chat of the session that runs the check. Do not sen
    with its link (e.g. "HRD Corp circulars, check manually:
    https://hrdcorp.gov.my/circulars"). Do not send email.
 
+   **Two chats, one set of choices.** The user may answer in the cloud chat or in the office chat
+   on his computer. The shared record is `data/runs/<run-id>/choices.json` on GitHub; use it so no job is done twice:
+   - **Before asking:** `node src/choices.js check <run-id>`. Ask only about what is `null`. Tell the user what was
+     already decided, and in which chat. If nothing is `null`, do not ask.
+   - **When he answers, before any work, upload or save:** `node src/choices.js claim <run-id> --by cloud`
+     (`--by office` in the office) with `--tam`, `--compare` and `--desktop`: the indexes he chose, or `none`. Give only the kinds he answered.
+   - **Exit 3:** already chosen in the other chat. Do not do that work. Tell the user, and claim only what is left.
+   - **Exit 4:** GitHub could not be reached. Do not start the work; try again, then tell the user.
+   - This also applies when he answers an old question from an earlier check. If he plainly asks for a job to be redone, redo it.
+
 8. **Offer a Tax A Minute for each ruling or guide.** Run `node src/tam.js list`.
    It prints the updates with `tax_a_minute: true`, each with an `output_dir`.
    If the list is empty, stop here. Otherwise, after the step 7 summary,

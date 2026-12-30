@@ -13,6 +13,7 @@
 // Choices made in the chat are recorded in data/runs/<run-id>/tax-a-minute.json.
 const fs = require('fs');
 const path = require('path');
+const { status } = require('./choices');
 
 const ROOT = path.resolve(__dirname, '..');
 const RUNS_DIR = path.join(ROOT, 'data', 'runs');
@@ -28,12 +29,14 @@ function list(runId) {
   const file = path.join(RUNS_DIR, runId, 'updates.json');
   if (!fs.existsSync(file)) throw new Error(`No ${path.relative(ROOT, file)}`);
   const updates = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const decided = status(runId);
   return updates
     .map((u, index) => ({ u, index }))
     .filter(({ u }) => u.tax_a_minute === true)
     .map(({ u, index }) => ({
       index,
       title: u.title,
+      already_decided: decided[index].tax_a_minute, // null = ask Nik
       source: u.source,
       publication_date: u.publication_date || 'Not stated',
       change_type: u.change_type,

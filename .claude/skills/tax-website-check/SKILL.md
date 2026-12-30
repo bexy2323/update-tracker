@@ -121,6 +121,16 @@ Record the result in `tracker.json`.
 
 ## 6. Ask, then act
 
+**Two chats, one set of choices.** The user may answer in the cloud chat or in the office chat
+on his computer. The shared record is `data/runs/<run-id>/choices.json` on GitHub; use it so no job is done twice:
+- **Before asking:** `node src/choices.js check <run-id>`. Ask only about what is `null`. Tell the user what was
+  already decided, and in which chat. If nothing is `null`, do not ask.
+- **When he answers, before any work, upload or save:** `node src/choices.js claim <run-id> --by cloud`
+  (`--by office` in the office) with `--tam`, `--compare` and `--desktop`: the indexes he chose, or `none`. Give only the kinds he answered.
+- **Exit 3:** already chosen in the other chat. Do not do that work. Tell the user, and claim only what is left.
+- **Exit 4:** GitHub could not be reached. Do not start the work; try again, then tell the user.
+- This also applies when he answers an old question from an earlier check. If he plainly asks for a job to be redone, redo it.
+
 Ask with one AskUserQuestion call holding up to 3 questions. Before asking, explain each candidate in the chat: what it is, its key points, and what changed.
 - **Tax A Minute:** only for updates with `tax_a_minute: true`.
 - **Comparison:** only for amendments and replacements whose old version you found.
