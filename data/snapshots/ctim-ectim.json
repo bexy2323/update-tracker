@@ -1,7 +1,7 @@
 {
   "check_id": "ctim-ectim",
   "url": "https://www.ctim.org.my/",
-  "fetched_at": "2026-12-29T09:30:55.324Z",
+  "fetched_at": "2026-12-30T01:29:00.922Z",
   "pages": [
     {
       "url": "https://www.ctim.org.my/",
@@ -304,15 +304,15 @@
           "href": "https://www.ctim.org.my/download?file=%2F519%2Fdc0993728a988b399d97b3933def4c82.pdf"
         },
         {
+          "label": "e-CTIM TECH-DT 109-2026 - MIDA Notices Closure of Applications for DESAC Scheme (Co-location Activity) and Green Technology Incentives (GITA & GITE).pdf",
+          "href": "https://www.ctim.org.my/"
+        },
+        {
           "label": "e-CTIM TECH-DT 108-2026 - Public Consultation on the Purchase Order and Quotation Document Stamping FAQ (D24122026).pdf",
           "href": "https://www.ctim.org.my/"
         },
         {
           "label": "e-CTIM TECH-IT 53-2026 - Service Tax Policy No. 9-2026 - Service Tax Exemption for Amusement Park or Theme Park Services Provided Together with Other.pdf",
-          "href": "https://www.ctim.org.my/"
-        },
-        {
-          "label": "e-CTIM TECH-IT 52-2026 - Service Tax Policy No. 8-2026 - Service Tax Exemption on Construction or Renovation Works Services Related To Funeral Management for Non-profit-oriented Recipients.pdf",
           "href": "https://www.ctim.org.my/"
         },
         {
@@ -365,10 +365,11 @@
         "18 December 2026",
         "eCTIM",
         "e-CTIM",
+        "e-CTIM TECH-DT 109-2026 - MIDA Notices Closure of Applications for DESAC Scheme (Co-location Activity) and Green Technology Incentives (GITA & GITE).pdf",
+        "30 December 2026",
         "e-CTIM TECH-DT 108-2026 - Public Consultation on the Purchase Order and Quotation Document Stamping FAQ (D24122026).pdf",
         "28 December 2026",
         "e-CTIM TECH-IT 53-2026 - Service Tax Policy No. 9-2026 - Service Tax Exemption for Amusement Park or Theme Park Services Provided Together with Other.pdf",
-        "e-CTIM TECH-IT 52-2026 - Service Tax Policy No. 8-2026 - Service Tax Exemption on Construction or Renovation Works Services Related To Funeral Management for Non-profit-oriented Recipients.pdf",
         "CONTACT US LOCATION MAPS PRIVACY POLICY TERMS & CONDITIONS",
         "© 2021 Chartered Tax Institute Of Malaysia. All Rights Reserved."
       ]

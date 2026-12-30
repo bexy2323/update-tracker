@@ -1,7 +1,7 @@
 {
   "check_id": "customs-prosedur",
   "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum",
-  "fetched_at": "2026-12-29T09:30:48.517Z",
+  "fetched_at": "2026-12-30T01:28:51.893Z",
   "pages": [
     {
       "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum",
@@ -142,6 +142,10 @@
         {
           "label": "Ketetapan Umum Bil 4/2026",
           "href": "https://www.customs.gov.my/images/06-prosedur/Ketetapan-Umum/Ketetapan-Umum-Bil-4-2026-Semakan-Semula-21082026.pdf"
+        },
+        {
+          "label": "Ketetapan Umum Bil 4/2026-pindaan",
+          "href": "https://www.customs.gov.my/images/06-prosedur/Ketetapan-Umum/KETETAPAN-UMUM-BIL-4-TAHUN-2026-PINDAAN-29122026.pdf"
         },
         {
           "label": "Utama",
@@ -626,12 +630,13 @@
         "Penguatkuasaan",
         "Teknologi Maklumat",
         "Pekeliling Kewangan",
-        "Terakhir Dikemaskini: 21 Ogos 2026",
+        "Terakhir Dikemaskini: 29 Disember 2026",
         "Bil Tajuk Muat Turun",
         "1. Ketetapan Umum Bil. 1/2022 - Borang​",
         "2. Ketetapan Umum Bil. 1/2020 - Semakan Semula​​",
         "3. Ketetapan Umum Bil. 2/2020 ​- Tuntutan Pulang Balik Cukai",
-        "4. Ketetapan Umum Bil.4/2026 - Permohonan Semakan Semula 2026"
+        "4. Ketetapan Umum Bil.4/2026 - Permohonan Semakan Semula 2026",
+        "a. Ketetapan Umum Bil.4/2026 - (Pindaan) Permohonan Semakan Semula 2026"
       ]
     },
     {

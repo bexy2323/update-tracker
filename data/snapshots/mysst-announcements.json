@@ -1,7 +1,7 @@
 {
   "check_id": "mysst-announcements",
   "url": "https://mysst.customs.gov.my/announcements/",
-  "fetched_at": "2026-12-29T09:30:27.067Z",
+  "fetched_at": "2026-12-30T01:27:34.717Z",
   "pages": [
     {
       "url": "https://mysst.customs.gov.my/announcements/",
@@ -14,6 +14,18 @@
         {
           "label": "16/06/2025 Frequently Asked Questions (FAQ) - (FAQ) - Transition Of Sales Tax Rate Changes 2025 More",
           "href": "https://mysst.customs.gov.my/faq-transition-of-sales-tax-rate-changes-2025/"
+        },
+        {
+          "label": "30/12/2026 Sales Tax (Persons Exempted From Payment Of Tax) (Amendment) (No. 3) Order 2026 More",
+          "href": "https://mysst.customs.gov.my/sst-orders/"
+        },
+        {
+          "label": "30/12/2026 Sales Tax Policy No. 5/2026 More",
+          "href": "https://mysst.customs.gov.my/sales-tax-policy/"
+        },
+        {
+          "label": "30/12/2026 Sales Tax Policy No. 4/2026 More",
+          "href": "https://mysst.customs.gov.my/sales-tax-policy/"
         },
         {
           "label": "24/12/2026 Guide on Sales Tax Exemption under Schedule C, Sales Tax (Persons Exempted from Payment of Tax) Order 2018 More",
@@ -34,18 +46,6 @@
         {
           "label": "17/12/2026 Service Tax Policy No. 9/2026 (Amendment No. 1) More",
           "href": "https://mysst.customs.gov.my/service-tax-policy/"
-        },
-        {
-          "label": "16/12/2026 Service Tax Policy No. 9/2026 More",
-          "href": "https://mysst.customs.gov.my/service-tax-policy/"
-        },
-        {
-          "label": "10/12/2026 Service Tax Policy No. 8/2026 More",
-          "href": "https://mysst.customs.gov.my/service-tax-policy/"
-        },
-        {
-          "label": "08/12/2026 Service Tax Policy No. 7/2026 More",
-          "href": "https://mysst.customs.gov.my/service-tax-policy/"
         }
       ],
       "lines": [
@@ -62,6 +62,10 @@
         "More",
         "16/06/2025",
         "Frequently Asked Questions (FAQ) - (FAQ) - Transition Of Sales Tax Rate Changes 2025",
+        "30/12/2026",
+        "Sales Tax (Persons Exempted From Payment Of Tax) (Amendment) (No. 3) Order 2026",
+        "Sales Tax Policy No. 5/2026",
+        "Sales Tax Policy No. 4/2026",
         "24/12/2026",
         "Guide on Sales Tax Exemption under Schedule C, Sales Tax (Persons Exempted from Payment of Tax) Order 2018",
         "23/12/2026",
@@ -70,13 +74,7 @@
         "Service Tax (Persons Exempted From Payment Of Tax) (Amendment) Order 2026",
         "17/12/2026",
         "Service Tax Policy No. 9/2026 (Amendment No. 1)",
-        "16/12/2026",
-        "Service Tax Policy No. 9/2026",
-        "10/12/2026",
-        "Service Tax Policy No. 8/2026",
-        "08/12/2026",
-        "Service Tax Policy No. 7/2026",
-        "Showing 1 to 10 of 274 entries"
+        "Showing 1 to 10 of 277 entries"
       ]
     }
   ]

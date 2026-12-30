@@ -1,0 +1,363 @@
+{
+  "run_id": "2026-12-30_0921",
+  "started_at": "2026-12-30T01:21:40.846Z",
+  "timezone": "Asia/Kuala_Lumpur",
+  "changed": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-announcements-media",
+      "section": "Home > Kenyataan Media & Pengumuman (Media Statements & Announcements)",
+      "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
+          "label": "Announcement 29 Dec 2026 TECHNICAL GUIDELINES Please be informed that Technical Guidelines: Guidelines for Incentive Claims for Late-Life Assets (LLA) Production Sharing Contracts under the Petroleum (Income Tax) Act 1967 [PITA] can now be downloaded from HASiL Official Portal. Click here to download",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMjg%3D"
+        }
+      ],
+      "removed_items": [],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-e-invoice",
+      "section": "Pautan Popular > E-Invois",
+      "url": "https://www.hasil.gov.my/en/e-invois/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 6/2027 Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 6/2027 28 Januari 2027 (Khamis) 10:00 am – 1:00 pm Webinar melalui Ms.Teams Tarikh tutup: 27 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-wp-kuala-lumpur-bil-6-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 5/2027 Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 5/2027 21 Januari 2027 (Khamis) 10:00 am – 1:00 pm Webinar melalui Ms.Teams Tarikh tutup: 20 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-wp-kuala-lumpur-bil-5-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 4/2027 Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 4/2027 19 Januari 2027 (Selasa) 10:00 am – 1:00 pm Webinar melalui Ms. Teams Tarikh tutup: 18 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-wp-kuala-lumpur-bil-4-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 3/2027 Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 3/2027 14 Januari 2027 (Khamis) 10:00 am – 1:00 pm Webinar melalui Ms. Teams Tarikh tutup: 13 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-wp-kuala-lumpur-bil-3-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 2/2027 Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 2/2027 12 Januari 2027 (Selasa) 10:00 am – 1:00 pm Webinar melalui Ms. Teams Tarikh tutup: 11 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-wp-kuala-lumpur-bil-2-2027/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/program-e-invois/",
+          "label": "Bil. 1/2027 Webinar e-Invois Anjuran HASiL WP Kuala Lumpur Bil. 1/2027 7 Januari 2027 (Khamis) 10:00 am – 1:00 pm Webinar melalui Ms. Teams Tarikh tutup: 6 Januari 2027",
+          "href": "https://www.hasil.gov.my/en/e-invois/program-e-invois/webinar-e-invois-anjuran-hasil-wp-kuala-lumpur-bil-1-2027/"
+        }
+      ],
+      "removed_items": [],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-legislation",
+      "section": "Legislation (everything)",
+      "url": "https://www.hasil.gov.my/en/perundangan/akta/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (337.49 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Garis-Panduan-Tuntutan-Insentif-Bagi-Kontrak-Perkongsian-Pengeluaran-Late-Life-Assets-di-bawah-APCP.pdf"
+        }
+      ],
+      "removed_items": [],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "Laws of Malaysia (AGC)",
+      "check_id": "lom-latest",
+      "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+      "url": "https://lom.agc.gov.my/index.php",
+      "new_items": [
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 450/2026 - STAMP DUTY (INSTRUMENT OF LOAN OR FINANCING AGREEMENT IN FOREIGN CURRENCY) (REMISSION) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDUwLzIwMjZ8YjQyZGU2ZjZkMmI5NmNiMGU0OWFhYmU2YjkxMzU5Yzg1ZTBkNzdjMWQxNjZiZGI2ZjNkODU4MDc3ZWE1NWI5ZA%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "STAMP DUTY (INSTRUMENT OF LOAN OR FINANCING AGREEMENT IN FOREIGN CURRENCY) (REMISSION) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDUwLzIwMjZ8MDBjZGU0Mzg3YTg0MTc1YWIzZmE3MTg0YTU0OWYwMmRhMTkwNGM5NDk4YjlmZjUxZDg1OGY1ZGJjODRlMDE1Yg%3D%3D"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 436/2026 - INCOME TAX (DEDUCTION FROM REMUNERATION) (AMENDMENT) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDM2LzIwMjZ8ZTYyMzk1ZjkyNmNmZDgxMjhjZDA3NjNiYTc2MTFkNzBhOTMyYjgzNTQ0MDRmOTg1YjRmOTNjMDYyZmUwMzU3MQ%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 437/2026 - INCOME TAX (ARTS, CULTURAL AND TOURISM ACTIVITIES AND SPORTS COMPETITIONS AND RECREATIONAL ACTIVITIES OF INTERNATIONAL STANDARD) (EXEMPTION) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDM3LzIwMjZ8ZDBmNmM1MWRkNmJkNjc5NzNlYzY4ZGRhOWI4Y2FlZmFkYWI5NjFlMzhhZDlmMDMyYmViM2QwYjU3MmY3OWEyYw%3D%3D"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": [],
+      "not_relevant_count": 7
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-latest-announcements",
+      "section": "Pengumuman Terkini (Latest Announcements)",
+      "url": "https://mysst.customs.gov.my/",
+      "new_items": [
+        {
+          "page": "https://mysst.customs.gov.my/",
+          "label": "30/12/2026 Sales Tax (Persons Exempted From Payment Of Tax) (Amendment) (No. 3) Order 2026 More",
+          "href": "https://mysst.customs.gov.my/sst-orders/"
+        },
+        {
+          "page": "https://mysst.customs.gov.my/",
+          "label": "30/12/2026 Sales Tax Policy No. 5/2026 More",
+          "href": "https://mysst.customs.gov.my/sales-tax-policy/"
+        },
+        {
+          "page": "https://mysst.customs.gov.my/",
+          "label": "30/12/2026 Sales Tax Policy No. 4/2026 More",
+          "href": "https://mysst.customs.gov.my/sales-tax-policy/"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://mysst.customs.gov.my/",
+          "label": "16/12/2026 Service Tax Policy No. 9/2026 More",
+          "href": "https://mysst.customs.gov.my/service-tax-policy/"
+        },
+        {
+          "page": "https://mysst.customs.gov.my/",
+          "label": "10/12/2026 Service Tax Policy No. 8/2026More",
+          "href": "https://mysst.customs.gov.my/service-tax-policy/"
+        },
+        {
+          "page": "https://mysst.customs.gov.my/",
+          "label": "08/12/2026 Service Tax Policy No. 7/2026More",
+          "href": "https://mysst.customs.gov.my/service-tax-policy/"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-announcements",
+      "section": "All announcements",
+      "url": "https://mysst.customs.gov.my/announcements/",
+      "new_items": [
+        {
+          "page": "https://mysst.customs.gov.my/announcements/",
+          "label": "30/12/2026 Sales Tax (Persons Exempted From Payment Of Tax) (Amendment) (No. 3) Order 2026 More",
+          "href": "https://mysst.customs.gov.my/sst-orders/"
+        },
+        {
+          "page": "https://mysst.customs.gov.my/announcements/",
+          "label": "30/12/2026 Sales Tax Policy No. 5/2026 More",
+          "href": "https://mysst.customs.gov.my/sales-tax-policy/"
+        },
+        {
+          "page": "https://mysst.customs.gov.my/announcements/",
+          "label": "30/12/2026 Sales Tax Policy No. 4/2026 More",
+          "href": "https://mysst.customs.gov.my/sales-tax-policy/"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://mysst.customs.gov.my/announcements/",
+          "label": "16/12/2026 Service Tax Policy No. 9/2026 More",
+          "href": "https://mysst.customs.gov.my/service-tax-policy/"
+        },
+        {
+          "page": "https://mysst.customs.gov.my/announcements/",
+          "label": "10/12/2026 Service Tax Policy No. 8/2026 More",
+          "href": "https://mysst.customs.gov.my/service-tax-policy/"
+        },
+        {
+          "page": "https://mysst.customs.gov.my/announcements/",
+          "label": "08/12/2026 Service Tax Policy No. 7/2026 More",
+          "href": "https://mysst.customs.gov.my/service-tax-policy/"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-prosedur",
+      "section": "Prosedur (left bar, Ketetapan Umum to Pekeliling Kewangan)",
+      "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum",
+      "new_items": [
+        {
+          "page": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum",
+          "label": "Ketetapan Umum Bil 4/2026-pindaan",
+          "href": "https://www.customs.gov.my/images/06-prosedur/Ketetapan-Umum/KETETAPAN-UMUM-BIL-4-TAHUN-2026-PINDAAN-29122026.pdf"
+        }
+      ],
+      "removed_items": [],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-ectim",
+      "section": "eCTIM (titles listed on the public home page; full text needs member sign-in)",
+      "url": "https://www.ctim.org.my/",
+      "new_items": [
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "e-CTIM TECH-DT 109-2026 - MIDA Notices Closure of Applications for DESAC Scheme (Co-location Activity) and Green Technology Incentives (GITA & GITE).pdf",
+          "href": "https://www.ctim.org.my/"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "e-CTIM TECH-IT 52-2026 - Service Tax Policy No. 8-2026 - Service Tax Exemption on Construction or Renovation Works Services Related To Funeral Management for Non-profit-oriented Recipients.pdf",
+          "href": "https://www.ctim.org.my/"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "MyTax portal (HASiL)",
+      "check_id": "mytax-announcements",
+      "section": "Announcement (bottom left of the site)",
+      "url": "https://mytax.hasil.gov.my/",
+      "new_items": [],
+      "removed_items": [
+        {
+          "page": "https://mytax.hasil.gov.my/",
+          "label": "Image: GetFile?bannerId=99",
+          "href": "https://mytax.hasil.gov.my/Api2/api/File/GetFile?bannerId=99",
+          "image": true
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    }
+  ],
+  "unchanged": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-myinvois-epos",
+      "section": "Pautan Popular > MyInvois e-POS",
+      "url": "https://www.hasil.gov.my/en/myinvoisepos/mengenai-myinvois-e-pos/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-return-form-filing-programme",
+      "section": "Forms > Return Form Filing Programme",
+      "url": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-download-forms",
+      "section": "Forms > Download Forms (years listed per form category)",
+      "url": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-individu/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-transfer-pricing",
+      "section": "Transfer Pricing",
+      "url": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/"
+    },
+    {
+      "source": "Ministry of Finance",
+      "check_id": "mof-news",
+      "section": "News (tax-relevant only)",
+      "url": "https://www.mof.gov.my/portal/en/news"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-pengumuman",
+      "section": "Pengumuman (Announcements)",
+      "url": "https://customs.gov.my/ms/arkib/pengumuman"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-berita-media",
+      "section": "Berita dan Media (News and Media)",
+      "url": "https://customs.gov.my/ms/arkib/liputan-media"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-dt",
+      "section": "Technical News > Direct Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-it",
+      "section": "Technical News > Indirect Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-indirect-taxation-tc-it/"
+    },
+    {
+      "source": "MySToDS (Service Tax on Digital Services)",
+      "check_id": "mystods-bulletin",
+      "section": "Bulletin Board",
+      "url": "https://mystods.customs.gov.my/"
+    },
+    {
+      "source": "Rosli Dahlan Saravana Partnership (RDS) - Tax Focus",
+      "check_id": "rds-tax-focus",
+      "section": "Tax Focus publications (for the monthly update class)",
+      "url": "https://www.rdslawpartners.com/publications/categories/tax-focus"
+    },
+    {
+      "source": "MDEC - National e-Invoicing",
+      "check_id": "mdec-einvoicing",
+      "section": "New Updates (Peppol-Ready Solution)",
+      "url": "https://mdec.my/national-einvoicing"
+    },
+    {
+      "source": "MIDA - Announcements & Media Releases",
+      "check_id": "mida-announcements",
+      "section": "Announcements & media releases (tax-relevant only)",
+      "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/"
+    }
+  ],
+  "baselined": [],
+  "needs_login": [],
+  "manual_check": [
+    {
+      "source": "HRD Corp - Circulars",
+      "check_id": "hrdcorp-circulars",
+      "section": "Circulars",
+      "url": "https://hrdcorp.gov.my/circulars",
+      "reason": ""
+    }
+  ],
+  "errors": [
+    {
+      "source": "Parliament of Malaysia - Dewan Rakyat bills",
+      "check_id": "parlimen-bills",
+      "section": "Bills (Income Tax Act and Finance Bills only)",
+      "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+      "error": "HTTP 502"
+    }
+  ],
+  "partial": [],
+  "finished_at": "2026-12-30T01:30:28.241Z"
+}

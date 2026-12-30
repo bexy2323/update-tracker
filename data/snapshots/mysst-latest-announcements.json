@@ -1,7 +1,7 @@
 {
   "check_id": "mysst-latest-announcements",
   "url": "https://mysst.customs.gov.my/",
-  "fetched_at": "2026-12-29T09:30:25.757Z",
+  "fetched_at": "2026-12-30T01:27:31.673Z",
   "pages": [
     {
       "url": "https://mysst.customs.gov.my/",
@@ -20,6 +20,18 @@
           "href": "https://mysst.customs.gov.my/faq-transition-of-sales-tax-rate-changes-2025/"
         },
         {
+          "label": "30/12/2026 Sales Tax (Persons Exempted From Payment Of Tax) (Amendment) (No. 3) Order 2026 More",
+          "href": "https://mysst.customs.gov.my/sst-orders/"
+        },
+        {
+          "label": "30/12/2026 Sales Tax Policy No. 5/2026 More",
+          "href": "https://mysst.customs.gov.my/sales-tax-policy/"
+        },
+        {
+          "label": "30/12/2026 Sales Tax Policy No. 4/2026 More",
+          "href": "https://mysst.customs.gov.my/sales-tax-policy/"
+        },
+        {
           "label": "24/12/2026 Guide on Sales Tax Exemption under Schedule C, Sales Tax (Persons Exempted from Payment of Tax) Order 2018 More",
           "href": "https://mysst.customs.gov.my/specific-guides/"
         },
@@ -32,23 +44,11 @@
           "href": "https://mysst.customs.gov.my/sst-orders/"
         },
         {
-          "label": "23/12/2026 Service Tax (Persons Exempted From Payment Of Tax) (Amendment) Order 2026 More",
+          "label": "23/12/2026 Service Tax (Persons Exempted From Payment Of Tax) (Amendment) Order 2026More",
           "href": "https://mysst.customs.gov.my/sst-orders/"
         },
         {
-          "label": "17/12/2026 Service Tax Policy No. 9/2026 (Amendment No. 1) More",
-          "href": "https://mysst.customs.gov.my/service-tax-policy/"
-        },
-        {
-          "label": "16/12/2026 Service Tax Policy No. 9/2026 More",
-          "href": "https://mysst.customs.gov.my/service-tax-policy/"
-        },
-        {
-          "label": "10/12/2026 Service Tax Policy No. 8/2026More",
-          "href": "https://mysst.customs.gov.my/service-tax-policy/"
-        },
-        {
-          "label": "08/12/2026 Service Tax Policy No. 7/2026More",
+          "label": "17/12/2026 Service Tax Policy No. 9/2026 (Amendment No. 1)More",
           "href": "https://mysst.customs.gov.my/service-tax-policy/"
         },
         {
@@ -105,16 +105,15 @@
         "More",
         "16/06/2025",
         "Frequently Asked Questions (FAQ) - (FAQ) - Transition Of Sales Tax Rate Changes 2025",
+        "30/12/2026",
+        "Sales Tax (Persons Exempted From Payment Of Tax) (Amendment) (No. 3) Order 2026",
+        "Sales Tax Policy No. 5/2026",
+        "Sales Tax Policy No. 4/2026",
         "24/12/2026",
         "Guide on Sales Tax Exemption under Schedule C, Sales Tax (Persons Exempted from Payment of Tax) Order 2018",
         "23/12/2026",
         "Service Tax (Amendment) Regulations 2026",
         "Service Tax (Rate Of Tax) (Amendment) (No. 2) Order 2026",
-        "Service Tax (Persons Exempted From Payment Of Tax) (Amendment) Order 2026",
-        "17/12/2026",
-        "Service Tax Policy No. 9/2026 (Amendment No. 1)",
-        "16/12/2026",
-        "Service Tax Policy No. 9/2026",
         "WELCOME TO THE",
         "Official Website",
         "Malaysia Sales & Service Tax",

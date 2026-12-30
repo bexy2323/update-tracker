@@ -1,12 +1,16 @@
 {
   "check_id": "hasil-announcements-media",
   "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
-  "fetched_at": "2026-12-29T09:26:28.456Z",
+  "fetched_at": "2026-12-30T01:21:50.533Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
       "title": "Pengumuman & Kenyataan Media",
       "items": [
+        {
+          "label": "Announcement 29 Dec 2026 TECHNICAL GUIDELINES Please be informed that Technical Guidelines: Guidelines for Incentive Claims for Late-Life Assets (LLA) Production Sharing Contracts under the Petroleum (Income Tax) Act 1967 [PITA] can now be downloaded from HASiL Official Portal. Click here to download",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMjg%3D"
+        },
         {
           "label": "Announcement 29 Dec 2026 TECHNICAL GUIDELINES Please be informed that Technical Guidelines: Guidelines for Approval by the Director General of Inland Revenue Under Subsection 44(6) of the Income Tax Act 1967 for Institutions/Organisations/Funds can now be downloaded from HASiL Official Portal. Click here to download",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMjc%3D"
@@ -104,7 +108,7 @@
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMTI%3D"
         },
         {
-          "label": "Announcement 06 Oct 2026 TECHNICAL GUIDELINES Please be informed that Technical Guidelines: Guidelines on the Imposition of Stamp Duty on Service Agreement Instruments can now be downloaded from HASiL Official Portal. Click here to download",
+          "label": "Announcement 06 Oct 2026 Technical Guidelines Please be informed that Technical Guidelines: Guidelines on the Imposition of Stamp Duty on Service Agreement Instruments can now be downloaded from HASiL Official Portal. Click here to download",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMTA%3D"
         },
         {
@@ -482,6 +486,7 @@
         "Announcement",
         "29 Dec 2026",
         "TECHNICAL GUIDELINES",
+        "Please be informed that Technical Guidelines: Guidelines for Incentive Claims for Late-Life Assets (LLA) Production Sharing Contracts under the Petroleum (Income Tax) Act 1967 [PITA] can now be downloaded from HASiL Official Portal. Click here to download",
         "Please be informed that Technical Guidelines: Guidelines for Approval by the Director General of Inland Revenue Under Subsection 44(6) of the Income Tax Act 1967 for Institutions/Organisations/Funds can now be downloaded from HASiL Official Portal. Click here to download",
         "28 Dec 2026",
         "PUBLIC RULING NO. 8/2026",
@@ -547,9 +552,7 @@
         "LEBIH 5,600 PESERTA DAFTAR SEMINAR PERCUKAIAN KEBANGSAAN (BELANJAWAN 2027) ANJURAN HASIL",
         "CYBERJAYA, 15 OKTOBER 2026 – Lebih 5,600 peserta telah mendaftar untuk menyertai Seminar Percukaian Kebangsaan (SPK) 2026 anjuran Lembaga Hasil Dalam Negeri Malaysia (HASiL), yang dianjurkan secara dalam talian dalam dua siri. Siri Pertama berlangsung pada 14 Oktober 2026, manakala Siri Kedua dijadualkan pada 21 Oktober 2026. Click here to download",
         "09 Oct 2026",
-        "Please be informed that the HASiL Official Portal, MyTax, e-Filing, MyInvois (Portal, Mobile Application, API and MyInvois e-POS) and ezHasil Services will experience temporary service disruption due to scheduled maintenance as follows: Start Date/Time: 9 October 2026 (Friday) / 10.00 p.m. End Date/Time: 10 October 2026 (Saturday) / 3.00 a.m. We apologise for any inconvenience…",
-        "06 Oct 2026",
-        "Please be informed that Technical Guidelines: Guidelines on the Imposition of Stamp Duty on Service Agreement Instruments can now be downloaded from HASiL Official Portal. Click here to download"
+        "Please be informed that the HASiL Official Portal, MyTax, e-Filing, MyInvois (Portal, Mobile Application, API and MyInvois e-POS) and ezHasil Services will experience temporary service disruption due to scheduled maintenance as follows: Start Date/Time: 9 October 2026 (Friday) / 10.00 p.m. End Date/Time: 10 October 2026 (Saturday) / 3.00 a.m. We apologise for any inconvenience…"
       ]
     }
   ]

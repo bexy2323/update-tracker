@@ -1,17 +1,12 @@
 {
   "check_id": "mytax-announcements",
   "url": "https://mytax.hasil.gov.my/",
-  "fetched_at": "2026-12-29T09:31:41.819Z",
+  "fetched_at": "2026-12-30T01:30:22.863Z",
   "pages": [
     {
       "url": "https://mytax.hasil.gov.my/",
       "title": "MyTax",
       "items": [
-        {
-          "label": "Image: GetFile?bannerId=99",
-          "href": "https://mytax.hasil.gov.my/Api2/api/File/GetFile?bannerId=99",
-          "image": true
-        },
         {
           "label": "Image: GetFile?bannerId=96",
           "href": "https://mytax.hasil.gov.my/Api2/api/File/GetFile?bannerId=96",
