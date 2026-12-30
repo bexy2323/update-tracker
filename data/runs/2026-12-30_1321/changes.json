@@ -1,0 +1,304 @@
+{
+  "run_id": "2026-12-30_1321",
+  "started_at": "2026-12-30T05:21:38.187Z",
+  "timezone": "Asia/Kuala_Lumpur",
+  "changed": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-e-invoice",
+      "section": "Pautan Popular > E-Invois",
+      "url": "https://www.hasil.gov.my/en/e-invois/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/rujukan-pelaksanaan-e-invois/soalan-lazim/",
+          "label": "General Frequently Asked Questions Updated Download (2.44 MB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm-e-invoice-general-faqs.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "E-Invoice Modern, Efficient, Transparent And User-Friendly Tax Ecosystem",
+          "href": "https://www.mynewshub.tv/2026/10/e-invois-ekosistem-percukaian-moden-cekap-telus-dan-mesra-pengguna/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "MyInvois e-POS Helps Merchants",
+          "href": "https://makkalosai.com.my/2026/09/24/%E0%AE%9A%E0%AE%BF%E0%AE%B1%E0%AF%81-%E0%AE%B5%E0%AE%A3%E0%AE%BF%E0%AE%95%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81-%E0%AE%95%E0%AF%88%E0%AE%95%E0%AF%8A%E0%AE%9F/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "PKPS e-Invoice provides opportunity to correct mistakes, improve compliance",
+          "href": "https://www.utusanborneo.com.my/2026/08/17/pkps-e-invois-beri-peluang-perbetul-kesilapan-tingkat-pematuhan"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "MyInvois e-POS Helps SMEs Go Digital At No Cost (428.83 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260528_artikel-malaysia-tribune_myinvois-e-pos-bantu-pmks-beralih-ke-sistem-digital-tanpa-kos.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "MyInvois e-Pos : Free Platform for SMEs (508.13 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260511_-nanyang-siang-pau_myinvois-e-pos-platform-percuma-untuk-pmks_printed.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "MyInvois e-Pos : Free Platform for SMEs (480.64 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260511_nanyang-siang-pau_myinvois-e-pos-platform-percuma-untuk-pmks_online.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "MyInvois e-Pos : Free Platform for SMEs (383.56 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260420_sin-chew-online_myinvois-e-pos-platform-percuma-untuk-pmks-20-april-2026.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "MyInvois e-Pos : Free Platform for SMEs (497.46 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260420_guang-ming-daily_myinvois-e-pos-platform-percuma-untuk-pmks-20-april-2026.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "MyInvois e-Pos : Free Platform for SMEs (282.50 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260416_sin-chew_myinvois-e-pos-platform-percuma-untuk-pmks.pdf"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/rujukan-pelaksanaan-e-invois/soalan-lazim/",
+          "label": "General Frequently Asked Questions Updated Download (2.52 MB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/lhdnm-e-invoice-general-faqs.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "E-Invois Ekosistem Percukaian Moden, Cekap, Telus Dan Mesra Pengguna",
+          "href": "https://www.mynewshub.tv/2026/10/e-invois-ekosistem-percukaian-moden-cekap-telus-dan-mesra-pengguna/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "MyInvois e-POS Membantu Peniaga",
+          "href": "https://makkalosai.com.my/2026/09/24/%E0%AE%9A%E0%AE%BF%E0%AE%B1%E0%AF%81-%E0%AE%B5%E0%AE%A3%E0%AE%BF%E0%AE%95%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81-%E0%AE%95%E0%AF%88%E0%AE%95%E0%AF%8A%E0%AE%9F/"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "PKPS e-Invois beri peluang perbetul kesilapan, tingkat pematuhan",
+          "href": "https://www.utusanborneo.com.my/2026/08/17/pkps-e-invois-beri-peluang-perbetul-kesilapan-tingkat-pematuhan"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "MyInvois e-POS Bantu PMKS Beralih Ke Sistem Digital Tanpa Kos (428.83 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260528_artikel-malaysia-tribune_myinvois-e-pos-bantu-pmks-beralih-ke-sistem-digital-tanpa-kos.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "MyInvois e-Pos : Platform Percuma untuk PMKS (508.13 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260511_-nanyang-siang-pau_myinvois-e-pos-platform-percuma-untuk-pmks_printed.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "MyInvois e-Pos : Platform Percuma untuk PMKS (480.64 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260511_nanyang-siang-pau_myinvois-e-pos-platform-percuma-untuk-pmks_online.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "MyInvois e-Pos : Platform Percuma untuk PMKS (383.56 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260420_sin-chew-online_myinvois-e-pos-platform-percuma-untuk-pmks-20-april-2026.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "MyInvois e-Pos : Platform Percuma untuk PMKS (497.46 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260420_guang-ming-daily_myinvois-e-pos-platform-percuma-untuk-pmks-20-april-2026.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/e-invois/komunikasi-dan-hebahan/artikel-berita-penerbitan/",
+          "label": "MyInvois e-Pos : Platform Percuma untuk PMKS (282.50 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/20260416_sin-chew_myinvois-e-pos-platform-percuma-untuk-pmks.pdf"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-return-form-filing-programme",
+      "section": "Forms > Return Form Filing Programme",
+      "url": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata/",
+          "label": "Return Form (RF) Filing Programme For The Year 2027 Download (585.09 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/RF-Filing-Programme-For-2027.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/borang/program-memfail-penyata-cukai-tokokan/",
+          "label": "New page: Program Memfail Penyata Cukai Tokokan",
+          "href": "https://www.hasil.gov.my/en/borang/program-memfail-penyata-cukai-tokokan/"
+        }
+      ],
+      "removed_items": [],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-legislation",
+      "section": "Legislation (everything)",
+      "url": "https://www.hasil.gov.my/en/perundangan/akta/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (380.39 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Garis-Panduan-Tuntutan-Insentif-Bagi-Kontrak-Perkongsian-Pengeluaran-Late-Life-Assets-di-bawah-APCP.pdf"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/garis-panduan/",
+          "label": "Guidelines (337.49 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/Garis-Panduan-Tuntutan-Insentif-Bagi-Kontrak-Perkongsian-Pengeluaran-Late-Life-Assets-di-bawah-APCP.pdf"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    }
+  ],
+  "unchanged": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-announcements-media",
+      "section": "Home > Kenyataan Media & Pengumuman (Media Statements & Announcements)",
+      "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-myinvois-epos",
+      "section": "Pautan Popular > MyInvois e-POS",
+      "url": "https://www.hasil.gov.my/en/myinvoisepos/mengenai-myinvois-e-pos/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-download-forms",
+      "section": "Forms > Download Forms (years listed per form category)",
+      "url": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-individu/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-transfer-pricing",
+      "section": "Transfer Pricing",
+      "url": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/"
+    },
+    {
+      "source": "Laws of Malaysia (AGC)",
+      "check_id": "lom-latest",
+      "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+      "url": "https://lom.agc.gov.my/index.php"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-latest-announcements",
+      "section": "Pengumuman Terkini (Latest Announcements)",
+      "url": "https://mysst.customs.gov.my/"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-announcements",
+      "section": "All announcements",
+      "url": "https://mysst.customs.gov.my/announcements/"
+    },
+    {
+      "source": "Ministry of Finance",
+      "check_id": "mof-news",
+      "section": "News (tax-relevant only)",
+      "url": "https://www.mof.gov.my/portal/en/news"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-pengumuman",
+      "section": "Pengumuman (Announcements)",
+      "url": "https://customs.gov.my/ms/arkib/pengumuman"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-berita-media",
+      "section": "Berita dan Media (News and Media)",
+      "url": "https://customs.gov.my/ms/arkib/liputan-media"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-prosedur",
+      "section": "Prosedur (left bar, Ketetapan Umum to Pekeliling Kewangan)",
+      "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-dt",
+      "section": "Technical News > Direct Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-it",
+      "section": "Technical News > Indirect Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-indirect-taxation-tc-it/"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-ectim",
+      "section": "eCTIM (titles listed on the public home page; full text needs member sign-in)",
+      "url": "https://www.ctim.org.my/"
+    },
+    {
+      "source": "MySToDS (Service Tax on Digital Services)",
+      "check_id": "mystods-bulletin",
+      "section": "Bulletin Board",
+      "url": "https://mystods.customs.gov.my/"
+    },
+    {
+      "source": "Rosli Dahlan Saravana Partnership (RDS) - Tax Focus",
+      "check_id": "rds-tax-focus",
+      "section": "Tax Focus publications (for the monthly update class)",
+      "url": "https://www.rdslawpartners.com/publications/categories/tax-focus"
+    },
+    {
+      "source": "MyTax portal (HASiL)",
+      "check_id": "mytax-announcements",
+      "section": "Announcement (bottom left of the site)",
+      "url": "https://mytax.hasil.gov.my/"
+    },
+    {
+      "source": "MIDA - Announcements & Media Releases",
+      "check_id": "mida-announcements",
+      "section": "Announcements & media releases (tax-relevant only)",
+      "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/"
+    }
+  ],
+  "baselined": [],
+  "needs_login": [],
+  "manual_check": [
+    {
+      "source": "HRD Corp - Circulars",
+      "check_id": "hrdcorp-circulars",
+      "section": "Circulars",
+      "url": "https://hrdcorp.gov.my/circulars",
+      "reason": ""
+    }
+  ],
+  "errors": [
+    {
+      "source": "Parliament of Malaysia - Dewan Rakyat bills",
+      "check_id": "parlimen-bills",
+      "section": "Bills (Income Tax Act and Finance Bills only)",
+      "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+      "error": "HTTP 502"
+    },
+    {
+      "source": "MDEC - National e-Invoicing",
+      "check_id": "mdec-einvoicing",
+      "section": "New Updates (Peppol-Ready Solution)",
+      "url": "https://mdec.my/national-einvoicing",
+      "error": "HTTP 503"
+    }
+  ],
+  "partial": [],
+  "finished_at": "2026-12-30T05:30:57.578Z"
+}

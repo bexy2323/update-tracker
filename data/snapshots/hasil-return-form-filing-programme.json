@@ -1,12 +1,16 @@
 {
   "check_id": "hasil-return-form-filing-programme",
   "url": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata/",
-  "fetched_at": "2026-12-30T01:24:01.147Z",
+  "fetched_at": "2026-12-30T05:24:01.753Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata/",
       "title": "Program Memfail Borang Nyata",
       "items": [
+        {
+          "label": "Return Form (RF) Filing Programme For The Year 2027 Download (585.09 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/RF-Filing-Programme-For-2027.pdf"
+        },
         {
           "label": "Return Form (RF) Filing Programme For The Year 2026 Download (434.89 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/rf-filing-programme-for-2026.pdf"
@@ -36,10 +40,10 @@
         "Skip to content",
         "Form",
         "Return Form (RF) Filing Programme",
-        "BN Filing Programme for Year 2027",
-        "Coming Soon",
-        "Return Form (RF) Filing Programme For The Year 2026",
+        "Return Form (RF) Filing Programme For The Year 2027",
         "Download",
+        "(585.09 KB)",
+        "Return Form (RF) Filing Programme For The Year 2026",
         "(434.89 KB)",
         "Return Form (RF) Filing Programme For The Year 2025",
         "(360.54 KB)",
@@ -189,6 +193,29 @@
         "Expand All",
         "Labuan Entity",
         "Document Submission Guide Notes As Defined Under Section 82B Through MITRS"
+      ]
+    },
+    {
+      "url": "https://www.hasil.gov.my/en/borang/program-memfail-penyata-cukai-tokokan/",
+      "title": "Program Memfail Penyata Cukai Tokokan",
+      "items": [
+        {
+          "label": "Expand All Top-Up Tax Return Filing Programme For Reporting Financial Years 2025 & 2026 DTT Return & MTT Return Submission Date Top-Up Tax Return Submission Guide Notes",
+          "href": "https://www.hasil.gov.my/en/borang/program-memfail-penyata-cukai-tokokan/"
+        },
+        {
+          "label": "mytax.hasil.gov.my",
+          "href": "https://mytax.hasil.gov.my/"
+        }
+      ],
+      "lines": [
+        "Skip to content",
+        "Form",
+        "Top-up Tax Return Filing Programme",
+        "Expand All",
+        "Top-Up Tax Return Filing Programme For Reporting Financial Years 2025 & 2026",
+        "DTT Return & MTT Return Submission Date",
+        "Top-Up Tax Return Submission Guide Notes"
       ]
     },
     {

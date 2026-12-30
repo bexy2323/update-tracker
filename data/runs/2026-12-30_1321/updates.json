@@ -1,0 +1,26 @@
+[
+  {
+    "source": "HASiL (Inland Revenue Board)",
+    "section": "Forms > Return Form Filing Programme",
+    "title": "Return Form (RF) Filing Programme For The Year 2027",
+    "publication_date": "30/12/2026",
+    "change_type": "new",
+    "summary": "HASiL's filing programme for return forms due in 2027 (YA 2026 for individuals and employers, YA 2027 for companies and other entities). Due dates follow the same pattern as 2026: Form E by 31 March 2027, Form BE by 30 April 2027 and Form B/P by 30 June 2027, each with a 15-day e-Filing grace period, and 7 months after the accounting period end for companies and other entities. Compared with the 2026 programme: tax agents must use TAeF version 3.0; e-Filing for Forms C and PT opens on 1 April 2027 (1 May in 2026); Labuan references now cite ACAPL instead of LBATA; and employers may now upload C.P.8D particulars in Microsoft Excel as well as txt, from 1 January 2027 until 25 February 2027.",
+    "replaces": "Return Form (RF) Filing Programme For The Year 2026",
+    "replaces_link": "https://www.hasil.gov.my/wp-content/uploads/rf-filing-programme-for-2026.pdf",
+    "link": "https://www.hasil.gov.my/wp-content/uploads/RF-Filing-Programme-For-2027.pdf",
+    "tax_a_minute": false
+  },
+  {
+    "source": "HASiL (Inland Revenue Board)",
+    "section": "Forms > Return Form Filing Programme",
+    "title": "Top-up Tax Return Filing Programme for Reporting Financial Years 2025 and 2026 (Global Minimum Tax)",
+    "publication_date": "30/12/2026",
+    "change_type": "new",
+    "summary": "New HASiL page setting the filing programme for the Domestic Top-up Tax (DTT) Return and Multinational Top-up Tax (MTT) Return under Part XI ITA for constituent entities of MNE groups with consolidated revenue of EUR 750 million or more. Returns and payment are due 18 months after the end of the first (transition) reporting financial year, then 15 months for later years. e-GMT on the MyTax portal opens on 1 March 2027 for reporting FY2025 and 1 May 2027 for FY2026; tax agents file through TAeF 3.0. The DTT and MTT returns and explanatory notes can be downloaded for reference from 1 January 2027; working papers must be kept for seven years.",
+    "replaces": "",
+    "replaces_link": "",
+    "link": "https://www.hasil.gov.my/en/borang/program-memfail-penyata-cukai-tokokan/",
+    "tax_a_minute": false
+  }
+]

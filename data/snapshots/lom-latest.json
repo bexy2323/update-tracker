@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-30T01:27:20.036Z",
+  "fetched_at": "2026-12-30T05:27:27.611Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -202,6 +202,10 @@
         {
           "label": "FEDERAL CONSTITUTION",
           "href": "https://lom.agc.gov.my/federal-constitution.php"
+        },
+        {
+          "label": "P.U. (A) 440/2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQwLzIwMjZ8NmIzMTZjNTNmNWM3M2Y3NGVlZDZlMzQ5MzhhZjRlMGNjODZiN2IzZDdjNDJhMjUwZjYxNzIwNjQ5MjVjMGZmZA%3D%3D"
         }
       ],
       "lines": [
