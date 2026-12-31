@@ -1,7 +1,7 @@
 {
   "check_id": "mof-news",
   "url": "https://www.mof.gov.my/portal/en/news",
-  "fetched_at": "2026-12-30T08:44:41.254Z",
+  "fetched_at": "2026-12-31T01:28:06.715Z",
   "pages": [
     {
       "url": "https://www.mof.gov.my/portal/en/news",
@@ -22,6 +22,14 @@
         {
           "label": "fas fa-sitemap",
           "href": "https://www.mof.gov.my/portal/en/site-map"
+        },
+        {
+          "label": "Prices Of RON97, RON95 Without Subsidies And Diesel Unchanged Until Jan 6 Press Citations 30 December 2026",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/prices-of-ron97-ron95-without-subsidies-and-diesel-unchanged-until-jan-6"
+        },
+        {
+          "label": "Prices Of RON97, RON95 Without Subsidies And Diesel Unchanged Until Jan 6",
+          "href": "https://www.mof.gov.my/portal/en/news/press-citations/prices-of-ron97-ron95-without-subsidies-and-diesel-unchanged-until-jan-6"
         },
         {
           "label": "Retail Prices Of RON97, RON95, Unsubsidised Diesel Remain Unchanged Until Dec 30 Press Citations 23 December 2026",
@@ -62,14 +70,6 @@
         {
           "label": "Johan Merican Appointed Finance Minister -- PM Anwar",
           "href": "https://www.mof.gov.my/portal/en/news/press-citations/johan-merican-appointed-finance-minister-pm-anwar"
-        },
-        {
-          "label": "IMF Staff Completes The 2027 Article IV Mission To Malaysia Photos 18 December 2026",
-          "href": "https://www.mof.gov.my/portal/en/news/photos/imf-staff-completes-the-2027-article-iv-mission-to-malaysia"
-        },
-        {
-          "label": "IMF Staff Completes The 2027 Article IV Mission To Malaysia",
-          "href": "https://www.mof.gov.my/portal/en/news/photos/imf-staff-completes-the-2027-article-iv-mission-to-malaysia"
         },
         {
           "label": "Press Release",
@@ -182,8 +182,10 @@
         "fas fa-sitemap",
         "Site Map",
         "NEWS & MEDIA",
-        "Retail Prices Of RON97, RON95, Unsubsidised Diesel Remain Unchanged Until Dec 30",
+        "Prices Of RON97, RON95 Without Subsidies And Diesel Unchanged Until Jan 6",
         "Press Citations",
+        "30 December 2026",
+        "Retail Prices Of RON97, RON95, Unsubsidised Diesel Remain Unchanged Until Dec 30",
         "23 December 2026",
         "Johan Mahmood Merican Committed To Continuing MADANI Economic Reform Agenda",
         "22 December 2026",
@@ -191,10 +193,8 @@
         "Johan Mahmood As Finance Minister Brings Extensive Fiscal Management Experience Into Cabinet",
         "21 December 2026",
         "Johan Merican Appointed Finance Minister -- PM Anwar",
-        "IMF Staff Completes The 2027 Article IV Mission To Malaysia",
-        "Photos",
-        "18 December 2026",
         "Press Release",
+        "Photos",
         "Videos",
         "Speech",
         "ASEAN 2025",

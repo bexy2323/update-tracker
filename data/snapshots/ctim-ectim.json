@@ -1,7 +1,7 @@
 {
   "check_id": "ctim-ectim",
   "url": "https://www.ctim.org.my/",
-  "fetched_at": "2026-12-30T08:46:07.342Z",
+  "fetched_at": "2026-12-31T01:29:37.014Z",
   "pages": [
     {
       "url": "https://www.ctim.org.my/",
@@ -292,6 +292,10 @@
           "href": "https://www.ctim.org.my/membership-application/"
         },
         {
+          "label": "RMCD - FAQs - Aged Person Care Services (29122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F2123%2F3236f25d4627ca5ee0920459e3cb9036.pdf"
+        },
+        {
           "label": "HASiL - Public Ruling No. 7/2026 - Appeal Against an Assessment and Application for Relief (24122026)",
           "href": "https://www.ctim.org.my/download?file=%2F14%2Ff35b8897d537fc77720e2d37d6775b11.pdf"
         },
@@ -300,8 +304,8 @@
           "href": "https://www.ctim.org.my/download?file=%2F14%2F40d671fc948c67da487b375a56121b06.pdf"
         },
         {
-          "label": "RMCD - Guide on Sales Tax Exemption under Schedule C of the Sales Tax (Persons Exempted from Payment of Tax) Order 2018 (18122026)",
-          "href": "https://www.ctim.org.my/download?file=%2F519%2Fdc0993728a988b399d97b3933def4c82.pdf"
+          "label": "e-CTIM TECH-DT 110-2026 - Stamp Duty (Instrument of Loan or Financing Agreement in relation to Companies Within the Same Group) (Remission) Order 2026 [P.U. (A) 458-2026].pdf",
+          "href": "https://www.ctim.org.my/"
         },
         {
           "label": "e-CTIM TECH-DT 109-2026 - MIDA Notices Closure of Applications for DESAC Scheme (Co-location Activity) and Green Technology Incentives (GITA & GITE).pdf",
@@ -309,10 +313,6 @@
         },
         {
           "label": "e-CTIM TECH-DT 108-2026 - Public Consultation on the Purchase Order and Quotation Document Stamping FAQ (D24122026).pdf",
-          "href": "https://www.ctim.org.my/"
-        },
-        {
-          "label": "e-CTIM TECH-IT 53-2026 - Service Tax Policy No. 9-2026 - Service Tax Exemption for Amusement Park or Theme Park Services Provided Together with Other.pdf",
           "href": "https://www.ctim.org.my/"
         },
         {
@@ -355,21 +355,22 @@
         "Other professional or academic qualifications recognised by CTIM",
         "APPLY",
         "TECHNICAL NEWS",
+        "Service Tax 2018",
+        "RMCD - FAQs - Aged Person Care Services (29122026)",
+        "29 December 2026",
         "Technical Developments - Direct Taxation",
         "HASiL - Public Ruling No. 7/2026 - Appeal Against an Assessment and Application for Relief (24122026)",
         "24 December 2026",
         "HASiL - Guidelines on Advance Rulings (21122026)",
         "21 December 2026",
-        "SALES TAX 2018",
-        "RMCD - Guide on Sales Tax Exemption under Schedule C of the Sales Tax (Persons Exempted from Payment of Tax) Order 2018 (18122026)",
-        "18 December 2026",
         "eCTIM",
         "e-CTIM",
+        "e-CTIM TECH-DT 110-2026 - Stamp Duty (Instrument of Loan or Financing Agreement in relation to Companies Within the Same Group) (Remission) Order 2026 [P.U. (A) 458-2026].pdf",
+        "31 December 2026",
         "e-CTIM TECH-DT 109-2026 - MIDA Notices Closure of Applications for DESAC Scheme (Co-location Activity) and Green Technology Incentives (GITA & GITE).pdf",
         "30 December 2026",
         "e-CTIM TECH-DT 108-2026 - Public Consultation on the Purchase Order and Quotation Document Stamping FAQ (D24122026).pdf",
         "28 December 2026",
-        "e-CTIM TECH-IT 53-2026 - Service Tax Policy No. 9-2026 - Service Tax Exemption for Amusement Park or Theme Park Services Provided Together with Other.pdf",
         "CONTACT US LOCATION MAPS PRIVACY POLICY TERMS & CONDITIONS",
         "© 2021 Chartered Tax Institute Of Malaysia. All Rights Reserved."
       ]
