@@ -1,0 +1,353 @@
+{
+  "run_id": "2026-12-31_1321",
+  "started_at": "2026-12-31T05:21:43.541Z",
+  "timezone": "Asia/Kuala_Lumpur",
+  "changed": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-download-forms",
+      "section": "Forms > Download Forms (years listed per form category)",
+      "url": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-individu/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-majikan/",
+          "label": "| Employer e-E 2026 (Starting 1 March 2027) e-Data Praisi / e-CP8D Employers are required to furnish Form E (e-E) and C.P.8D via online. Tax agents are required to submit Form e-E through TAeF via MyTax Portal. Samples of Form E, C.P.8D Information Layout and related references are as below: Sample of Form E 2026 Sample of Form EA and EC C.P.8D Information Layout C.P.8D Format (For submission in t",
+          "href": "https://mytax.hasil.gov.my/%22"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-majikan/",
+          "label": "| Employer e-E 2025 e-Data Praisi / e-CP8D With effect from Year of Remuneration 2023, employer of all categories is mandatory to submit Form E (e-E) and C.P.8D via online. Tax agents are required to submit Form e-E through Tax Agent e-Filing System (TAeF) version 2.0 via MyTax Portal: https://mytax.hasil.gov.my/ Samples of Form E, C.P.8D and related references are as below: Sample of Form E 2025 ",
+          "href": "https://mytax.hasil.gov.my/"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [
+        {
+          "form": "Muat Turun Borang Majikan",
+          "new_years": [
+            2026
+          ],
+          "previous_years": [
+            2025,
+            2024,
+            2023,
+            2022,
+            2021,
+            2020,
+            2019,
+            2018,
+            2017,
+            2016,
+            2015,
+            2014,
+            2013,
+            2012,
+            2011,
+            2010,
+            2009,
+            2008,
+            2007,
+            2006,
+            2005,
+            2004,
+            2003,
+            2001
+          ]
+        }
+      ],
+      "new_forms": []
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-latest-announcements",
+      "section": "Pengumuman Terkini (Latest Announcements)",
+      "url": "https://mysst.customs.gov.my/",
+      "new_items": [
+        {
+          "page": "https://mysst.customs.gov.my/",
+          "label": "31/12/2026 Guide on Aged Care Person Services More",
+          "href": "https://mysst.customs.gov.my/industry-guides/"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://mysst.customs.gov.my/",
+          "label": "23/12/2026 Service Tax (Persons Exempted From Payment Of Tax) (Amendment) Order 2026More",
+          "href": "https://mysst.customs.gov.my/sst-orders/"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-announcements",
+      "section": "All announcements",
+      "url": "https://mysst.customs.gov.my/announcements/",
+      "new_items": [
+        {
+          "page": "https://mysst.customs.gov.my/announcements/",
+          "label": "31/12/2026 Guide on Aged Care Person Services More",
+          "href": "https://mysst.customs.gov.my/industry-guides/"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://mysst.customs.gov.my/announcements/",
+          "label": "23/12/2026 Service Tax (Persons Exempted From Payment Of Tax) (Amendment) Order 2026 More",
+          "href": "https://mysst.customs.gov.my/sst-orders/"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-dt",
+      "section": "Technical News > Direct Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/",
+      "new_items": [
+        {
+          "page": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/",
+          "label": "28/12/2026 - HASiL - Operational Guidelines - Submission of Estimated Tax Payable under Section 107C of the Income Tax Act 1967 (ITA) (28122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2Ff5fdee70d7e93729d4fdc77eec269906.pdf"
+        },
+        {
+          "page": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/",
+          "label": "28/12/2026 - HASiL - Guidelines for Incentive Claims for Late-Life Assets (LLA) Production Sharing Contracts under the Petroleum (Income Tax) Act 1967 [PITA] (28122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2F44ab8381cd74ae44bdfa605e41409cd9.pdf"
+        },
+        {
+          "page": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/",
+          "label": "02/12/2026 - HASiL - Guidelines for Approval by the Director General of Inland Revenue Under Subsection 44(6) of the Income Tax Act 1967 for Institutions-Organisations-Funds (02122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2Fe0e9f9db79a05c9cffa6cdaeeef57a38.pdf"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/",
+          "label": "24/12/2026 - HASiL - Public Ruling No. 7/2026 - Appeal Against an Assessment and Application for Relief (24122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2Ff35b8897d537fc77720e2d37d6775b11.pdf"
+        },
+        {
+          "page": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/",
+          "label": "07/07/2026 - HASiL - Guidelines for Application for Approval of the DGIR under S.44(11D) of the ITA 1967 for Wakaf, Appendix 123 & Example (07072026).pdf",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2F26050a634ae0ecb3b84b8a041e297cc2.PDF"
+        },
+        {
+          "page": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/",
+          "label": "07/07/2026 - HASiL - e-Invoice Specific Guideline (Version 4.8) (07072026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2F34fb3ad9b9672f1d69558ffee61638ad.pdf"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-ectim",
+      "section": "eCTIM (titles listed on the public home page; full text needs member sign-in)",
+      "url": "https://www.ctim.org.my/",
+      "new_items": [
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "HASiL - Media Release - Programme for Filing of the Top-Up Tax Return by a Constituent Entity within the Scope of the GMT for the Year 2027 is Now Available on the HASiL Official Portal (30122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2F5c3b87928427b16f822ab4779bd97bed.pdf"
+        },
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "HASiL - Public Ruling No. 8/2026 - Pre-Operational Business Expenditure (29122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2Febc6d53f1404e05216550ef37e4dc7f2.pdf"
+        },
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "RMCD - Sales Tax Policy No. 5/2026 - Sales Tax Refund Facility for Local Traders or Distributors selling to Manufacturers of Pharmaceutical Products, Animal Feed, Fertilisers and Pesticides (29122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F519%2F4c2400b102e5618c75f815eff46cf013.pdf"
+        },
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "e-CTIM TECH-DT 112-2026 - Update on HASiL's Guidelines - Types of Serious Diseases For The Purpose of Paragraph 46(1)(g) of the Income Tax Act 1967.pdf",
+          "href": "https://www.ctim.org.my/"
+        },
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "e-CTIM TECH-DT 111-2026 - Update on HASiL's Guidelines on Advance Ruling.pdf",
+          "href": "https://www.ctim.org.my/"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "RMCD - FAQs - Aged Person Care Services (29122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F2123%2F3236f25d4627ca5ee0920459e3cb9036.pdf"
+        },
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "HASiL - Public Ruling No. 7/2026 - Appeal Against an Assessment and Application for Relief (24122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2Ff35b8897d537fc77720e2d37d6775b11.pdf"
+        },
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "HASiL - Guidelines on Advance Rulings (21122026)",
+          "href": "https://www.ctim.org.my/download?file=%2F14%2F40d671fc948c67da487b375a56121b06.pdf"
+        },
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "e-CTIM TECH-DT 109-2026 - MIDA Notices Closure of Applications for DESAC Scheme (Co-location Activity) and Green Technology Incentives (GITA & GITE).pdf",
+          "href": "https://www.ctim.org.my/"
+        },
+        {
+          "page": "https://www.ctim.org.my/",
+          "label": "e-CTIM TECH-DT 108-2026 - Public Consultation on the Purchase Order and Quotation Document Stamping FAQ (D24122026).pdf",
+          "href": "https://www.ctim.org.my/"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "MyTax portal (HASiL)",
+      "check_id": "mytax-announcements",
+      "section": "Announcement (bottom left of the site)",
+      "url": "https://mytax.hasil.gov.my/",
+      "new_items": [
+        {
+          "page": "https://mytax.hasil.gov.my/",
+          "label": "Image: GetFile?bannerId=100",
+          "href": "https://mytax.hasil.gov.my/Api2/api/File/GetFile?bannerId=100",
+          "image": true
+        }
+      ],
+      "removed_items": [],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    }
+  ],
+  "unchanged": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-announcements-media",
+      "section": "Home > Kenyataan Media & Pengumuman (Media Statements & Announcements)",
+      "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-e-invoice",
+      "section": "Pautan Popular > E-Invois",
+      "url": "https://www.hasil.gov.my/en/e-invois/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-myinvois-epos",
+      "section": "Pautan Popular > MyInvois e-POS",
+      "url": "https://www.hasil.gov.my/en/myinvoisepos/mengenai-myinvois-e-pos/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-return-form-filing-programme",
+      "section": "Forms > Return Form Filing Programme",
+      "url": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-legislation",
+      "section": "Legislation (everything)",
+      "url": "https://www.hasil.gov.my/en/perundangan/akta/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-transfer-pricing",
+      "section": "Transfer Pricing",
+      "url": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/"
+    },
+    {
+      "source": "Laws of Malaysia (AGC)",
+      "check_id": "lom-latest",
+      "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+      "url": "https://lom.agc.gov.my/index.php"
+    },
+    {
+      "source": "Ministry of Finance",
+      "check_id": "mof-news",
+      "section": "News (tax-relevant only)",
+      "url": "https://www.mof.gov.my/portal/en/news"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-pengumuman",
+      "section": "Pengumuman (Announcements)",
+      "url": "https://customs.gov.my/ms/arkib/pengumuman"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-berita-media",
+      "section": "Berita dan Media (News and Media)",
+      "url": "https://customs.gov.my/ms/arkib/liputan-media"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-prosedur",
+      "section": "Prosedur (left bar, Ketetapan Umum to Pekeliling Kewangan)",
+      "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-it",
+      "section": "Technical News > Indirect Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-indirect-taxation-tc-it/"
+    },
+    {
+      "source": "MySToDS (Service Tax on Digital Services)",
+      "check_id": "mystods-bulletin",
+      "section": "Bulletin Board",
+      "url": "https://mystods.customs.gov.my/"
+    },
+    {
+      "source": "Rosli Dahlan Saravana Partnership (RDS) - Tax Focus",
+      "check_id": "rds-tax-focus",
+      "section": "Tax Focus publications (for the monthly update class)",
+      "url": "https://www.rdslawpartners.com/publications/categories/tax-focus"
+    },
+    {
+      "source": "MDEC - National e-Invoicing",
+      "check_id": "mdec-einvoicing",
+      "section": "New Updates (Peppol-Ready Solution)",
+      "url": "https://mdec.my/national-einvoicing"
+    },
+    {
+      "source": "MIDA - Announcements & Media Releases",
+      "check_id": "mida-announcements",
+      "section": "Announcements & media releases (tax-relevant only)",
+      "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/"
+    }
+  ],
+  "baselined": [],
+  "needs_login": [],
+  "manual_check": [
+    {
+      "source": "HRD Corp - Circulars",
+      "check_id": "hrdcorp-circulars",
+      "section": "Circulars",
+      "url": "https://hrdcorp.gov.my/circulars",
+      "reason": ""
+    }
+  ],
+  "errors": [
+    {
+      "source": "Parliament of Malaysia - Dewan Rakyat bills",
+      "check_id": "parlimen-bills",
+      "section": "Bills (Income Tax Act and Finance Bills only)",
+      "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+      "error": "HTTP 502"
+    }
+  ],
+  "partial": [],
+  "finished_at": "2026-12-31T05:30:37.379Z"
+}

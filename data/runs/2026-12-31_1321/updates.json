@@ -1,0 +1,26 @@
+[
+  {
+    "source": "HASiL (Inland Revenue Board)",
+    "section": "Forms > Download Forms (years listed per form category)",
+    "title": "Form E 2026 (e-E, Year of Remuneration 2026) now available",
+    "publication_date": "Not stated",
+    "change_type": "new form year",
+    "summary": "HASiL's employer forms page now lists Employer e-E 2026, with e-Filing starting 1 March 2027. Employers must file Form E (e-E) and C.P.8D online (tax agents through TAeF on MyTax). The page lists a sample Form E 2026, samples of Form EA and EC, and the C.P.8D information layout and format, but the sample files are not linked yet.",
+    "replaces": "",
+    "replaces_link": "",
+    "link": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-majikan/",
+    "tax_a_minute": false
+  },
+  {
+    "source": "MySST (Royal Malaysian Customs)",
+    "section": "Pengumuman Terkini (Latest Announcements)",
+    "title": "Guide on Aged Care Person Services (Panduan Perkhidmatan Jagaan Warga Emas) (Malay only)",
+    "publication_date": "30/12/2026",
+    "change_type": "new",
+    "summary": "RMCD industry guide (posted 31/12/2026) on service tax for aged care services, which move from item 2 Group C (wellness centres) to item 17 Group I of the Service Tax Regulations 2018 from 1 January 2027, at 6% instead of 8%, with a RM500,000 threshold. It covers aged care centres, aged healthcare facilities and mobile caregivers (care for persons 60 and over), the exemption for services up to RM8,000 a month or RM267 a day, registration changes (move to Group I, or keep Group C and add Group I if non-elderly care is also provided), and transitional rules: services before 1.1.2027 stay at 8% and services spanning the date are apportioned. Companion to the RMCD FAQ of 29/12/2026.",
+    "replaces": "",
+    "replaces_link": "",
+    "link": "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/Industry%20Guides/MS/_311226%20BM_%20PANDUAN%20PERKHIDMATAN%20JAGAAN%20WARGA%20EMAS.pdf",
+    "tax_a_minute": true
+  }
+]

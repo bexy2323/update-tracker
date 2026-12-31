@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-download-forms",
   "url": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-individu/",
-  "fetched_at": "2026-12-31T01:27:05.007Z",
+  "fetched_at": "2026-12-31T05:26:39.697Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-individu/",
@@ -137,8 +137,8 @@
       "title": "Muat Turun Borang Majikan",
       "items": [
         {
-          "label": "| Employer e-E 2025 e-Data Praisi / e-CP8D With effect from Year of Remuneration 2023, employer of all categories is mandatory to submit Form E (e-E) and C.P.8D via online. Tax agents are required to submit Form e-E through Tax Agent e-Filing System (TAeF) version 2.0 via MyTax Portal: https://mytax.hasil.gov.my/ Samples of Form E, C.P.8D and related references are as below: Sample of Form E 2025 ",
-          "href": "https://mytax.hasil.gov.my/"
+          "label": "| Employer e-E 2026 (Starting 1 March 2027) e-Data Praisi / e-CP8D Employers are required to furnish Form E (e-E) and C.P.8D via online. Tax agents are required to submit Form e-E through TAeF via MyTax Portal. Samples of Form E, C.P.8D Information Layout and related references are as below: Sample of Form E 2026 Sample of Form EA and EC C.P.8D Information Layout C.P.8D Format (For submission in t",
+          "href": "https://mytax.hasil.gov.my/%22"
         }
       ],
       "lines": []
@@ -975,6 +975,7 @@
       2001
     ],
     "Muat Turun Borang Majikan": [
+      2026,
       2025,
       2024,
       2023,
