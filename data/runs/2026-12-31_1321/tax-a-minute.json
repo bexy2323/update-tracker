@@ -9,9 +9,11 @@
   {
     "index": 1,
     "title": "Guide on Aged Care Person Services (Panduan Perkhidmatan Jagaan Warga Emas) (Malay only)",
-    "decision": "in progress",
-    "output_dir": "",
-    "files": [],
-    "note": "Nik approved it on 31 Dec 2026. Being prepared; not generated yet."
+    "decision": "generated",
+    "output_dir": "reports/tax-a-minute/2026-12-31_1321/02-guide-on-aged-care-person-services",
+    "files": [
+      "reports/tax-a-minute/2026-12-31_1321/02-guide-on-aged-care-person-services/Tax A Minute - Customs Guide on Aged Care Services 2027.docx"
+    ],
+    "note": "Copied to the Desktop Tax-A-Min folder. Not posted on taxPOD. Not reviewed by the user yet."
   }
 ]
