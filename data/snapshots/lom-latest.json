@@ -1,7 +1,7 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-31T05:27:32.417Z",
+  "fetched_at": "2026-12-31T08:44:27.944Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
@@ -34,6 +34,46 @@
         {
           "label": "Today 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec 25 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
+        },
+        {
+          "label": "890 - FINANCE ACT 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODkwfDI1NTFmNjEwYTEwZTQ5ZjgzNjQ1YjA0OTBlOWEwOGZlZWZjYTkzMGFiNmI2OWFkYjM1YTJmN2I4OTBhZjU2ZTk%3D"
+        },
+        {
+          "label": "891 - MEASURES FOR THE COLLECTION, ADMINISTRATION AND ENFORCEMENT OF TAX ACT 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODkxfDc0YmQyNmVkZGYyMzc5MmI5ZjgwMWY2ZWQxMDJmNDg4MjgwY2MxOGYyZjdkNTgyYzg2NzdmNGU1MjYwNGU4Y2E%3D"
+        },
+        {
+          "label": "A1804 - SUPPLY ACT 2027",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZ0eXBlPWFtZW5kbWVudCZhY3Q9QTE4MDR8ZGQ3NDViOTBkODg1NTNjYTljMzZhMDVjNDZkODE5ZDJiZDFkNTNiNmI3MWZkY2MzNWM3ZTJkZTQ5NWFiOTExYQ%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 468/2026 - EDUCATION (VOLUNTARY ADMISSION OF PUPILS IN PRIMARY SCHOOLS) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDY4LzIwMjZ8NjhhNmUwMjc0ZWMzNjdkMzFiMTUyOTJjNGUxNTg0ZjM0Y2E4YzMxMjVkM2Y0YjcxOWEwMWQ2ZDFkZjk5YWEyZg%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 469/2026 - INCOME TAX (EXEMPTION) (NO. 4) ORDER 2022 (AMENDMENT) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDY5LzIwMjZ8ZGE0MDZiZTIyZTg0Y2JkMWM1NjNiOTQ4ZTM4NDdjN2ZiYTZlOGE0YjVhNDEyNDc3OWI3MWE2OTI4Y2I5MTdhOQ%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 470/2026 - MALAY RESERVATIONS (FEDERAL TERRITORY) (AMENDMENT OF SECOND SCHEDULE) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDcwLzIwMjZ8YWY4OTI1ZTVhOGJlNzAyN2Q1NGEyMjFlZWI4M2Y1NzM4MzhjMGRhMmMzN2U3OTc1Y2VkZDg1NTYwMzczYjJkZg%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 472/2026 - CIVIL AVIATION AUTHORITY OF MALAYSIA (AVIATION SERVICES CHARGES) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDcyLzIwMjZ8ZGI2ODYxM2JiZTM1MjE0NGE5YTQ4Mjc5YTIxZjJjZjE3ZWY5YWQ1YTUwMGM5NjM3YTg5MDllOTAzNzA2MTY5Mw%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 473/2026 - ROAD TRANSPORT (FEE AND CHARGE FOR ERECTING STRUCTURES FOR ADVERTISEMENT ON FEDERAL ROAD) (AMENDMENT) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDczLzIwMjZ8Yzc4ODRlMWUxMjI4NzgzMTQ4NmVmZjY2N2E2NTU2NjRkNzNiYjMzZTE0ZDJiNzZiNmM2MmJhNDY1MzRkNmE1ZQ%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 474/2026 - EDUCATION (COMPULSORY EDUCATION) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDc0LzIwMjZ8OWU5YWM0Y2U3YjFkODAyZTU0Njk3OWZjNGRhNWNkOTEzM2U3Y2JkOWY0NGYwNjgyMjgzMmVlOGU1YzQzOWMyMQ%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 594/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTk0LzIwMjZ8NjA1NjdmNTMyNWQ1MDNlNzNjMmYxZDIyYTRlODhlY2YyZTBiMTYzZTgwMTFmMmE5MDM1OThkOWMwZTE3MzU2Nw%3D%3D"
         },
         {
           "label": "P.U. (A) 451/2026 - MALAYSIAN ANTI-CORRUPTION COMMISSION (PROCEDURE OF MEETINGS FOR ANTI-CORRUPTION ADVISORY BOARD) (AMENDMENT) REGULATIONS 2026",
@@ -188,20 +228,24 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTg0LzIwMjZ8NWVjYTIxMTQ3N2ZjYTBkYjlhMTdmMTMxZDg5ZjMyOTJhNmI3NjJjOWU1OWZmNDY5MDExZGZmMjZmZTc3NDI1Nw%3D%3D"
         },
         {
+          "label": "MEASURES FOR THE COLLECTION, ADMINISTRATION AND ENFORCEMENT OF TAX ACT 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODkxfDc0YmQyNmVkZGYyMzc5MmI5ZjgwMWY2ZWQxMDJmNDg4MjgwY2MxOGYyZjdkNTgyYzg2NzdmNGU1MjYwNGU4Y2E%3D"
+        },
+        {
+          "label": "FINANCE ACT 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODkwfDI1NTFmNjEwYTEwZTQ5ZjgzNjQ1YjA0OTBlOWEwOGZlZWZjYTkzMGFiNmI2OWFkYjM1YTJmN2I4OTBhZjU2ZTk%3D"
+        },
+        {
           "label": "CYBERCRIMES ACT 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg5fGM5MjY2YmFkZDlhN2MwZDdjNTZlYTJhMTIzZGI5MmUxODBlNWFhNmZiNWI1NjllZDU4MDBmYWFkOTJiMWJlNTY%3D"
         },
         {
-          "label": "SOCIAL WORK PROFESSION ACT 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg4fDBmMWVkNjE0MmQwOGI5YTExYzkxYWIwYzYzNWRkMzA1MmI5YTQzNzNmODU0MDkyODZiNmMyMWJjZTY2NDJiY2I%3D"
-        },
-        {
-          "label": "STATISTICS ACT 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZhY3Q9ODg3fGU4N2RhY2NkODY2MDVkODNlYWNhODgwNGU2Y2Y3MjgxNGNkNzg0MjViZGEzZTcyMzQ1OWQ5YzQ3YzJlMmEyYTM%3D"
-        },
-        {
-          "label": "Act 889 - CYBERCRIMES ACT 2026 Act 888 - SOCIAL WORK PROFESSION ACT 2026 Act 887 - STATISTICS ACT 2026 See All...",
+          "label": "Act 891 - MEASURES FOR THE COLLECTION, ADMINISTRATION AND ENFORCEMENT OF TAX ACT 2026 Act 890 - FINANCE ACT 2026 Act 889 - CYBERCRIMES ACT 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9b3JpZ2luYWwmbGFuZ3VhZ2U9Qkl8MmRmNDE2MGEzZjY4OGFjZmQyOTIyY2NmNWY5ZGQ1Y2RiMjljNThlZGQwMWI2NGNjYTEzNzEyNGRjZGRjYWM4NA%3D%3D"
+        },
+        {
+          "label": "SUPPLY ACT 2027",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZ0eXBlPWFtZW5kbWVudCZhY3Q9QTE4MDR8ZGQ3NDViOTBkODg1NTNjYTljMzZhMDVjNDZkODE5ZDJiZDFkNTNiNmI3MWZkY2MzNWM3ZTJkZTQ5NWFiOTExYQ%3D%3D"
         },
         {
           "label": "EDUCATION (AMENDMENT) ACT 2026",
@@ -212,28 +256,28 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZ0eXBlPWFtZW5kbWVudCZhY3Q9QTE4MDJ8OWE2MTgxYWI0YjYzMDUxMTJmMWY0YmM0Mjg5ZThjZGUyMTlkNTk2ZGY0YzExMDZjNTQ3YjFmMGRlNTgxODUwYw%3D%3D"
         },
         {
-          "label": "COMPETITION COMMISSION (AMENDMENT) ACT 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3QtZGV0YWlsLnBocD9sYW5ndWFnZT1CSSZ0eXBlPWFtZW5kbWVudCZhY3Q9QTE4MDF8NDE2NmVkMGJkYTIxNzZiYTY4NDQzNGVmNGRlM2E5NGNlNDZmMWY0MGUwZGMxOWEzNDc3ODkxMmUwN2U1MDg3Mw%3D%3D"
-        },
-        {
-          "label": "Act A1803 - EDUCATION (AMENDMENT) ACT 2026 Act A1802 - CONTROL OF PADI AND RICE (AMENDMENT) ACT 2026 Act A1801 - COMPETITION COMMISSION (AMENDMENT) ACT 2026 See All...",
+          "label": "Act A1804 - SUPPLY ACT 2027 Act A1803 - EDUCATION (AMENDMENT) ACT 2026 Act A1802 - CONTROL OF PADI AND RICE (AMENDMENT) ACT 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
-          "label": "EDUCATION (ADMISSION OF PUPILS TO SCHOOLS, KEEPING OF REGISTERS AND CONDITIONS UNDER WHICH PUPILS MAY BE RETAINED IN SCHOOLS) (AMENDMENT) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDY3LzIwMjZ8NDY3ODI1NjE1MWJkMjdjNmYxMWZkNzNjZmI0NmIxOTE5ZGU1ZGNiMWU4YWRlMGJiYTQ1OWFlMTljMmE0NTliNg%3D%3D"
+          "label": "EDUCATION (COMPULSORY EDUCATION) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDc0LzIwMjZ8NWQxNjQwZTAyNzExZDM3N2JhNWZjNzNiZWJjN2MzOGViYTU4YWY2MzM5MjdkODk3ZmM3MmE4YTgwZTk3YjlmYQ%3D%3D"
         },
         {
-          "label": "EDUCATION (APPROVED FEES) (ATTENDANCE OF FOREIGN PUPIL) (REVOCATION) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDY2LzIwMjZ8MmE5Y2QwY2Q1NzEzZmNjM2MzYWVjM2M2NmQ0NWM3MDRhZmVhN2IzMjU4ZDU2ZDBmNDdmNjZhZjBlZjcyZjNhMg%3D%3D"
+          "label": "ROAD TRANSPORT (FEE AND CHARGE FOR ERECTING STRUCTURES FOR ADVERTISEMENT ON FEDERAL ROAD) (AMENDMENT) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDczLzIwMjZ8MWVmMzNiOTJjMTljYzNhZjgzMDY1YjYxYmE1NTkwYzk4MzE1NzlkZDhlZTRlNTE5YzY4YTZmMTg5YWU4NTZmZA%3D%3D"
         },
         {
-          "label": "CUSTOMS (PROHIBITION OF IMPORTS) (AMENDMENT) (NO. 6) ORDER 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDY1LzIwMjZ8ZThkZjlkOWI1NzA2NmQwZjk1OThmYjMxZTM2Mzk4MjUwZjQ1ZmRlM2MxYWNhZjNjOWZjNDE3ZDgyOWI1MWRjNg%3D%3D"
+          "label": "CIVIL AVIATION AUTHORITY OF MALAYSIA (AVIATION SERVICES CHARGES) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDcyLzIwMjZ8ZDQ1ODdiNmJmYmFmY2M5YjA4NWEyMmU0NzUzYjIwNGRjZDNhMTg1NTAxOWUzZDU0ZDgxNTRmNTNhNDBhOTdhOA%3D%3D"
         },
         {
-          "label": "P.U. (A) 467/2026 - EDUCATION (ADMISSION OF PUPILS TO SCHOOLS, KEEPING OF REGISTERS AND CONDITIONS UNDER WHICH PUPILS MAY BE RETAINED IN SCHOOLS) (AMENDMENT) REGULATIONS 2026 P.U. (A) 466/2026 - EDUCATION (APPROVED FEES) (ATTENDANCE OF FOREIGN PUPIL) (REVOCATION) REGULATIONS 2026 P.U. (A) 465/2026 - CUSTOMS (PROHIBITION OF IMPORTS) (AMENDMENT) (NO. 6) ORDER 2026 See All...",
+          "label": "P.U. (A) 474/2026 - EDUCATION (COMPULSORY EDUCATION) REGULATIONS 2026 P.U. (A) 473/2026 - ROAD TRANSPORT (FEE AND CHARGE FOR ERECTING STRUCTURES FOR ADVERTISEMENT ON FEDERAL ROAD) (AMENDMENT) RULES 2026 P.U. (A) 472/2026 - CIVIL AVIATION AUTHORITY OF MALAYSIA (AVIATION SERVICES CHARGES) REGULATIONS 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
+        },
+        {
+          "label": "APPOINTMENT OF DATE OF COMING INTO OPERATION",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTk0LzIwMjZ8OTdiOWE5MWUwMmVhZmQyNjY1NmRkYjM0MGFiZGY1ZmY0MTBkMzY3YjRiM2JmOTM5YWIwYTYxMDE3NTIxNzI5Yg%3D%3D"
         },
         {
           "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
@@ -244,20 +288,12 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTkyLzIwMjZ8YzIzZjM5NDc2Yzg0YTBhMTM4ODBiYzlmY2M3Mzc0ZjE4OWFlMmZmYTBmZjJiMDNkY2I4ZGI5MGQ1ZWJiY2I4MQ%3D%3D"
         },
         {
-          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTkxLzIwMjZ8ZTMxODYzMWRlOTVjNmEwZDI1MzY3MzkxMjk0YTkyODVhNGRlODc4YjQ1OWIxNmI3MGQ4NzgyMjkyYzYyYzlmZA%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 593/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 592/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 591/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
+          "label": "P.U. (B) 594/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION P.U. (B) 593/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 592/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
           "label": "FEDERAL CONSTITUTION",
           "href": "https://lom.agc.gov.my/federal-constitution.php"
-        },
-        {
-          "label": "P.U. (A) 440/2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQwLzIwMjZ8NmIzMTZjNTNmNWM3M2Y3NGVlZDZlMzQ5MzhhZjRlMGNjODZiN2IzZDdjNDJhMjUwZjYxNzIwNjQ5MjVjMGZmZA%3D%3D"
         }
       ],
       "lines": [
@@ -269,8 +305,20 @@
         "27 Dec",
         "26 Dec",
         "25 Dec",
-        "There is no record to display",
+        "Principal Act",
+        "890 - FINANCE ACT 2026",
+        "891 - MEASURES FOR THE COLLECTION, ADMINISTRATION AND ENFORCEMENT OF TAX ACT 2026",
+        "Amendment Act",
+        "A1804 - SUPPLY ACT 2027",
         "P.U. (A)",
+        "P.U. (A) 468/2026 - EDUCATION (VOLUNTARY ADMISSION OF PUPILS IN PRIMARY SCHOOLS) REGULATIONS 2026",
+        "P.U. (A) 469/2026 - INCOME TAX (EXEMPTION) (NO. 4) ORDER 2022 (AMENDMENT) ORDER 2026",
+        "P.U. (A) 470/2026 - MALAY RESERVATIONS (FEDERAL TERRITORY) (AMENDMENT OF SECOND SCHEDULE) ORDER 2026",
+        "P.U. (A) 472/2026 - CIVIL AVIATION AUTHORITY OF MALAYSIA (AVIATION SERVICES CHARGES) REGULATIONS 2026",
+        "P.U. (A) 473/2026 - ROAD TRANSPORT (FEE AND CHARGE FOR ERECTING STRUCTURES FOR ADVERTISEMENT ON FEDERAL ROAD) (AMENDMENT) RULES 2026",
+        "P.U. (A) 474/2026 - EDUCATION (COMPULSORY EDUCATION) REGULATIONS 2026",
+        "P.U. (B)",
+        "P.U. (B) 594/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
         "P.U. (A) 451/2026 - MALAYSIAN ANTI-CORRUPTION COMMISSION (PROCEDURE OF MEETINGS FOR ANTI-CORRUPTION ADVISORY BOARD) (AMENDMENT) REGULATIONS 2026",
         "P.U. (A) 452/2026 - CUSTOMS (PROHIBITION OF IMPORTS) (AMENDMENT) (NO. 5) ORDER 2026",
         "P.U. (A) 453/2026 - STAMP DUTY (EXEMPTION) (NO. 2) 2021 (AMENDMENT) ORDER 2026",
@@ -288,11 +336,9 @@
         "P.U. (A) 465/2026 - CUSTOMS (PROHIBITION OF IMPORTS) (AMENDMENT) (NO. 6) ORDER 2026",
         "P.U. (A) 466/2026 - EDUCATION (APPROVED FEES) (ATTENDANCE OF FOREIGN PUPIL) (REVOCATION) REGULATIONS 2026",
         "P.U. (A) 467/2026 - EDUCATION (ADMISSION OF PUPILS TO SCHOOLS, KEEPING OF REGISTERS AND CONDITIONS UNDER WHICH PUPILS MAY BE RETAINED IN SCHOOLS) (AMENDMENT) REGULATIONS 2026",
-        "P.U. (B)",
         "P.U. (B) 591/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 592/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
         "P.U. (B) 593/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE",
-        "Amendment Act",
         "A1803 - EDUCATION (AMENDMENT) ACT 2026",
         "P.U. (A) 446/2026 - EMPLOYMENT INSURANCE SYSTEM AND EMPLOYMENT SERVICES (EXEMPTION) ORDER 2026",
         "P.U. (A) 447/2026 - MERCHANT SHIPPING (REGISTRATION AND LICENSING OF SHIPS) (AMENDMENT) REGULATIONS 2026",
@@ -311,14 +357,14 @@
         "P.U. (A) 444/2026 - SALES TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) (NO. 3) ORDER 2026",
         "P.U. (A) 445/2026 - CUSTOMS (PROVISIONAL ANTI-DUMPING DUTIES) (NO. 2) ORDER 2026",
         "P.U. (B) 584/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
-        "Principal Act",
+        "There is no record to display",
+        "Act 891 - MEASURES FOR THE COLLECTION, ADMINISTRATION AND ENFORCEMENT OF TAX ACT 2026",
+        "Act 890 - FINANCE ACT 2026",
         "Act 889 - CYBERCRIMES ACT 2026",
-        "Act 888 - SOCIAL WORK PROFESSION ACT 2026",
-        "Act 887 - STATISTICS ACT 2026",
         "See All...",
+        "Act A1804 - SUPPLY ACT 2027",
         "Act A1803 - EDUCATION (AMENDMENT) ACT 2026",
         "Act A1802 - CONTROL OF PADI AND RICE (AMENDMENT) ACT 2026",
-        "Act A1801 - COMPETITION COMMISSION (AMENDMENT) ACT 2026",
         "List of P.U. (A)",
         "List of P.U. (B)",
         "Top Hit (All Time)",

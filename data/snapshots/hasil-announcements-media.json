@@ -1,12 +1,16 @@
 {
   "check_id": "hasil-announcements-media",
   "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
-  "fetched_at": "2026-12-31T05:21:53.838Z",
+  "fetched_at": "2026-12-31T08:38:58.300Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/",
       "title": "Pengumuman & Kenyataan Media",
       "items": [
+        {
+          "label": "Announcement 31 Dec 2026 ACCESS TO HASIL E-SERVICES FROM OUTSIDE MALAYSIA IS TEMPORARILY RESTRICTED EFFECTIVE FROM 31 DECEMBER 2026, 6.00 P.M. The Inland Revenue Board of Malaysia (HASiL) wishes to inform that access from abroad to HASiL e-Services, including the HASiL Official Portal, MyTax Portal, MyInvois Portal, e-Stamp Duty and Sumbangan Tunai Rahmah (STR), is temporarily restricted effective",
+          "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMzI%3D"
+        },
         {
           "label": "Announcement 30 Dec 2026 NOTICE OF TEMPORARY SERVICE DISRUPTION DUE TO SCHEDULED MAINTENANCE Please be informed that the Hasil International Data Exchange Facility (HIDEF) System will experience temporary service disruption due to scheduled maintenance as follows: Start Date/Time: 2 January 2027, Saturday / 12.00 p.m End Date/Time: 3 January 2027, Sunday / 12.00 a.m We apologise for any inconvenie",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMzA%3D"
@@ -104,7 +108,7 @@
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=cGVuZ3VtdW1hbnwxMTQ%3D"
         },
         {
-          "label": "Media Release 17 Oct 2026 HASIL APPRECIATES THE ROLE OF THE MEDIA IN BRINGING TAX INFORMATION CLOSER TO THE PEOPLE KUCHING, 17 OCTOBER 2026 – The Inland Revenue Board of Malaysia (HASiL) appreciates the cooperation of media practitioners in helping the public understand tax information, including the measures and initiatives announced through the 2027 Budget Presentation by YAB Prime Minister on 9",
+          "label": "Media Release 17 Oct 2026 HASiL Appreciates the Role of the Media in Bringing Tax Information Closer to the People KUCHING, 17 OCTOBER 2026 – The Inland Revenue Board of Malaysia (HASiL) appreciates the cooperation of media practitioners in helping the public understand tax information, including the measures and initiatives announced through the 2027 Budget Presentation by YAB Prime Minister on 9",
           "href": "https://www.hasil.gov.my/en/butiran-media/?item=a2VueWF0YWFuX21lZGlhfDIxOQ%3D%3D"
         },
         {
@@ -492,6 +496,9 @@
         "All",
         "Search",
         "Announcement",
+        "31 Dec 2026",
+        "ACCESS TO HASIL E-SERVICES FROM OUTSIDE MALAYSIA IS TEMPORARILY RESTRICTED EFFECTIVE FROM 31 DECEMBER 2026, 6.00 P.M.",
+        "The Inland Revenue Board of Malaysia (HASiL) wishes to inform that access from abroad to HASiL e-Services, including the HASiL Official Portal, MyTax Portal, MyInvois Portal, e-Stamp Duty and Sumbangan Tunai Rahmah (STR), is temporarily restricted effective from 31 December 2026, 6.00 p.m., subject to ongoing cybersecurity assessments. Click for more information",
         "30 Dec 2026",
         "NOTICE OF TEMPORARY SERVICE DISRUPTION DUE TO SCHEDULED MAINTENANCE",
         "Please be informed that the Hasil International Data Exchange Facility (HIDEF) System will experience temporary service disruption due to scheduled maintenance as follows: Start Date/Time: 2 January 2027, Saturday / 12.00 p.m End Date/Time: 3 January 2027, Sunday / 12.00 a.m We apologise for any inconvenience caused. Your cooperation and understanding are greatly appreciated. Thank…",
@@ -556,10 +563,7 @@
         "Please be informed that Hasilian Research Snapshot (HRS) No. 4/2026: Perceptions of Individual Taxpayer Among Tax Administrators Toward Adoption of e-Invoice can now be downloaded from HASiL Official Portal. Click to download",
         "27 Oct 2026",
         "OPERATIONAL GUIDELINES",
-        "Please be informed that the Operational Guidelines: Guidelines for Applications for Tax Clearance Letters for Companies, Limited Liability Partnerships and Labuan Entities can now be downloaded from the HASiL Official Portal. Click here to download",
-        "17 Oct 2026",
-        "HASIL APPRECIATES THE ROLE OF THE MEDIA IN BRINGING TAX INFORMATION CLOSER TO THE PEOPLE",
-        "KUCHING, 17 OCTOBER 2026 – The Inland Revenue Board of Malaysia (HASiL) appreciates the cooperation of media practitioners in helping the public understand tax information, including the measures and initiatives announced through the 2027 Budget Presentation by YAB Prime Minister on 9 October. Click here to download"
+        "Please be informed that the Operational Guidelines: Guidelines for Applications for Tax Clearance Letters for Companies, Limited Liability Partnerships and Labuan Entities can now be downloaded from the HASiL Official Portal. Click here to download"
       ]
     }
   ]
