@@ -1,7 +1,7 @@
 {
   "check_id": "hasil-legislation",
   "url": "https://www.hasil.gov.my/en/perundangan/akta/",
-  "fetched_at": "2026-12-31T08:44:22.450Z",
+  "fetched_at": "2027-01-01T01:27:44.917Z",
   "pages": [
     {
       "url": "https://www.hasil.gov.my/en/perundangan/akta/",
@@ -2387,7 +2387,11 @@
           "href": "https://www.hasil.gov.my/wp-content/uploads/RangkaKerjaSiasatanCukai2018.pdf"
         },
         {
-          "label": "Tax Collection Framework 2021 (985.84 KB)",
+          "label": "Tax Collection Framework (TCF) (Available in Malay Only) (1.11 MB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/RANGKA-KERJA-PUNGUTAN-CUKAI-1-JAN-2027.pdf"
+        },
+        {
+          "label": "Tax Collection Framework (TCF) 2021 (Available in Malay Only) (985.84 KB)",
           "href": "https://www.hasil.gov.my/wp-content/uploads/RANGKA_KERJA_PUNGUTAN_CUKAI_2021.pdf"
         },
         {

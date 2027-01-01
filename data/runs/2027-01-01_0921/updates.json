@@ -1,0 +1,98 @@
+[
+  {
+    "source": "HASiL (Inland Revenue Board)",
+    "section": "Legislation (everything)",
+    "title": "Tax Collection Framework (Rangka Kerja Pungutan Cukai), effective 1 January 2027 (Malay only)",
+    "publication_date": "01/01/2027",
+    "change_type": "replacement",
+    "summary": "HASiL's new 93-page Tax Collection Framework, effective 1 January 2027, replaces the framework dated 3 February 2021. It covers advance payments (PCB/MTD, CP500, CP204, s.107D withholding, CP250, RPGT s.21B retention), withholding tax, balance of tax payable (income tax, CGT, RPGT, petroleum, Labuan), other collection actions (CP38 salary deduction, travel restrictions, action against directors, caveats, agents, court action, premises visits and reminders), payment channels, refunds (incl. s.111D late-refund compensation and recovery of wrong refunds) and the rights and responsibilities of collection officers, taxpayers/employers and tax agents. New compared with 2021: dedicated sections on s.107D, CGT, other collection actions and rights and responsibilities.",
+    "replaces": "Tax Collection Framework (Rangka Kerja Pungutan Cukai) dated 3 February 2021",
+    "replaces_link": "https://www.hasil.gov.my/wp-content/uploads/RANGKA_KERJA_PUNGUTAN_CUKAI_2021.pdf",
+    "link": "https://www.hasil.gov.my/wp-content/uploads/RANGKA-KERJA-PUNGUTAN-CUKAI-1-JAN-2027.pdf",
+    "tax_a_minute": true
+  },
+  {
+    "source": "Laws of Malaysia (AGC)",
+    "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+    "title": "P.U. (A) 475/2026 INCOME TAX (ADDENDUM TO THE MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON AUTOMATIC EXCHANGE OF FINANCIAL ACCOUNT INFORMATION) ORDER 2026",
+    "publication_date": "31/12/2026",
+    "change_type": "new",
+    "summary": "Made under s.132B ITA (30 December 2026): gives effect to the Addendum to the CRS Multilateral Competent Authority Agreement, which adds information items to be exchanged under the amended Common Reporting Standard.",
+    "replaces": "",
+    "replaces_link": "",
+    "link": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3901586/PUA%20475_2026.pdf",
+    "tax_a_minute": true
+  },
+  {
+    "source": "Laws of Malaysia (AGC)",
+    "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+    "title": "P.U. (A) 476/2026 INCOME TAX (AUTOMATIC EXCHANGE OF FINANCIAL ACCOUNT INFORMATION) RULES 2026",
+    "publication_date": "31/12/2026",
+    "change_type": "replacement",
+    "summary": "New CRS rules for Reporting Financial Institutions, in operation from 1 January 2027, implementing the Common Reporting Standard as amended in 2023. Annual reporting to the DG by 30 June of the following calendar year; due-diligence deadlines for accounts brought in by the 2023 amendments run to 31 December 2027/2028. Revokes the 2016 rules, with saving and transitional provisions.",
+    "replaces": "Income Tax (Automatic Exchange of Financial Account Information) Rules 2016 [P.U. (A) 355/2016] (revoked)",
+    "replaces_link": "Not available: the Federal Gazette site (federalgazette.agc.gov.my) cannot be reached from here and LOM lists only recent P.U. (A)s",
+    "link": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3901587/PUA%20476_2026.pdf",
+    "tax_a_minute": true
+  },
+  {
+    "source": "Laws of Malaysia (AGC)",
+    "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+    "title": "P.U. (A) 477/2026 LABUAN BUSINESS ACTIVITY TAX (AUTOMATIC EXCHANGE OF FINANCIAL ACCOUNT INFORMATION) REGULATIONS 2026",
+    "publication_date": "31/12/2026",
+    "change_type": "replacement",
+    "summary": "The Labuan equivalent of P.U. (A) 476: new CRS regulations for Labuan Reporting Financial Institutions, in operation from 1 January 2027, reporting by 30 June of the following calendar year. Revokes the 2018 regulations, with saving and transitional provisions.",
+    "replaces": "Labuan Business Activity Tax (Automatic Exchange of Financial Account Information) Regulations 2018 [P.U. (A) 20/2018] (revoked)",
+    "replaces_link": "Not available: the Federal Gazette site (federalgazette.agc.gov.my) cannot be reached from here and LOM lists only recent P.U. (A)s",
+    "link": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3901588/PUA%20477_2026.pdf",
+    "tax_a_minute": true
+  },
+  {
+    "source": "Laws of Malaysia (AGC)",
+    "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+    "title": "P.U. (A) 478/2026 INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON AUTOMATIC EXCHANGE OF INFORMATION PURSUANT TO THE CRYPTO-ASSET REPORTING FRAMEWORK) ORDER 2026",
+    "publication_date": "31/12/2026",
+    "change_type": "new",
+    "summary": "Made under s.132B ITA (30 December 2026): gives effect to the OECD Crypto-Asset Reporting Framework (CARF) Multilateral Competent Authority Agreement, under which Malaysia will exchange crypto-asset transaction information (acquisitions, disposals, transfers) with partner jurisdictions.",
+    "replaces": "",
+    "replaces_link": "",
+    "link": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3901583/PUA%20478_2026.pdf",
+    "tax_a_minute": true
+  },
+  {
+    "source": "Laws of Malaysia (AGC)",
+    "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+    "title": "P.U. (A) 479/2026 INCOME TAX (AUTOMATIC EXCHANGE OF CRYPTO-ASSET INFORMATION) RULES 2026",
+    "publication_date": "31/12/2026",
+    "change_type": "new",
+    "summary": "New rules implementing CARF from 1 January 2027: Reporting Crypto-Asset Service Providers must carry out due diligence on users and report each calendar year's relevant crypto-asset transactions to the DG by 30 April of the following year.",
+    "replaces": "",
+    "replaces_link": "",
+    "link": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3901585/PUA%20479_2026.pdf",
+    "tax_a_minute": true
+  },
+  {
+    "source": "Laws of Malaysia (AGC)",
+    "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+    "title": "P.U. (A) 480/2026 LABUAN BUSINESS ACTIVITY TAX (AUTOMATIC EXCHANGE OF CRYPTO-ASSET INFORMATION) REGULATIONS 2026",
+    "publication_date": "31/12/2026",
+    "change_type": "new",
+    "summary": "The Labuan equivalent of P.U. (A) 479: CARF due diligence and annual reporting by 30 April of the following year for Labuan Reporting Crypto-Asset Service Providers, from 1 January 2027.",
+    "replaces": "",
+    "replaces_link": "",
+    "link": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3901584/PUA%20480_2026.pdf",
+    "tax_a_minute": true
+  },
+  {
+    "source": "Royal Malaysian Customs Department",
+    "section": "Pengumuman (Announcements)",
+    "title": "Notice: Transition to New Tax Stamp Marking Technology for Cigarettes and Liquor (Malay only)",
+    "publication_date": "31/12/2026",
+    "change_type": "new",
+    "summary": "RMCD notice that the new tax stamp marking technology for cigarettes and liquor (in use since 11 May 2026) takes full effect from 1 January 2027. Old-version physical tax stamps remain valid until 30 September 2027, subject to MOF policy; the STPRMK portal (stprmk.customs.gov.my) gives access and support, and the public can check a stamp's UID in the STPRMK app.",
+    "replaces": "",
+    "replaces_link": "",
+    "link": "https://www.customs.gov.my/images/07-arkib/pengumuman/2026/bahagian/NOTIS_PEMAKLUMAN_PERALIHAN_TEKNOLOGI_PENANDAAN_RMK_31122026.pdf",
+    "tax_a_minute": false
+  }
+]

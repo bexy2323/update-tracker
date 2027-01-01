@@ -1,38 +1,38 @@
 {
   "check_id": "lom-latest",
   "url": "https://lom.agc.gov.my/index.php",
-  "fetched_at": "2026-12-31T08:44:27.944Z",
+  "fetched_at": "2027-01-01T01:27:52.452Z",
   "pages": [
     {
       "url": "https://lom.agc.gov.my/index.php",
       "title": "Malaysia Federal Legislation",
       "items": [
         {
-          "label": "Today 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec 25 Dec",
+          "label": "Today 31 Dec 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-1"
         },
         {
-          "label": "Today 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec 25 Dec",
+          "label": "Today 31 Dec 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-2"
         },
         {
-          "label": "Today 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec 25 Dec",
+          "label": "Today 31 Dec 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-3"
         },
         {
-          "label": "Today 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec 25 Dec",
+          "label": "Today 31 Dec 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-4"
         },
         {
-          "label": "Today 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec 25 Dec",
+          "label": "Today 31 Dec 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-5"
         },
         {
-          "label": "Today 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec 25 Dec",
+          "label": "Today 31 Dec 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-6"
         },
         {
-          "label": "Today 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec 25 Dec",
+          "label": "Today 31 Dec 30 Dec 29 Dec 28 Dec 27 Dec 26 Dec",
           "href": "https://lom.agc.gov.my/index.php#tabs-7"
         },
         {
@@ -60,6 +60,10 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDcwLzIwMjZ8YWY4OTI1ZTVhOGJlNzAyN2Q1NGEyMjFlZWI4M2Y1NzM4MzhjMGRhMmMzN2U3OTc1Y2VkZDg1NTYwMzczYjJkZg%3D%3D"
         },
         {
+          "label": "P.U. (A) 471/2026 - MALAY RESERVATIONS (FEDERAL TERRITORY) (AMENDMENT OF THIRD SCHEDULE) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDcxLzIwMjZ8NTI5MmMyNzExYzU5MGEyYzYzMDE5ZWMzYjQ0ZTU1YmRjZDRkZTc5ODM4ODIzN2ZiNmExZGFlZmM4ZDE4MWE3Ng%3D%3D"
+        },
+        {
           "label": "P.U. (A) 472/2026 - CIVIL AVIATION AUTHORITY OF MALAYSIA (AVIATION SERVICES CHARGES) REGULATIONS 2026",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDcyLzIwMjZ8ZGI2ODYxM2JiZTM1MjE0NGE5YTQ4Mjc5YTIxZjJjZjE3ZWY5YWQ1YTUwMGM5NjM3YTg5MDllOTAzNzA2MTY5Mw%3D%3D"
         },
@@ -72,8 +76,44 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDc0LzIwMjZ8OWU5YWM0Y2U3YjFkODAyZTU0Njk3OWZjNGRhNWNkOTEzM2U3Y2JkOWY0NGYwNjgyMjgzMmVlOGU1YzQzOWMyMQ%3D%3D"
         },
         {
+          "label": "P.U. (A) 475/2026 - INCOME TAX (ADDENDUM TO THE MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON AUTOMATIC EXCHANGE OF FINANCIAL ACCOUNT INFORMATION) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDc1LzIwMjZ8MzI4MzU2YTNhNTcyZTFlZWUwMzE3MjMyMjdhMWZhNmY2ZTE2NTIzZjY0MmRjZWUxMThjN2FhNmY4NjMwNmFmMQ%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 476/2026 - INCOME TAX (AUTOMATIC EXCHANGE OF FINANCIAL ACCOUNT INFORMATION) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDc2LzIwMjZ8Nzc1MTE4ZmMzOWFlY2JiZTQ1MTg5MThmNTQxZDNiYTFjZDEwN2Q5NDAyZDk1Mzg0ODMxNWEwMjIwZTdhYzllYQ%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 477/2026 - LABUAN BUSINESS ACTIVITY TAX (AUTOMATIC EXCHANGE OF FINANCIAL ACCOUNT INFORMATION) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDc3LzIwMjZ8MDQ2MGM1ZGNhNTM2Y2UwODBlNDYyM2RkOGNkMzlkY2Y3NDcxM2ViYWExMmUwZTZhNzdmZjhiZDA4NjAwNjk4Zg%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 478/2026 - INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON AUTOMATIC EXCHANGE OF INFORMATION PURSUANT TO THE CRYPTO-ASSET REPORTING FRAMEWORK) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDc4LzIwMjZ8OGFkNzdlY2NjN2Y0ZDFmMGM1NmQ3ZmFhNTgxNzYyODE0MWYxYTFkYTFmZGU5NjExNTFmMTA1Mjg4ZDVmMGMzYg%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 479/2026 - INCOME TAX (AUTOMATIC EXCHANGE OF CRYPTO-ASSET INFORMATION) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDc5LzIwMjZ8ZjZjY2JiMTQ2MWIyNTAwZWYwZTFlZjU4ZjkwNjQ3YjY4M2E3ZWYzYzM4NmFjYjg0MTEwYTFiOWE2Y2U3M2EzYQ%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 480/2026 - LABUAN BUSINESS ACTIVITY TAX (AUTOMATIC EXCHANGE OF CRYPTO-ASSET INFORMATION) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDgwLzIwMjZ8YzRmYWFhMDkzZmU3N2RmOWIxNTQ4MTUzYzUxOWRjZDJhNDgwZmE3ZmY5YWJhOGU0YzA4YzYxMmVjYTFkZTJiYQ%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 481/2026 - SECURITIES COMMISSION MALAYSIA (AUDIT OVERSIGHT BOARD) (FEES) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDgxLzIwMjZ8YWVmNDg5MWI0ZWJmZTQ5YzVhYTcxYjkzNTZhOGJiNDBiNDJiYjliOGEyZDdjOTQzMTQ5NzFkZjJhNmM2NDIzMg%3D%3D"
+        },
+        {
+          "label": "P.U. (A) 482/2026 - NATIONAL ANTI-FINANCIAL CRIME CENTRE (AMENDMENT OF SCHEDULE) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDgyLzIwMjZ8ZmY0YWZjMGJjYTY4MDE1ZDI1NGI3YjIxMGU1ODk1ZmIxYzRmN2YxZjkxOWVlYTZkM2M5N2M4MWE4M2E4ZDVlOA%3D%3D"
+        },
+        {
           "label": "P.U. (B) 594/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTk0LzIwMjZ8NjA1NjdmNTMyNWQ1MDNlNzNjMmYxZDIyYTRlODhlY2YyZTBiMTYzZTgwMTFmMmE5MDM1OThkOWMwZTE3MzU2Nw%3D%3D"
+        },
+        {
+          "label": "P.U. (B) 595/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION IN RELATION TO MAJLIS",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWImbm89UC5VLiAoQikgNTk1LzIwMjZ8MTdjMzA3OGRhMWMzYzNjNzEwZWEyZWM2M2I3ZTJiOTc2OWE3OGUwYjYwMTE2YWM3YTc4NTMxMDM2Yzc2YzlkNw%3D%3D"
         },
         {
           "label": "P.U. (A) 451/2026 - MALAYSIAN ANTI-CORRUPTION COMMISSION (PROCEDURE OF MEETINGS FOR ANTI-CORRUPTION ADVISORY BOARD) (AMENDMENT) REGULATIONS 2026",
@@ -260,20 +300,24 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9wcmluY2lwYWwucGhwP3R5cGU9YW1lbmRtZW50Jmxhbmd1YWdlPUJJfGU0NGQyMzUzY2MyNjFmNjk1Njg2OWM2ZDk3YjJiZjQ2ODg4MzBiYzZiMTk0MGJlMDVkOWZhNmU5Y2FmZWQ2OWE%3D"
         },
         {
-          "label": "EDUCATION (COMPULSORY EDUCATION) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDc0LzIwMjZ8NWQxNjQwZTAyNzExZDM3N2JhNWZjNzNiZWJjN2MzOGViYTU4YWY2MzM5MjdkODk3ZmM3MmE4YTgwZTk3YjlmYQ%3D%3D"
+          "label": "NATIONAL ANTI-FINANCIAL CRIME CENTRE (AMENDMENT OF SCHEDULE) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDgyLzIwMjZ8ZGI0YzRmMGRhYjUzNDgyN2EyN2M5MjRhMDllOTE2YjVlN2M4MzNkMjE4N2IzNzI3YzM1NmZkNmQ4NzhmMjFmZA%3D%3D"
         },
         {
-          "label": "ROAD TRANSPORT (FEE AND CHARGE FOR ERECTING STRUCTURES FOR ADVERTISEMENT ON FEDERAL ROAD) (AMENDMENT) RULES 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDczLzIwMjZ8MWVmMzNiOTJjMTljYzNhZjgzMDY1YjYxYmE1NTkwYzk4MzE1NzlkZDhlZTRlNTE5YzY4YTZmMTg5YWU4NTZmZA%3D%3D"
+          "label": "SECURITIES COMMISSION MALAYSIA (AUDIT OVERSIGHT BOARD) (FEES) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDgxLzIwMjZ8ZTg1NGJiODE3ODJlNTE5NjM5ODliYWQzODEyMzIzZTIxZjMwYmQ3NWZjNDJjOGU5NjFiYzRkZTBjNjM5NTRkMw%3D%3D"
         },
         {
-          "label": "CIVIL AVIATION AUTHORITY OF MALAYSIA (AVIATION SERVICES CHARGES) REGULATIONS 2026",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDcyLzIwMjZ8ZDQ1ODdiNmJmYmFmY2M5YjA4NWEyMmU0NzUzYjIwNGRjZDNhMTg1NTAxOWUzZDU0ZDgxNTRmNTNhNDBhOTdhOA%3D%3D"
+          "label": "LABUAN BUSINESS ACTIVITY TAX (AUTOMATIC EXCHANGE OF CRYPTO-ASSET INFORMATION) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDgwLzIwMjZ8YzEwMjg0NTRjNWM1NWJlZTE0MGNlOGE1ZmFlODA3ZTlkNjMyM2U1ZDEzMDZkNTkyZWMyNTY1YWU2NzAxODQ2MQ%3D%3D"
         },
         {
-          "label": "P.U. (A) 474/2026 - EDUCATION (COMPULSORY EDUCATION) REGULATIONS 2026 P.U. (A) 473/2026 - ROAD TRANSPORT (FEE AND CHARGE FOR ERECTING STRUCTURES FOR ADVERTISEMENT ON FEDERAL ROAD) (AMENDMENT) RULES 2026 P.U. (A) 472/2026 - CIVIL AVIATION AUTHORITY OF MALAYSIA (AVIATION SERVICES CHARGES) REGULATIONS 2026 See All...",
+          "label": "P.U. (A) 482/2026 - NATIONAL ANTI-FINANCIAL CRIME CENTRE (AMENDMENT OF SCHEDULE) ORDER 2026 P.U. (A) 481/2026 - SECURITIES COMMISSION MALAYSIA (AUDIT OVERSIGHT BOARD) (FEES) REGULATIONS 2026 P.U. (A) 480/2026 - LABUAN BUSINESS ACTIVITY TAX (AUTOMATIC EXCHANGE OF CRYPTO-ASSET INFORMATION) REGULATIONS 2026 See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
+        },
+        {
+          "label": "APPOINTMENT OF DATE OF COMING INTO OPERATION IN RELATION TO MAJLIS",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTk1LzIwMjZ8ODdmMzUzMTc1MWZjOGNjYjYyNzgyNTY2Y2NhMjA3MjcxNzVmNzAzODg5MGU4OGI3NTA3NThiNDFhOTZiODdhOQ%3D%3D"
         },
         {
           "label": "APPOINTMENT OF DATE OF COMING INTO OPERATION",
@@ -284,11 +328,7 @@
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTkzLzIwMjZ8ZThiYmI4YTkzZWM1OTU5YTFjMDZmNjhkN2UyMzdmZjRjOWZmOTE2MDQzNjZjZDhhNjc5NzRlMzhkYTQ3MGY2OA%3D%3D"
         },
         {
-          "label": "RESERVATION OF LAND FOR PUBLIC PURPOSE",
-          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWImbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQikgNTkyLzIwMjZ8YzIzZjM5NDc2Yzg0YTBhMTM4ODBiYzlmY2M3Mzc0ZjE4OWFlMmZmYTBmZjJiMDNkY2I4ZGI5MGQ1ZWJiY2I4MQ%3D%3D"
-        },
-        {
-          "label": "P.U. (B) 594/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION P.U. (B) 593/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE P.U. (B) 592/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
+          "label": "P.U. (B) 595/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION IN RELATION TO MAJLIS P.U. (B) 594/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION P.U. (B) 593/2026 - RESERVATION OF LAND FOR PUBLIC PURPOSE See All...",
           "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHViJmxhbmd1YWdlPUJJfGJjMjU4NTRiMzIxMjZiNDZkZGY4YjEzYzk1OTU0NWJiN2IwMmI1ZDU5Yzc0MTFhZmJlMzhjZDQxNWI2OTEyOWE%3D"
         },
         {
@@ -299,12 +339,13 @@
       "lines": [
         "What's New",
         "Today",
+        "31 Dec",
         "30 Dec",
         "29 Dec",
         "28 Dec",
         "27 Dec",
         "26 Dec",
-        "25 Dec",
+        "There is no record to display",
         "Principal Act",
         "890 - FINANCE ACT 2026",
         "891 - MEASURES FOR THE COLLECTION, ADMINISTRATION AND ENFORCEMENT OF TAX ACT 2026",
@@ -314,11 +355,21 @@
         "P.U. (A) 468/2026 - EDUCATION (VOLUNTARY ADMISSION OF PUPILS IN PRIMARY SCHOOLS) REGULATIONS 2026",
         "P.U. (A) 469/2026 - INCOME TAX (EXEMPTION) (NO. 4) ORDER 2022 (AMENDMENT) ORDER 2026",
         "P.U. (A) 470/2026 - MALAY RESERVATIONS (FEDERAL TERRITORY) (AMENDMENT OF SECOND SCHEDULE) ORDER 2026",
+        "P.U. (A) 471/2026 - MALAY RESERVATIONS (FEDERAL TERRITORY) (AMENDMENT OF THIRD SCHEDULE) ORDER 2026",
         "P.U. (A) 472/2026 - CIVIL AVIATION AUTHORITY OF MALAYSIA (AVIATION SERVICES CHARGES) REGULATIONS 2026",
         "P.U. (A) 473/2026 - ROAD TRANSPORT (FEE AND CHARGE FOR ERECTING STRUCTURES FOR ADVERTISEMENT ON FEDERAL ROAD) (AMENDMENT) RULES 2026",
         "P.U. (A) 474/2026 - EDUCATION (COMPULSORY EDUCATION) REGULATIONS 2026",
+        "P.U. (A) 475/2026 - INCOME TAX (ADDENDUM TO THE MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON AUTOMATIC EXCHANGE OF FINANCIAL ACCOUNT INFORMATION) ORDER 2026",
+        "P.U. (A) 476/2026 - INCOME TAX (AUTOMATIC EXCHANGE OF FINANCIAL ACCOUNT INFORMATION) RULES 2026",
+        "P.U. (A) 477/2026 - LABUAN BUSINESS ACTIVITY TAX (AUTOMATIC EXCHANGE OF FINANCIAL ACCOUNT INFORMATION) REGULATIONS 2026",
+        "P.U. (A) 478/2026 - INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON AUTOMATIC EXCHANGE OF INFORMATION PURSUANT TO THE CRYPTO-ASSET REPORTING FRAMEWORK) ORDER 2026",
+        "P.U. (A) 479/2026 - INCOME TAX (AUTOMATIC EXCHANGE OF CRYPTO-ASSET INFORMATION) RULES 2026",
+        "P.U. (A) 480/2026 - LABUAN BUSINESS ACTIVITY TAX (AUTOMATIC EXCHANGE OF CRYPTO-ASSET INFORMATION) REGULATIONS 2026",
+        "P.U. (A) 481/2026 - SECURITIES COMMISSION MALAYSIA (AUDIT OVERSIGHT BOARD) (FEES) REGULATIONS 2026",
+        "P.U. (A) 482/2026 - NATIONAL ANTI-FINANCIAL CRIME CENTRE (AMENDMENT OF SCHEDULE) ORDER 2026",
         "P.U. (B)",
         "P.U. (B) 594/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
+        "P.U. (B) 595/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION IN RELATION TO MAJLIS",
         "P.U. (A) 451/2026 - MALAYSIAN ANTI-CORRUPTION COMMISSION (PROCEDURE OF MEETINGS FOR ANTI-CORRUPTION ADVISORY BOARD) (AMENDMENT) REGULATIONS 2026",
         "P.U. (A) 452/2026 - CUSTOMS (PROHIBITION OF IMPORTS) (AMENDMENT) (NO. 5) ORDER 2026",
         "P.U. (A) 453/2026 - STAMP DUTY (EXEMPTION) (NO. 2) 2021 (AMENDMENT) ORDER 2026",
@@ -357,7 +408,6 @@
         "P.U. (A) 444/2026 - SALES TAX (PERSONS EXEMPTED FROM PAYMENT OF TAX) (AMENDMENT) (NO. 3) ORDER 2026",
         "P.U. (A) 445/2026 - CUSTOMS (PROVISIONAL ANTI-DUMPING DUTIES) (NO. 2) ORDER 2026",
         "P.U. (B) 584/2026 - APPOINTMENT OF DATE OF COMING INTO OPERATION",
-        "There is no record to display",
         "Act 891 - MEASURES FOR THE COLLECTION, ADMINISTRATION AND ENFORCEMENT OF TAX ACT 2026",
         "Act 890 - FINANCE ACT 2026",
         "Act 889 - CYBERCRIMES ACT 2026",

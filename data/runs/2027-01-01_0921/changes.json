@@ -1,0 +1,287 @@
+{
+  "run_id": "2027-01-01_0921",
+  "started_at": "2027-01-01T01:21:59.202Z",
+  "timezone": "Asia/Kuala_Lumpur",
+  "changed": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-download-forms",
+      "section": "Forms > Download Forms (years listed per form category)",
+      "url": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-individu/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-majikan/",
+          "label": "| Employer e-E 2026 (Starting 1 March 2027) e-Data Praisi / e-CP8D Employers are required to furnish Form E (e-E) and C.P.8D via online. Tax agents are required to submit Form e-E through TAeF via MyTax Portal. Samples of Form E, C.P.8D Information Layout and related references are as below: Sample of Form E 2026 (398.51 KB) Sample of Form EA and EC (287.47 KB) C.P.8D Information Layout (253.73 KB",
+          "href": "https://mytax.hasil.gov.my/"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/muat-turun-borang/muat-turun-borang-majikan/",
+          "label": "| Employer e-E 2026 (Starting 1 March 2027) e-Data Praisi / e-CP8D Employers are required to furnish Form E (e-E) and C.P.8D via online. Tax agents are required to submit Form e-E through TAeF via MyTax Portal. Samples of Form E, C.P.8D Information Layout and related references are as below: Sample of Form E 2026 Sample of Form EA and EC C.P.8D Information Layout C.P.8D Format (For submission in t",
+          "href": "https://mytax.hasil.gov.my/%22"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-legislation",
+      "section": "Legislation (everything)",
+      "url": "https://www.hasil.gov.my/en/perundangan/akta/",
+      "new_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/rangka-kerja/",
+          "label": "Tax Collection Framework (TCF) (Available in Malay Only) (1.11 MB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/RANGKA-KERJA-PUNGUTAN-CUKAI-1-JAN-2027.pdf"
+        },
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/rangka-kerja/",
+          "label": "Tax Collection Framework (TCF) 2021 (Available in Malay Only) (985.84 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/RANGKA_KERJA_PUNGUTAN_CUKAI_2021.pdf"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://www.hasil.gov.my/en/perundangan/rangka-kerja/",
+          "label": "Tax Collection Framework 2021 (985.84 KB)",
+          "href": "https://www.hasil.gov.my/wp-content/uploads/RANGKA_KERJA_PUNGUTAN_CUKAI_2021.pdf"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "Laws of Malaysia (AGC)",
+      "check_id": "lom-latest",
+      "section": "Principal Act / List of P.U. (A) / Finance Bill (latest legislation feed, tax-relevant only)",
+      "url": "https://lom.agc.gov.my/index.php",
+      "new_items": [
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 475/2026 - INCOME TAX (ADDENDUM TO THE MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON AUTOMATIC EXCHANGE OF FINANCIAL ACCOUNT INFORMATION) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDc1LzIwMjZ8MzI4MzU2YTNhNTcyZTFlZWUwMzE3MjMyMjdhMWZhNmY2ZTE2NTIzZjY0MmRjZWUxMThjN2FhNmY4NjMwNmFmMQ%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 476/2026 - INCOME TAX (AUTOMATIC EXCHANGE OF FINANCIAL ACCOUNT INFORMATION) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDc2LzIwMjZ8Nzc1MTE4ZmMzOWFlY2JiZTQ1MTg5MThmNTQxZDNiYTFjZDEwN2Q5NDAyZDk1Mzg0ODMxNWEwMjIwZTdhYzllYQ%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 477/2026 - LABUAN BUSINESS ACTIVITY TAX (AUTOMATIC EXCHANGE OF FINANCIAL ACCOUNT INFORMATION) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDc3LzIwMjZ8MDQ2MGM1ZGNhNTM2Y2UwODBlNDYyM2RkOGNkMzlkY2Y3NDcxM2ViYWExMmUwZTZhNzdmZjhiZDA4NjAwNjk4Zg%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 478/2026 - INCOME TAX (MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON AUTOMATIC EXCHANGE OF INFORMATION PURSUANT TO THE CRYPTO-ASSET REPORTING FRAMEWORK) ORDER 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDc4LzIwMjZ8OGFkNzdlY2NjN2Y0ZDFmMGM1NmQ3ZmFhNTgxNzYyODE0MWYxYTFkYTFmZGU5NjExNTFmMTA1Mjg4ZDVmMGMzYg%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 479/2026 - INCOME TAX (AUTOMATIC EXCHANGE OF CRYPTO-ASSET INFORMATION) RULES 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDc5LzIwMjZ8ZjZjY2JiMTQ2MWIyNTAwZWYwZTFlZjU4ZjkwNjQ3YjY4M2E3ZWYzYzM4NmFjYjg0MTEwYTFiOWE2Y2U3M2EzYQ%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 480/2026 - LABUAN BUSINESS ACTIVITY TAX (AUTOMATIC EXCHANGE OF CRYPTO-ASSET INFORMATION) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FbGFuZ3VhZ2U9QkkmdHlwZT1wdWEmbm89UC5VLiAoQSkgNDgwLzIwMjZ8YzRmYWFhMDkzZmU3N2RmOWIxNTQ4MTUzYzUxOWRjZDJhNDgwZmE3ZmY5YWJhOGU0YzA4YzYxMmVjYTFkZTJiYQ%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "LABUAN BUSINESS ACTIVITY TAX (AUTOMATIC EXCHANGE OF CRYPTO-ASSET INFORMATION) REGULATIONS 2026",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9hY3Qtdmlldy5waHA%2FdHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDgwLzIwMjZ8YzEwMjg0NTRjNWM1NWJlZTE0MGNlOGE1ZmFlODA3ZTlkNjMyM2U1ZDEzMDZkNTkyZWMyNTY1YWU2NzAxODQ2MQ%3D%3D"
+        },
+        {
+          "page": "https://lom.agc.gov.my/index.php",
+          "label": "P.U. (A) 482/2026 - NATIONAL ANTI-FINANCIAL CRIME CENTRE (AMENDMENT OF SCHEDULE) ORDER 2026 P.U. (A) 481/2026 - SECURITIES COMMISSION MALAYSIA (AUDIT OVERSIGHT BOARD) (FEES) REGULATIONS 2026 P.U. (A) 480/2026 - LABUAN BUSINESS ACTIVITY TAX (AUTOMATIC EXCHANGE OF CRYPTO-ASSET INFORMATION) REGULATIONS 2026 See All...",
+          "href": "https://lom.agc.gov.my/processFile.php?isDirect=1&token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9zdWJzaWQucGhwP3R5cGU9cHVhJmxhbmd1YWdlPUJJfDg4ZGQ5YWNiMzkzMmVjYWQ4YTNlMzkwYzFkMzQ2ZGRkNzM5YTMwODJhMGMyZTYzZTk1NmMyMjZhYjhjMjg2ZGE%3D"
+        }
+      ],
+      "removed_items": [],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": [],
+      "not_relevant_count": 15
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-pengumuman",
+      "section": "Pengumuman (Announcements)",
+      "url": "https://customs.gov.my/ms/arkib/pengumuman",
+      "new_items": [
+        {
+          "page": "https://customs.gov.my/ms/arkib/pengumuman",
+          "label": "NOTIS PEMAKLUMAN PERALIHAN PENGGUNAAN TEKNOLOGI PENANDAAN SETEM CUKAI BAGI PRODUK ROKOK DAN MINUMAN KERAS",
+          "href": "https://www.customs.gov.my/ms/arkib/pengumuman/pengumuman/notis-pemakluman-peralihan-penggunaan-teknologi-penandaan-setem-cukai-bagi-produk-rokok-dan-minuman-keras"
+        }
+      ],
+      "removed_items": [
+        {
+          "page": "https://customs.gov.my/ms/arkib/pengumuman",
+          "label": "NOTIS KEPUTUSAN TAWARAN SEBUTHARGA PELUPUSAN BARANG LUCUTHAK KASTAM DIRAJA MALAYSIA SELANGOR BIL. 13/2026 HINGGA BIL. 19/2026",
+          "href": "https://www.customs.gov.my/ms/arkib/pengumuman/pengumuman/notis-keputusan-tawaran-sebutharga-pelupusan-barang-lucuthak-kastam-diraja-malaysia-selangor-bil-13-2026-hingga-bil-19-2026"
+        }
+      ],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    },
+    {
+      "source": "MyTax portal (HASiL)",
+      "check_id": "mytax-announcements",
+      "section": "Announcement (bottom left of the site)",
+      "url": "https://mytax.hasil.gov.my/",
+      "new_items": [
+        {
+          "page": "https://mytax.hasil.gov.my/",
+          "label": "Image: GetFile?bannerId=101",
+          "href": "https://mytax.hasil.gov.my/Api2/api/File/GetFile?bannerId=101",
+          "image": true
+        }
+      ],
+      "removed_items": [],
+      "text_changes": [],
+      "new_form_years": [],
+      "new_forms": []
+    }
+  ],
+  "unchanged": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-announcements-media",
+      "section": "Home > Kenyataan Media & Pengumuman (Media Statements & Announcements)",
+      "url": "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-e-invoice",
+      "section": "Pautan Popular > E-Invois",
+      "url": "https://www.hasil.gov.my/en/e-invois/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-myinvois-epos",
+      "section": "Pautan Popular > MyInvois e-POS",
+      "url": "https://www.hasil.gov.my/en/myinvoisepos/mengenai-myinvois-e-pos/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-return-form-filing-programme",
+      "section": "Forms > Return Form Filing Programme",
+      "url": "https://www.hasil.gov.my/en/borang/program-memfail-borang-nyata/"
+    },
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-transfer-pricing",
+      "section": "Transfer Pricing",
+      "url": "https://www.hasil.gov.my/en/antarabangsa/harga-pindahan/"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-latest-announcements",
+      "section": "Pengumuman Terkini (Latest Announcements)",
+      "url": "https://mysst.customs.gov.my/"
+    },
+    {
+      "source": "MySST (Royal Malaysian Customs)",
+      "check_id": "mysst-announcements",
+      "section": "All announcements",
+      "url": "https://mysst.customs.gov.my/announcements/"
+    },
+    {
+      "source": "Ministry of Finance",
+      "check_id": "mof-news",
+      "section": "News (tax-relevant only)",
+      "url": "https://www.mof.gov.my/portal/en/news"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-berita-media",
+      "section": "Berita dan Media (News and Media)",
+      "url": "https://customs.gov.my/ms/arkib/liputan-media"
+    },
+    {
+      "source": "Royal Malaysian Customs Department",
+      "check_id": "customs-prosedur",
+      "section": "Prosedur (left bar, Ketetapan Umum to Pekeliling Kewangan)",
+      "url": "https://www.customs.gov.my/ms/prosedur/ketetapan-umum"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-dt",
+      "section": "Technical News > Direct Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-direct-taxation-tc-dt/"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-technical-news-it",
+      "section": "Technical News > Indirect Taxation",
+      "url": "https://www.ctim.org.my/technical-developments-indirect-taxation-tc-it/"
+    },
+    {
+      "source": "Chartered Tax Institute of Malaysia",
+      "check_id": "ctim-ectim",
+      "section": "eCTIM (titles listed on the public home page; full text needs member sign-in)",
+      "url": "https://www.ctim.org.my/"
+    },
+    {
+      "source": "MySToDS (Service Tax on Digital Services)",
+      "check_id": "mystods-bulletin",
+      "section": "Bulletin Board",
+      "url": "https://mystods.customs.gov.my/"
+    },
+    {
+      "source": "Rosli Dahlan Saravana Partnership (RDS) - Tax Focus",
+      "check_id": "rds-tax-focus",
+      "section": "Tax Focus publications (for the monthly update class)",
+      "url": "https://www.rdslawpartners.com/publications/categories/tax-focus"
+    },
+    {
+      "source": "MDEC - National e-Invoicing",
+      "check_id": "mdec-einvoicing",
+      "section": "New Updates (Peppol-Ready Solution)",
+      "url": "https://mdec.my/national-einvoicing"
+    },
+    {
+      "source": "MIDA - Announcements & Media Releases",
+      "check_id": "mida-announcements",
+      "section": "Announcements & media releases (tax-relevant only)",
+      "url": "https://www.mida.gov.my/media-and-events/announcement-media-release/"
+    }
+  ],
+  "baselined": [],
+  "needs_login": [],
+  "manual_check": [
+    {
+      "source": "HRD Corp - Circulars",
+      "check_id": "hrdcorp-circulars",
+      "section": "Circulars",
+      "url": "https://hrdcorp.gov.my/circulars",
+      "reason": ""
+    }
+  ],
+  "errors": [
+    {
+      "source": "Parliament of Malaysia - Dewan Rakyat bills",
+      "check_id": "parlimen-bills",
+      "section": "Bills (Income Tax Act and Finance Bills only)",
+      "url": "https://www.parlimen.gov.my/bills-dewan-rakyat.html?uweb=dr&lang=en",
+      "error": "HTTP 502"
+    }
+  ],
+  "partial": [
+    {
+      "source": "HASiL (Inland Revenue Board)",
+      "check_id": "hasil-announcements-media",
+      "section": "Home > Kenyataan Media & Pengumuman (Media Statements & Announcements)",
+      "pages_not_loaded": [
+        "https://www.hasil.gov.my/en/pengumuman-kenyataan-media/"
+      ]
+    }
+  ],
+  "finished_at": "2027-01-01T01:31:23.312Z"
+}
